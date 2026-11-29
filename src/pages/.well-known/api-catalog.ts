@@ -10,6 +10,7 @@ export async function GET() {
     ['/use-cases.json', 'application/json', `Full dataset as JSON: ${items.length} use cases with title, description, category, agents, date added and source URL`],
     [`/use-cases/${items[items.length - 1].slug}.json`, 'application/json', 'One use case as JSON (pattern /use-cases/<slug>.json): title, description, agents, category, source, citation and related entries'],
     ['/use-cases.csv', 'text/csv', 'Full dataset as CSV, one row per use case'],
+    ['/croissant.json', 'application/ld+json', 'Croissant 1.0 (MLCommons) dataset metadata: schema.org Dataset plus a typed description of every CSV column, with the CSV sha256, for ML tooling and dataset search'],
     ['/feed.json', 'application/feed+json', 'JSON Feed 1.1 of every use case, newest first'],
     ['/rss.xml', 'application/rss+xml', 'RSS feed of new use cases'],
     ['/llms.txt', 'text/plain', 'llms.txt summary index for AI assistants'],

@@ -4352,5 +4352,85 @@
     "slug": "a-couple-s-two-grok-bots-lumi-and-ari-live-in-separate-accounts-and-cannot-talk-so-the-pair-builds-them-an-encrypted-email-bridge",
     "niche": true,
     "added": "2026-11-28"
+  },
+  {
+    "title": "A dad who had never soldered lets Claude walk him through hacking a Home Depot pre-lit Christmas tree onto a Raspberry Pi, and now his Hermes agent runs it",
+    "description": "Anton Lobanovskiy (@antonlobanovski) wanted the family's Home Depot pre-lit tree, with its warm white and multicolor lights and a foot pedal, on the family dashboard and a schedule. He had never soldered or used a multimeter, so he told Claude he would be the hands. Plan one (reprogramming the pedal's Wi-Fi chip) hit encrypted memory, plan two ran for days without working and he shorted the pedal dead along the way, and Claude made mistakes he had to catch, like assuming the 29V DC supply was AC. Saying \"just make it simple\" unlocked it: the tree has two wires and switches modes by the direction of current, so a cheap driver board between the Pi and the tree does the job. Tuning the twinkle took longer than the wiring. Now the tree has a card on the dashboard with modes and a brightness slider, turns off at 1am and on at 7, and he can control it from his Hermes agent.",
+    "category": "Physical World",
+    "tools": [
+      "Claude",
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/antonlobanovski/status/2126748304281117032",
+    "sourceName": "Anton Lobanovskiy (@antonlobanovski) on X",
+    "slug": "a-dad-who-had-never-soldered-lets-claude-walk-him-through-hacking-a-home-depot-pre-lit-christmas-tree-onto-a-raspberry-pi-and-now-his-hermes-agent-runs-it",
+    "niche": true,
+    "added": "2026-11-29"
+  },
+  {
+    "title": "A Marine vet leaves a Raspberry Pi camera in his hotel room; it spots motion, and his Hermes Agent texts him what is happening in the clip",
+    "description": "Jason McNab (@JASONMCNAB), a USMC veteran and homelabber, travels with his own private security camera. A Raspberry Pi with Hailo AI object detection sends a 10-second clip to his own Signal account, over a self-hosted Headscale VPN. His Hermes Agent is connected to his home lab DGX Spark running Nvidia Nemotron Super VL, which can see video, and texts him a description of the scene, which he calls very accurate. A Goal Zero Sherpa battery is the backup power, and he hangs a do not disturb tag on the door, taking it down only for cleaning days.",
+    "category": "Physical World",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/JASONMCNAB/status/2125957499324965256",
+    "sourceName": "Jason McNab (@JASONMCNAB) on X",
+    "slug": "a-marine-vet-leaves-a-raspberry-pi-camera-in-his-hotel-room-it-spots-motion-and-his-hermes-agent-texts-him-what-is-happening-in-the-clip",
+    "niche": true,
+    "added": "2026-11-29"
+  },
+  {
+    "title": "Peer Richelsen of Cal.com builds his own Ramp-style back office for his farm in Germany, and runs it from his Grok Bot over MCP",
+    "description": "Peer Richelsen (@peer_rich) built his own version of Ramp to manage his farm in Germany: invoices, bank access, several income streams, hectare management, ownership, rentals, documents, a CRM and farm tasks. It ships with an MCP server, so he can do all of it from his Grok Bot. His reason: his \"boring german legacy bank\" would not let him, so he built it for himself, and he later posted a video demo of the farm autopilot.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/peer_rich/status/2126641640408326461",
+    "sourceName": "Peer Richelsen (@peer_rich) on X",
+    "slug": "peer-richelsen-of-cal-com-builds-his-own-ramp-style-back-office-for-his-farm-in-germany-and-runs-it-from-his-grok-bot-over-mcp",
+    "niche": true,
+    "added": "2026-11-29"
+  },
+  {
+    "title": "A college student's car is in the shop and he needs a 2am ride two hours to the airport; his mom's Grok Bot finds a $100 shuttle when Uber quoted $420",
+    "description": "Jessica (@JessicaTetreau), a car wash owner in Brownsville, Texas, was stressed because her son's car was in the shop and he had no way to make the two-hour drive to the airport at 2am to get home from college. Her Grok Bot found an airport shuttle for $100, where Uber had quoted $420. Her verdict: \"Grok bot saved Thanksgiving.\"",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/JessicaTetreau/status/2126455456411316538",
+    "sourceName": "Jessica (@JessicaTetreau) on X",
+    "slug": "a-college-student-s-car-is-in-the-shop-and-he-needs-a-2am-ride-two-hours-to-the-airport-his-mom-s-grok-bot-finds-a-100-shuttle-when-uber-quoted-420",
+    "niche": true,
+    "added": "2026-11-29"
+  },
+  {
+    "title": "An old Meta Portal gets a second life as an open-source Muse home screen, built with Meta Muse, and a Grok Bot cuts the promo video",
+    "description": "A French team (@ipeach_media, working for THATMUCH) open-sourced Portal Muse under Apache 2.0, turning a dusty Meta Portal 10\" into a Muse gadget: a home screen with clock, weather and Philips Hue light buttons, hands-free \"Hey Muse\" voice and video calls, answers shown as large tiles, step-by-step recipes, approve or reject taps, and proactive cards four times a day. The project was built with their Muse, and their Grok Bot made the promo video. Their words: \"The agents are collaborating now.\" The repo notes it is unofficial and not endorsed by Meta.",
+    "category": "Creative & Building",
+    "tools": [
+      "Meta Muse",
+      "Grok Bot"
+    ],
+    "source": "https://x.com/ipeach_media/status/2126949961933738450",
+    "sourceName": "ipeach media (@ipeach_media) on X",
+    "slug": "an-old-meta-portal-gets-a-second-life-as-an-open-source-muse-home-screen-built-with-meta-muse-and-a-grok-bot-cuts-the-promo-video",
+    "niche": true,
+    "added": "2026-11-29"
+  },
+  {
+    "title": "An engineer wires an ESP32 to his microwave so he can approve Claude Code's tool calls while his lunch heats up",
+    "description": "Danny Graviet (@dtgrav), an ML engineer in San Francisco, hooked an ESP32 up to his microwave so he can approve Claude Code tool calls while heating up his lunch. His post quotes vogel (@ryanvogel), who had made his smart TV listen to him when he looks at it so he can manage his OpenCode sessions.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/dtgrav/status/2126878332746916262",
+    "sourceName": "Danny Graviet (@dtgrav) on X",
+    "slug": "an-engineer-wires-an-esp32-to-his-microwave-so-he-can-approve-claude-code-s-tool-calls-while-his-lunch-heats-up",
+    "niche": true,
+    "added": "2026-11-29"
   }
 ]
