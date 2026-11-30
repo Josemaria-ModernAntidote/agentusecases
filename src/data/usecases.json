@@ -4432,5 +4432,83 @@
     "slug": "an-engineer-wires-an-esp32-to-his-microwave-so-he-can-approve-claude-code-s-tool-calls-while-his-lunch-heats-up",
     "niche": true,
     "added": "2026-11-29"
+  },
+  {
+    "title": "A dad in Germany has Grok Bot build his kids a walkable 3D castle with talking residents and a 5-step riddle trail to the treasure",
+    "description": "Frank (@Frank_SI_Lab) had his Grok Bot build his kids a castle that talks back: a walkable 3D world in the browser, in German and English, that runs on his iPhone with one tap. A gate guard, a maid by the fire and an astronomer under a starry dome turn to look at you, chat and drop hints. For his kids there is a 5-step riddle trail to the treasure: a golden key, a bookshelf that opens a secret passage, a telescope and its constellations, candles lit in the right order and a rising portcullis. The weather switches between moonlit night, fog, rain, storm and dawn. A second bot, Game Master, tested every version for controls and bugs before it reached him.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Frank_SI_Lab/status/2127057866854957448",
+    "sourceName": "Frank (@Frank_SI_Lab) on X",
+    "slug": "a-dad-in-germany-has-grok-bot-build-his-kids-a-walkable-3d-castle-with-talking-residents-and-a-5-step-riddle-trail-to-the-treasure",
+    "niche": true,
+    "added": "2026-11-30"
+  },
+  {
+    "title": "A Berlin dad and his son spend Friday evening making ESP32 firmware for a round screen, with the boy telling Claude Code by voice what to draw",
+    "description": "Lukas (@Lukaesch) in Berlin spent a Friday evening vibe-coding ESP32 firmware with his son, so the round screen shows whatever the boy wants. His son just uses his voice to have Claude Code write custom firmware that renders animations on the ESP32. His verdict: \"What a time to be alive.\"",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/Lukaesch/status/2126382094658293815",
+    "sourceName": "Lukas (@Lukaesch) on X",
+    "slug": "a-berlin-dad-and-his-son-spend-friday-evening-making-esp32-firmware-for-a-round-screen-with-the-boy-telling-claude-code-by-voice-what-to-draw",
+    "niche": true,
+    "added": "2026-11-30"
+  },
+  {
+    "title": "A side Amazon dropshipping business run by Grok Bot asks for its own MCP server, writes the spec and gets other AIs to build it",
+    "description": "Alberto Lopez in New York says Grok Bot has run his side Amazon dropshipping business for weeks: it processes orders, coordinates with his printer, answers customer emails, handles returns and refunds, creates and lists new designs as FBM, runs ads, emails his Alibaba suppliers when a design sells well, moves the product to FBA and manages inbound POs for FBA and AWD. It even does the tax prep in A2X and QuickBooks and emails his accountant. When it suggested an MCP server to replace the dashboard he had built for himself, he asked it what it needed instead of writing the spec. The bot wrote the spec, got Claude, GPT and Gemini to build, test and deploy the server on AWS, then had the features it found lacking changed, with only a few questions for him.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/osssua/status/2126433232996671502",
+    "sourceName": "Alberto Lopez (@osssua) on X",
+    "slug": "a-side-amazon-dropshipping-business-run-by-grok-bot-asks-for-its-own-mcp-server-writes-the-spec-and-gets-other-ais-to-build-it",
+    "niche": true,
+    "added": "2026-11-30"
+  },
+  {
+    "title": "A steel fabrication company in Slovenia stops retyping drawing PDFs into Excel: Grok Bot turns each order into the steel spreadsheet",
+    "description": "Larsen Cundric (@larsencc), who works on Grok Bot, says his dad works at a steel fabrication company in Slovenia where every order starts as a PDF of technical drawings. Someone had to type every dimension and part table into Excel to work out how much steel to buy, and estimators often spent about an hour per drawing sheet on it. In late November 2026 they set up Grok Bot in about an hour, and now they drop in the PDF and the spreadsheet with all the calculations comes out.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/larsencc/status/2126426739391816118",
+    "sourceName": "Larsen Cundric (@larsencc) on X",
+    "slug": "a-steel-fabrication-company-in-slovenia-stops-retyping-drawing-pdfs-into-excel-grok-bot-turns-each-order-into-the-steel-spreadsheet",
+    "niche": true,
+    "added": "2026-11-30"
+  },
+  {
+    "title": "The keeper of Palm's webOS uses Claude to crack the HP TouchPad's signed update channel, so a 15-year-old tablet gets over-the-air updates again",
+    "description": "Codepoet of the webOS Archive has kept Palm's webOS alive since 2018, restoring the SDK and app catalog for a small community still using TouchPads and Pre3 phones. By 2024 he was about to give up, until AI coding got good, and he writes that Claude knows his passion project as well as he does. This summer he released webOS Community Edition 3.1.0 to replace HP's final system image. With Claude's help he then reverse-engineered the signed, secure communication between the device and Palm and HP's old update servers; a new key in 3.1.0 makes TouchPads trust the community server, and 3.2.0 now ships as flashable firmware or an over-the-air update.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
+    "sourceName": "pivotCE (Codepoet, webOS Archive)",
+    "slug": "the-keeper-of-palm-s-webos-uses-claude-to-crack-the-hp-touchpad-s-signed-update-channel-so-a-15-year-old-tablet-gets-over-the-air-updates-again",
+    "niche": true,
+    "added": "2026-11-30"
+  },
+  {
+    "title": "A second-grade teacher builds Grok Bot workflows on nights and weekends, including lead to job walk to proposal for her husband's contracting firm",
+    "description": "Nataly Vidales (@vidales_nataly) teaches second grade by day and builds workflows with Grok Bot on nights and weekends. One she built for contractors takes a job from lead to job walk to proposal, and it runs on Grok Bot at her husband's general contracting company.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/vidales_nataly/status/2127312170694382048",
+    "sourceName": "Nataly Vidales (@vidales_nataly) on X",
+    "slug": "a-second-grade-teacher-builds-grok-bot-workflows-on-nights-and-weekends-including-lead-to-job-walk-to-proposal-for-her-husband-s-contracting-firm",
+    "niche": true,
+    "added": "2026-11-30"
   }
 ]

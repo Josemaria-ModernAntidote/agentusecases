@@ -16,6 +16,10 @@ if (existsSync(f)) {
   const cors = '^/(.*\\.(json|md|txt|csv|xml)|\\.well-known/llms\\.txt)$';
   // WebSub discovery at the protocol layer: every feed advertises its hub and canonical self URL
   // (the feeds also carry them in-document: atom:link in RSS, hubs in the JSON Feed).
+  const lic = '<https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"';
+  // Markdown twins (/<dir>/<slug>.md) and per-entry JSON (/use-cases/<slug>.json) of hub pages, and of top pages (/<page>.md).
+  const twin = `^/(${dirs.join('|')})/([^/.]+)\\.md$`, jsonTwin = '^/use-cases/([^/.]+)\\.json$';
+  const topTwin = `^/(${pages.join('|')})\\.md$`;
   const feeds = '^/((agents|categories)/[^/]+/rss\\.xml|rss\\.xml|feed\\.json)$';
   const routes = [
     { src: hub, has: [md], dest: '/$1/$2.md', headers: { Vary: 'Accept' } },
@@ -33,11 +37,18 @@ if (existsSync(f)) {
     // so browser-based agents and tools can fetch them cross-origin. HTML pages are left alone.
     // RSL 1.0 license discovery at the protocol layer for the data files (HTML pages carry <link rel="license">).
     { src: cors, headers: { 'Access-Control-Allow-Origin': '*', Link: '<https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"' }, continue: true },
+    // Canonical at the protocol layer (RFC 6596, honored by Google for non-HTML files): every Markdown
+    // twin and per-entry JSON names its HTML page as canonical, so duplicate representations fold their
+    // signals into the page instead of competing with it. Placed after the CORS route because a later
+    // Link header replaces an earlier one, so the license link is repeated here.
+    { src: twin, headers: { 'Access-Control-Allow-Origin': '*', Link: `<https://agent-uses.com/$1/$2/>; rel="canonical", ${lic}` }, continue: true },
+    { src: topTwin, headers: { 'Access-Control-Allow-Origin': '*', Link: `<https://agent-uses.com/$1/>; rel="canonical", ${lic}` }, continue: true },
+    { src: jsonTwin, headers: { 'Access-Control-Allow-Origin': '*', Link: `<https://agent-uses.com/use-cases/$1/>; rel="canonical", ${lic}` }, continue: true },
     { src: feeds, headers: { Link: '<https://pubsubhubbub.appspot.com/>; rel="hub", <https://agent-uses.com/$1>; rel="self", <https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"' }, continue: true },
     { src: '^/license\\.xml$', headers: { 'Content-Type': 'application/rsl+xml; charset=utf-8' }, continue: true },
   ];
   const at = c.routes.findIndex(r => r.handle === 'filesystem');
-  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|license/.test(r.src || '') && r.src !== cors && r.src !== feeds);
+  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|license/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin);
   c.routes.splice(c.routes.findIndex(r => r.handle === 'filesystem'), 0, ...routes);
   writeFileSync(f, JSON.stringify(c, null, 2));
   console.log(`markdown negotiation: ${dirs.length} hub dirs, ${pages.length} top pages (filesystem at ${at})`);
