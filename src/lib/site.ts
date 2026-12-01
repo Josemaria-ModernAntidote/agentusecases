@@ -318,3 +318,59 @@ export const stats = () => {
 const csvCell = (v: unknown) => { const s = String(v ?? ''); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
 export const csv = () => [['title', 'description', 'category', 'agents', 'niche', 'added', 'url', 'source', 'source_name', 'updated'].join(','),
   ...data.map(d => [d.title, d.description, d.category, d.tools.join('; '), d.niche ? 'yes' : 'no', d.added || '', abs(`/use-cases/${d.slug}/`), d.source, d.sourceName, (d as any).updated || ''].map(csvCell).join(','))].join('\n') + '\n';
+// Scholarly citation metadata for every use case page. Reference managers (Zotero, Mendeley,
+// EndNote) and scholarly indexes (Google Scholar) read Highwire Press citation_* tags and Dublin
+// Core DC.* tags, and BibTeX is what LaTeX papers and many research tools import. Built from the
+// same data as the visible "Cite this use case" line, so all three always agree.
+type Entry = (typeof data)[number] & { updated?: string };
+const entryModified = (d: Entry) => d.updated ?? d.added ?? lastUpdated;
+export const citeKey = (d: Entry) => `agentuses${(d.added ?? entryModified(d)).replace(/-/g, '')}${d.slug.split('-').filter(w => w.length > 3).slice(0, 3).join('')}`.replace(/[^a-z0-9]/gi, '');
+const bibEsc = (s: string) => s.replace(/\\/g, '\\textbackslash{}').replace(/([{}&%$#_])/g, '\\$1').replace(/~/g, '\\textasciitilde{}').replace(/\^/g, '\\textasciicircum{}');
+export const bibtex = (d: Entry) => {
+  const page = abs(`/use-cases/${d.slug}/`), date = d.added ?? entryModified(d);
+  const a = sourceAuthor(d);
+  const note = `${bibEsc(`${d.tools.join(', ')} use case (${d.category}). Original source: ${d.sourceName}${a ? `, by ${a.name}${a.name !== a.handle ? ` (${a.handle})` : ''}` : ''}`)}, \\url{${d.source}}`;
+  return [
+    `@misc{${citeKey(d)},`,
+    `  author       = {{${NAME}}},`,
+    `  title        = {{${bibEsc(d.title)}}},`,
+    `  howpublished = {\\url{${page}}},`,
+    `  year         = {${date.slice(0, 4)}},`,
+    `  month        = {${['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'][Number(date.slice(5, 7)) - 1]}},`,
+    `  date         = {${date}},`,
+    `  urldate      = {${entryModified(d)}},`,
+    `  publisher    = {${NAME}},`,
+    `  keywords     = {${bibEsc([...d.tools, d.category, 'AI agents'].join(', '))}},`,
+    `  note         = {${note}},`,
+    `}`,
+  ].join('\n') + '\n';
+};
+export const citationMeta = (d: Entry): [string, string][] => {
+  const page = abs(`/use-cases/${d.slug}/`), date = d.added ?? entryModified(d), a = sourceAuthor(d);
+  return [
+    ['citation_title', d.title],
+    ['citation_author', NAME],
+    ['citation_publication_date', date.replace(/-/g, '/')],
+    ['citation_online_date', entryModified(d).replace(/-/g, '/')],
+    ['citation_publisher', NAME],
+    ['citation_public_url', page],
+    ['citation_abstract_html_url', page],
+    ['citation_fulltext_html_url', page],
+    ['citation_language', 'en'],
+    ...[...d.tools, d.category].map(k => ['citation_keywords', k] as [string, string]),
+    ['DC.title', d.title],
+    ['DC.creator', NAME],
+    ['DC.publisher', NAME],
+    ['DC.date', date],
+    ['DCTERMS.modified', entryModified(d)],
+    ['DC.type', 'Text'],
+    ['DC.format', 'text/html'],
+    ['DC.language', 'en'],
+    ['DC.identifier', page],
+    ['DC.source', d.source],
+    ...(a ? [['DC.contributor', `${a.name}${a.name !== a.handle ? ` (${a.handle})` : ''}`] as [string, string]] : []),
+    ['DC.description', d.description],
+    ...[...d.tools, d.category].map(k => ['DC.subject', k] as [string, string]),
+    ['DC.rights', abs('/license.xml')],
+  ];
+};

@@ -4510,5 +4510,86 @@
     "slug": "a-second-grade-teacher-builds-grok-bot-workflows-on-nights-and-weekends-including-lead-to-job-walk-to-proposal-for-her-husband-s-contracting-firm",
     "niche": true,
     "added": "2026-11-30"
+  },
+  {
+    "title": "A household run like a Scottish Highland estate: a ghillie Grok Bot named Angus hands each request to Fergus, the Factor, Saul and the rest of the staff",
+    "description": "RangerJohn (@Scottish1952) runs his household with a team of Grok Bot assistants. Every request goes through his ghillie, Angus, who passes it to the right specialist: Fergus for health and kitchen (his Grok-built diet has him down 25 lbs, with his blood sugar down 40 points), the Factor for finances, TSP and portfolio reviews, Saul for retirement planning and law, Stewart for the calendar and VA appointments, Mason for the house, hurricane prep and vehicles, and Seanachie and Dominie for news, dashboards and ham radio. This Thanksgiving they planned the menu and timed every step. Nothing gets spent or sent without his OK.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Scottish1952/status/2127204610368520478",
+    "sourceName": "RangerJohn (@Scottish1952) on X",
+    "slug": "a-household-run-like-a-scottish-highland-estate-a-ghillie-grok-bot-named-angus-hands-each-request-to-fergus-the-factor-saul-and-the-rest-of-the-staff",
+    "niche": true,
+    "added": "2026-12-01"
+  },
+  {
+    "title": "A small landlord with 30 doors and a church lets Grok Bot audit his bank records, and its report gets a client to pay the $100 he was short",
+    "description": "Carlos Gonzalez (@dig_deeper1), a small multifamily developer who owns 30 doors and a church, gave his Grok Bot access to his banking information to look into a customer payment. Like a professional auditor, it produced a detailed report showing that the client had indeed paid, but $100 short. He sent the report to the client, who paid what was owed right away.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/dig_deeper1/status/2127128588814369152",
+    "sourceName": "FourPlex Guy Carlos Gonzalez (@dig_deeper1) on X",
+    "slug": "a-small-landlord-with-30-doors-and-a-church-lets-grok-bot-audit-his-bank-records-and-its-report-gets-a-client-to-pay-the-100-he-was-short",
+    "niche": true,
+    "added": "2026-12-01"
+  },
+  {
+    "title": "A Yokohama strawberry farm and its cafe drop Square timecards for their own Claude Code app and close their first month on it",
+    "description": "Wataru Ichimura (@wtrchmr) runs a strawberry farm and a cafe in Yokohama, with staff at both. Missed clock-ins, the cost of Square and splitting staff commuting allowances between the farm and the cafe pushed him to build his own timecard app with Claude Code: clock in and out, breaks, correction requests, shifts, notices over LINE and a CSV for the payroll software. On November 20 he ran his first month-end close on it. Because the app is tied to the shift table he now sees labor costs right away, and seeing it handle a shift of exactly six hours correctly (Japan requires a 45-minute break past six hours) led him to review how breaks work before it could become a labor problem.",
+    "category": "Small Business",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/wtrchmr/status/2126286913783169215",
+    "sourceName": "Wataru Ichimura (@wtrchmr) on X",
+    "slug": "a-yokohama-strawberry-farm-and-its-cafe-drop-square-timecards-for-their-own-claude-code-app-and-close-their-first-month-on-it",
+    "niche": true,
+    "added": "2026-12-01"
+  },
+  {
+    "title": "Twenty years after falling short in the Netflix Prize, a former entrant has Codex and Claude beat the $1M 10% target",
+    "description": "Quan (mquan on GitHub) entered the Netflix Prize in 2006, built his own computer because his 512 MB XPS could not handle the data, and his best score of 0.97 never beat Netflix's Cinematch. On September 27 he started again with Codex, then brought in Claude when progress slowed, and had the two build on each other's results. Progress crawled for a month until a Claude session broke the repo's rule for promoting scores and kept training a model that would have been rejected, which showed the rule was too strict. On November 27 their ensemble, which combined temporal SVD++ with an item-item neighborhood model, beat the 0.85725 RMSE target on both sets of community-recovered contest ratings. The repo logs all 110 milestones.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "OpenAI Codex",
+      "Claude"
+    ],
+    "source": "https://github.com/mquan/netflix_challenge",
+    "sourceName": "mquan/netflix_challenge on GitHub",
+    "slug": "twenty-years-after-falling-short-in-the-netflix-prize-a-former-entrant-has-codex-and-claude-beat-the-1m-10-target",
+    "niche": true,
+    "added": "2026-12-01"
+  },
+  {
+    "title": "Over one weekend, a small team of Codex, Claude Code and Grok Bot agents on rented GPUs takes on a 40-year-old graph theory conjecture",
+    "description": "Marc Lien (@marclien) pointed a small team of AI agents (Codex, Claude Code and Grok Bot) plus rented GPUs at a 40-year-old open problem, the Alon-Tarsi 7/5 short cycle cover conjecture. There is no proof yet, he writes, but the agents found new size-free reduction lemmas that are now being cross-checked.",
+    "category": "Research & Learning",
+    "tools": [
+      "OpenAI Codex",
+      "Claude Code",
+      "Grok Bot"
+    ],
+    "source": "https://x.com/marclien/status/2127007652983009574",
+    "sourceName": "Marc Lien (@marclien) on X",
+    "slug": "over-one-weekend-a-small-team-of-codex-claude-code-and-grok-bot-agents-on-rented-gpus-takes-on-a-40-year-old-graph-theory-conjecture",
+    "niche": true,
+    "added": "2026-12-01"
+  },
+  {
+    "title": "Chatting over a Meshtastic radio mesh from IRC: a quick Claude port of the Meshtastic CLI to Go grows into an IRC bouncer for the mesh",
+    "description": "A Hacker News user, fiskeben, started with a spur-of-the-moment idea: let Claude replicate the Meshtastic command line tool in Go so he would not have to run Python. Talking it over with a friend, it grew into an IRC bouncer that proxies a Meshtastic node, so he can send and receive mesh messages from any IRC client. Your user is your node, channels are channels, DMs are DMs, voice (+v) marks favorites and reactions become tapbacks, while a daemon holds the connection to the node so several clients can attach at once. He calls slapping folks around with a large trout again incredibly satisfying.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://news.ycombinator.com/item?id=50691436",
+    "sourceName": "Show HN",
+    "slug": "chatting-over-a-meshtastic-radio-mesh-from-irc-a-quick-claude-port-of-the-meshtastic-cli-to-go-grows-into-an-irc-bouncer-for-the-mesh",
+    "niche": true,
+    "added": "2026-12-01"
   }
 ]

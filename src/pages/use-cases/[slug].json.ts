@@ -18,6 +18,7 @@ export async function GET({ props }: { props: { d: (typeof items)[number] } }) {
     updated: modified,
     url: page,
     markdown: abs(`/use-cases/${d.slug}.md`),
+    bibtex: abs(`/use-cases/${d.slug}.bib`),
     image: abs(`/og/${d.slug}.png`),
     source: { url: d.source, name: d.sourceName, type: sourceType(d.source), typeLabel: sourceLabel(d.source), author: sourceAuthor(d) },
     citation: `${NAME}. (${(d.added ?? modified).slice(0, 4)}). ${d.title}. Retrieved from ${page} (original source: ${d.source})`,
