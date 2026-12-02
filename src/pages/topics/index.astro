@@ -11,5 +11,5 @@ const ld = [crumbs([['Home', '/'], ['Topics', path]]), { '@context': 'https://sc
 <p class="bc"><a href="/">Home</a> › Topics</p>
 <h1>Browse AI agent use cases by topic</h1>
 <p class="lead">Themes that cut across categories, drawn from the {items.length} entries in this directory. Last updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href="/topics.md" type="text/markdown">Markdown version</a>.</p>
-<ul class="l">{rows.map(r => <li><a href={`/topics/${r.t.slug}/`}><b>{r.t.q}</b></a> ({r.n}): {r.t.blurb}</li>)}</ul>
+<ul class="l">{rows.map(r => <li><a href={`/topics/${r.t.slug}/`}><b>{r.t.q}</b></a> ({r.n}): {r.t.blurb} <a class="mut" href={`/topics/${r.t.slug}/rss.xml`} type="application/rss+xml">RSS</a></li>)}</ul>
 </Base>

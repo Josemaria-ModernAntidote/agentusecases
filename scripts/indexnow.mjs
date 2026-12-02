@@ -20,6 +20,13 @@ for (const i of fresh) {
   paths.add(`/categories/${slug(i.category)}/`);
   for (const t of i.tools) paths.add(`/agents/${slug(t)}/`);
 }
+// Topic membership is computed by the site (regexes in src/lib/site.ts), so read it from each new
+// entry's live JSON (/use-cases/<slug>.json, "topics") and push those topic hubs and their RSS feeds too.
+const topicPaths = new Set();
+for (const i of fresh) {
+  try { const j = await (await fetch(`https://${HOST}/use-cases/${i.slug}.json`)).json(); for (const t of j.topics || []) topicPaths.add(new URL(t.url).pathname); } catch {}
+}
+for (const p of topicPaths) paths.add(p);
 const urlList = [...paths].map(p => `https://${HOST}${p}`);
 const body = { host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList };
 const HUB = 'https://pubsubhubbub.appspot.com/';
@@ -28,6 +35,7 @@ for (const i of fresh) {
   feeds.add(`/categories/${slug(i.category)}/rss.xml`);
   for (const t of i.tools) feeds.add(`/agents/${slug(t)}/rss.xml`);
 }
+for (const p of topicPaths) feeds.add(`${p}rss.xml`);
 const feedUrls = [...feeds].map(p => `https://${HOST}${p}`);
 if (process.env.DRY) { console.log(JSON.stringify({ ...body, websub: feedUrls }, null, 2)); process.exit(0); }
 const res = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body: JSON.stringify(body) });

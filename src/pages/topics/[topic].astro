@@ -16,10 +16,10 @@ const ld = [
   crumbs([['Home', '/'], ['Topics', '/topics/'], [t.name, path]])
 ];
 ---
-<Base title={title} desc={desc} path={path} ld={ld} md={`/topics/${t.slug}.md`}>
+<Base title={title} desc={desc} path={path} ld={ld} md={`/topics/${t.slug}.md`} feed={[`/topics/${t.slug}/rss.xml`, `${t.name} use cases RSS feed`]}>
 <p class="bc"><a href="/">Home</a> › <a href="/topics/">Topics</a> › {t.name}</p>
 <h1>{t.q}</h1>
-<p class="lead">{t.blurb} There are <b>{list.length}</b> documented examples here, using {ag.map((a, i) => <>{i ? ', ' : ''}<a href={`/agents/${slugify(a)}/`}>{a}</a></>)}. Last updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href={`/topics/${t.slug}.md`} type="text/markdown">Markdown version</a>.</p>
+<p class="lead">{t.blurb} There are <b>{list.length}</b> documented examples here, using {ag.map((a, i) => <>{i ? ', ' : ''}<a href={`/agents/${slugify(a)}/`}>{a}</a></>)}. Last updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href={`/topics/${t.slug}.md`} type="text/markdown">Markdown version</a> · <a href={`/topics/${t.slug}/rss.xml`} type="application/rss+xml">RSS feed</a>.</p>
 <ul class="l">{list.map(d => <li><a href={`/use-cases/${d.slug}/`}><b>{d.title}</b></a> <span class="mut">({d.tools.join(', ')} · <a href={`/categories/${slugify(d.category)}/`}>{d.category}</a>)</span>: {d.description}</li>)}</ul>
 <section><h2>Quick answers</h2>{qa.map(([q, ans]) => <><h3>{q}</h3><p>{ans}</p></>)}</section>
 <p class="mut">Other topics: {others.map((o, i) => <>{i ? ' · ' : ''}<a href={`/topics/${o.slug}/`}>{o.name}</a></>)}</p>

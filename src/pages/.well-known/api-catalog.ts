@@ -1,4 +1,4 @@
-import { items, agents, cats, abs, slugify } from '../../lib/site';
+import { items, agents, cats, abs, slugify, topics, topicItems } from '../../lib/site';
 // RFC 9727 API catalog: one well-known URL where agents and crawlers can discover every
 // machine-readable endpoint this site offers (dataset, feeds, llms.txt, Markdown, search),
 // as an RFC 9264 linkset. The homepage advertises it with Link: rel="api-catalog".
@@ -31,6 +31,7 @@ export async function GET() {
     ...eps.map(([p]) => ({ anchor: abs(p), 'service-doc': [doc], describedby: [about] })),
     { anchor: abs('/agents/'), item: agents.map(a => ({ href: abs(`/agents/${slugify(a)}/rss.xml`), type: 'application/rss+xml', title: `${a} use cases (RSS)` })) },
     { anchor: abs('/categories/'), item: cats.map(c => ({ href: abs(`/categories/${slugify(c)}/rss.xml`), type: 'application/rss+xml', title: `${c} use cases (RSS)` })) },
+    { anchor: abs('/topics/'), item: topics.filter(t => topicItems(t).length >= 3).map(t => ({ href: abs(`/topics/${t.slug}/rss.xml`), type: 'application/rss+xml', title: `${t.q} (RSS)` })) },
   ];
   return new Response(JSON.stringify({ linkset }, null, 2) + '\n', { headers: { 'Content-Type': 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"' } });
 }

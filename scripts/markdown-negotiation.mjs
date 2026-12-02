@@ -20,7 +20,7 @@ if (existsSync(f)) {
   // Markdown twins (/<dir>/<slug>.md) and per-entry JSON (/use-cases/<slug>.json) of hub pages, and of top pages (/<page>.md).
   const twin = `^/(${dirs.join('|')})/([^/.]+)\\.md$`, jsonTwin = '^/use-cases/([^/.]+)\\.json$', bibTwin = '^/use-cases/([^/.]+)\\.bib$';
   const topTwin = `^/(${pages.join('|')})\\.md$`;
-  const feeds = '^/((agents|categories)/[^/]+/rss\\.xml|rss\\.xml|feed\\.json)$';
+  const feeds = '^/((agents|categories|topics)/[^/]+/rss\\.xml|rss\\.xml|feed\\.json)$';
   const routes = [
     { src: hub, has: [md], dest: '/$1/$2.md', headers: { Vary: 'Accept' } },
     { src: top, has: [md], dest: '/$1.md', headers: { Vary: 'Accept' } },

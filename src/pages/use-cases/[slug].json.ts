@@ -1,4 +1,4 @@
-import { items, slugify, abs, lastUpdated, NAME, relatedTo, sourceType, sourceLabel, sourceAuthor } from '../../lib/site';
+import { items, slugify, abs, lastUpdated, NAME, relatedTo, sourceType, sourceLabel, sourceAuthor, topicsFor, topicItems } from '../../lib/site';
 // One small JSON document per use case at /use-cases/<slug>.json, so an agent or answer engine
 // that needs a single entry (to cite it, check its source or show a card) can fetch a few hundred
 // bytes instead of the whole dataset or the HTML page. Linked from each page with
@@ -13,6 +13,7 @@ export async function GET({ props }: { props: { d: (typeof items)[number] } }) {
     description: d.description,
     category: { name: d.category, url: abs(`/categories/${slugify(d.category)}/`) },
     agents: d.tools.map(a => ({ name: a, url: abs(`/agents/${slugify(a)}/`) })),
+    topics: topicsFor(d).filter(t => topicItems(t).length >= 3).map(t => ({ name: t.name, url: abs(`/topics/${t.slug}/`), rss: abs(`/topics/${t.slug}/rss.xml`) })),
     niche: !!d.niche,
     added: d.added || null,
     updated: modified,

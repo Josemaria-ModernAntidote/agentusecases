@@ -4591,5 +4591,84 @@
     "slug": "chatting-over-a-meshtastic-radio-mesh-from-irc-a-quick-claude-port-of-the-meshtastic-cli-to-go-grows-into-an-irc-bouncer-for-the-mesh",
     "niche": true,
     "added": "2026-12-01"
+  },
+  {
+    "title": "A weekend farm's furnace stalls at 54°F, 1.5 hours away: a Grok Bot diagnoses it from photos, plans a one-trip parts order and phones the supplier",
+    "description": "DonTheMan (@Currmeister) keeps an eye on his weekend farm, about 1.5 hours from home, through an ecobee thermostat. On November 24 it sent a heating alert: the Intertherm furnace was running but the house sat around 54°F with outside temperatures in the 20s and 30s. His Grok Bot identified the control board from photos, found the current replacement part (Nordyne 920915A) and reasoned that a flat 54°F meant the burner was struggling to light, not a bad thermostat. To avoid two three-hour round trips it suggested ordering all three likely culprits from SupplyHouse at once: the board, the hot-surface igniter and the flame sensor. When no confirmation email came and the online tracker could not find the order, the bot called SupplyHouse itself, and a rep confirmed the order, moved it to the right email and sent the UPS tracking. It wrote him a guide to the board's blink codes and swapping each part and watched the delivery daily. At the farm on November 28 the igniter never glowed; a new one fixed it, and the bot ordered a spare igniter (about $71) to keep on the shelf.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Currmeister/status/2126751841039843583",
+    "sourceName": "DonTheMan (@Currmeister) on X",
+    "slug": "a-weekend-farm-s-furnace-stalls-at-54-f-1-5-hours-away-a-grok-bot-diagnoses-it-from-photos-plans-a-one-trip-parts-order-and-phones-the-supplier",
+    "niche": true,
+    "added": "2026-12-02"
+  },
+  {
+    "title": "Instead of hiring the usual consultant, a Grok Bot named Karl plans the Christmas party: calls venues, books a bartender and a murder mystery",
+    "description": "Dennis Watkins (@dwatkinsics) normally hires a consultant every year to plan his Christmas party. This year he handed it to his Grok Bot, Karl. Karl found five venues, emailed some and called and spoke to others, booked the venue and a bartender and sent the Venmo payments (it has access to his 1Password). It also found several murder mystery companies, booked one, and built the full food and beverage list. So far the only thing Dennis has had to do himself is talk to the venue's event coordinator once.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/dwatkinsics/status/2127546376389091597",
+    "sourceName": "Dennis Watkins (@dwatkinsics) on X",
+    "slug": "instead-of-hiring-the-usual-consultant-a-grok-bot-named-karl-plans-the-christmas-party-calls-venues-books-a-bartender-and-a-murder-mystery",
+    "niche": true,
+    "added": "2026-12-02"
+  },
+  {
+    "title": "From stacking cubes to picking strawberries: City Farmers use Codex to train a robot arm whose model runs on a Raspberry Pi",
+    "description": "OpenAI Developers featured Isaiah Ballah (@IsaiahBallah) and Ian Wylie Hedrick (@ihwylie) of City Farmers, who used Codex to teach a robot arm to pick up and stack cubes. Codex helped them label and segment the training data, clean it up and train the model, and the model that moves the arm runs on a Raspberry Pi. The 91-second video also shows how they designed a gripper for a much more delicate job: picking strawberries.",
+    "category": "Physical World",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/OpenAIDevs/status/2127920075009302701",
+    "sourceName": "OpenAI Developers (@OpenAIDevs) on X",
+    "slug": "from-stacking-cubes-to-picking-strawberries-city-farmers-use-codex-to-train-a-robot-arm-whose-model-runs-on-a-raspberry-pi",
+    "niche": true,
+    "added": "2026-12-02"
+  },
+  {
+    "title": "A Grok Bot that phones elderly parents at pill time until they say they took it catches a dad who misunderstood his dose",
+    "description": "Brian Roemmele (@BrianRoemmele) built Take Your Pills, a Grok Bot that calls a parent or grandparent at each dose time, reads the reminder the family wrote, and stays on the line until they say yes, I took it. With no answer it leaves a voicemail and calls back 15 minutes later, then texts or calls chosen family members, and it sends a weekly log. He wrote a version for a friend who looks after two parents, her mother and her husband's father. After running for more than a week, it found the father did not understand his dose and medication, called the friend, and the family contacted his doctor. Roemmele says taking the pills the way the father thought could have caused a stroke.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/BrianRoemmele/status/2127898020012560602",
+    "sourceName": "Brian Roemmele (@BrianRoemmele) on X",
+    "slug": "a-grok-bot-that-phones-elderly-parents-at-pill-time-until-they-say-they-took-it-catches-a-dad-who-misunderstood-his-dose",
+    "niche": true,
+    "added": "2026-12-02"
+  },
+  {
+    "title": "A family that tries one new technology with the parents every Thanksgiving picks personal agents in 2026: mom's Grok Bot phones in the turkey order",
+    "description": "Every Thanksgiving Nikil Viswanathan (@nikil) and Tara Viswanathan try a new technology with their parents: NFTs in 2021 (dad flipped his for a profit), GPT-3 in 2022 (dad's first message was can you find my son a wife), Waymo in 2023, and vibecoded dashboards for analyzing their blood tests with Claude Code and Cursor in 2025. For 2026 it was personal agents that make outbound calls. Dad's Meta Muse bought him an Alexa, mom's Grok Bot called and ordered the turkey, and Nikil's own AI sidekick, Dave the Minion (@davehappyminion), called to book a doctor's appointment and bought himself a phone charger.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot",
+      "Meta Muse"
+    ],
+    "source": "https://x.com/nikil/status/2127146133726036062",
+    "sourceName": "Nikil (@nikil) on X",
+    "slug": "a-family-that-tries-one-new-technology-with-the-parents-every-thanksgiving-picks-personal-agents-in-2026-mom-s-grok-bot-phones-in-the-turkey-order",
+    "niche": true,
+    "added": "2026-12-02"
+  },
+  {
+    "title": "An old Amazon Echo, its Alexa swapped for open-source echo-dot-assist, becomes a realtime voice for a developer's Hermes Agent",
+    "description": "A software developer, svaki (@svaki999), hacked an Amazon Echo so he can talk to his Hermes agent in real time. He joined two open-source projects: echo-dot-assist, which replaces Alexa on older Echo Dots and Echos with a small local daemon while keeping Amazon's microphone processing and wake word engine, and hermes-talk, a realtime duplex voice layer for Hermes Agent. He says both of his pull requests to make them work together were merged, and he posted a video of the setup.",
+    "category": "Physical World",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/svaki999/status/2127895797685477730",
+    "sourceName": "svaki (@svaki999) on X",
+    "slug": "an-old-amazon-echo-its-alexa-swapped-for-open-source-echo-dot-assist-becomes-a-realtime-voice-for-a-developer-s-hermes-agent",
+    "niche": true,
+    "added": "2026-12-02"
   }
 ]
