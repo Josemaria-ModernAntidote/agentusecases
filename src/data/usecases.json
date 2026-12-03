@@ -3525,20 +3525,6 @@
     "added": "2026-11-16"
   },
   {
-    "title": "A girl dad who didn't want to buy a Roblox skin has Claude Code rig a Creative Commons 3D model as his own avatar",
-    "description": "Matt Burnett, a software engineer and girl dad in Portland, Oregon, got pulled into Roblox when his daughter started playing. Rather than buy a skin for his own avatar, he found a Creative Commons 3D model and had Claude Code rig it, running on Sonnet 5.5 at medium effort, then posted a video of the result.",
-    "category": "Hobbies & Games",
-    "tools": [
-      "Claude Code"
-    ],
-    "source": "https://x.com/_mawburn/status/2121447884826751433",
-    "sourceName": "X (@_mawburn)",
-    "slug": "a-girl-dad-who-didn-t-want-to-buy-a-roblox-skin-has-claude-code-rig-a-creative-commons-3d-model-as-his-own-avatar",
-    "niche": true,
-    "added": "2026-11-16",
-    "updated": "2026-11-22"
-  },
-  {
     "title": "Codex builds a cozy fishing game with 200 fish for a Pimoroni PicoSystem handheld and automates its flashing over USB",
     "description": "Danny Prevoznik built a cozy fishing game for his Pimoroni PicoSystem handheld, using OpenAI Codex to write all the software remotely on his Raspberry Pi 5 over Tailscale. Updating the firmware meant physically holding X while powering on to enter recovery mode, so Codex wrote a script that does it over USB, and the whole build and flash process now runs headlessly. The game has 200 fish, 10 regions and a village aquarium, and he shared the flashing script for other PicoSystem owners.",
     "category": "Hobbies & Games",
@@ -4670,5 +4656,96 @@
     "slug": "an-old-amazon-echo-its-alexa-swapped-for-open-source-echo-dot-assist-becomes-a-realtime-voice-for-a-developer-s-hermes-agent",
     "niche": true,
     "added": "2026-12-02"
+  },
+  {
+    "title": "A hobbyist's Claude preps a blind black-hole search for Gaia DR4 release day, and all 11 of its leads turn up on ESA's own candidate list",
+    "description": "Derek (drgath on Hacker News), a software engineer who says he is not an astronomer, had Claude prepare to hunt for dormant black hole candidates in ESA's Gaia DR4 data before it came out on December 2, 2026. Claude did the prep work, locked its search plan in advance and queued the search to run automatically on release. Neither he nor Claude realized ESA had already announced its own candidates with the release; when that surfaced mid-hunt, all 11 of Claude's leads were on ESA's list, and it had independently picked out about half (14 of 26) of the Gaia team's top candidates. It runs inside Transit Trials, his hobby project built alongside a vetting toolkit called DIPLO, and he makes no claim of discoveries or confirmations. He also started an r/VibeAstronomy subreddit for others doing the same.",
+    "category": "Research & Learning",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://news.ycombinator.com/item?id=50736008",
+    "sourceName": "Show HN",
+    "slug": "a-hobbyist-s-claude-preps-a-blind-black-hole-search-for-gaia-dr4-release-day-and-all-11-of-its-leads-turn-up-on-esa-s-own-candidate-list",
+    "niche": true,
+    "added": "2026-12-03"
+  },
+  {
+    "title": "A ham with two $40 Baofeng UV-5RM handhelds has his Grok Bot vet, back up and flash custom firmware that adds texting and a spectrum view",
+    "description": "Dawk O'Shiel (@Dawk_OShiel) keeps radios for grid-down communications. He had his Grok Bot run the whole process of flashing custom firmware onto both of his Baofeng UV-5RM handhelds from his Mac: it vetted the firmware first, backed up both radios, checked the bootloader, and only flashed when he said go. Both radios went through cleanly on the first try in about fifteen minutes, and the $40, 10 W handhelds gained radio-to-radio text messaging, a spectrum view, a band sweep, a fox hunt mode, a repeater finder and a real channel manager. His advice to other hams: check the hold-8 screen for 5RHNRFB-YP07 first, back up the radio, and keep it locked to the ham bands.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Dawk_OShiel/status/2128169880205635684",
+    "sourceName": "Dawk O'Shiel (@Dawk_OShiel) on X",
+    "slug": "a-ham-with-two-40-baofeng-uv-5rm-handhelds-has-his-grok-bot-vet-back-up-and-flash-custom-firmware-that-adds-texting-and-a-spectrum-view",
+    "niche": true,
+    "added": "2026-12-03"
+  },
+  {
+    "title": "A church's Sunday sermon clips itself: a Grok Bot finds the pulpit from camera cuts and the transcript, trims the video and posts it to YouTube and the website",
+    "description": "Michael Spencer (@altarandhearth), a software engineer, had built a custom app for his church a couple of years ago to trim sermon videos out of full service recordings, but someone still had to find the start and end of the sermon by hand. Now his Grok Bot handles the whole job. A webhook fires whenever a new service recording appears; the bot skims the video for where the camera cuts to and from the pulpit as a rough starting point, transcribes around those points to find the exact start of the pulpit greeting and the end of the sermon, and clips it out. Then it uploads the sermon to YouTube and posts it on the church website too.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/altarandhearth/status/2128327363616215303",
+    "sourceName": "Michael Spencer (@altarandhearth) on X",
+    "slug": "a-church-s-sunday-sermon-clips-itself-a-grok-bot-finds-the-pulpit-from-camera-cuts-and-the-transcript-trims-the-video-and-posts-it-to-youtube-and-the-website",
+    "niche": true,
+    "added": "2026-12-03"
+  },
+  {
+    "title": "Will the goat farm get a white Christmas? A Grok Bot crew digs through 60+ years of NOAA records for one Tennessee county and puts the odds at about 5%",
+    "description": "Darin (@DarinRMcClure), a goat herder in Overton County, Tennessee, had his Grok Bot crew dig through more than 60 years of NOAA weather records to answer a seasonal question: how likely is a white Christmas on the farm? The answer was about 5% this year. Only 5 white Christmases have been confirmed there since 1948, the biggest in 1962 with 4 inches, while up on the plateau the odds are 10 to 13%. As he put it, the goats are hoping anyway.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/DarinRMcClure/status/2127825662660808974",
+    "sourceName": "Darin (@DarinRMcClure) on X",
+    "slug": "will-the-goat-farm-get-a-white-christmas-a-grok-bot-crew-digs-through-60-years-of-noaa-records-for-one-tennessee-county-and-puts-the-odds-at-about-5",
+    "niche": true,
+    "added": "2026-12-03"
+  },
+  {
+    "title": "A Grok Bot reading a 67-year-old dad's lab email flags potassium at 6.4, links it to a new pill, a salt substitute and ibuprofen, and sends the family to the ER",
+    "description": "Albus (@0xAlbus) had connected his 67-year-old father's email to his Grok Bot just in case. Three weeks after the father started a new blood pressure medication, a routine blood test came back while he was asleep. At 6:40 a.m. the bot read the results the moment they hit the inbox: potassium 6.4 against a normal range of 3.5 to 5.0, with kidney numbers rising since the last test. It checked his prescriptions (lisinopril can raise potassium), his grocery orders (he had switched to a potassium chloride salt substitute) and his pharmacy orders (ibuprofen for his knee, which stresses the kidneys), said it could be a lab error but not to wait for the doctor, and sent an emergency alert with the ER number and a route from his home to his dad's to the ER. At the ER a recheck read 6.3 and the EKG already showed changes; his father was treated, his blood pressure medication was stopped and he was admitted, and the post says he is now stable. His doctor called about the results almost four hours after they had arrived at the ER.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/0xAlbus/status/2128142273984565320",
+    "sourceName": "Albus (@0xAlbus) on X",
+    "slug": "a-grok-bot-reading-a-67-year-old-dad-s-lab-email-flags-potassium-at-6-4-links-it-to-a-new-pill-a-salt-substitute-and-ibuprofen-and-sends-the-family-to-the-er",
+    "niche": true,
+    "added": "2026-12-03"
+  },
+  {
+    "title": "A Melbourne agency owner runs about 2,900 Hermes sessions from a 2012 Mac mini called Wally, from voice-note posts to a client clinic's read-only invoice checker",
+    "description": "Jim Stewart (@jimboot) runs StewArt Media, a small digital agency in Melbourne, and has had about 2,900 Hermes Agent sessions since March, more than 800 of them scheduled jobs. Wally, a 2012 Mac mini running Linux on his Tailscale network, stays on for scheduled jobs and takes his iMessages; a Git repo of markdown files is the memory, with about 280 skills and a rules file of what it may do alone. It builds his morning brief, turns client emails into ClickUp tasks and draft replies that he approves, lays out his Thursday rollover read-only, and runs a CFO profile connected to Xero. Voice notes sent to Wally become drafts in a voice built from 845 of his blog posts since 2007. One client, an allied health clinic, got its own isolated, read-only Hermes that checks every appointment has been invoiced and messages the owner a daily count. At home it researched a perfume gift for his wife, ruled out grey-market sites and handed checkout back to him, and turned an aerial photo of their block into house designs. His wife runs her own separate Hermes for the family finances.",
+    "category": "Small Business",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/jimboot/status/2127901536919691530",
+    "sourceName": "Jim Stewart (@jimboot) on X",
+    "slug": "a-melbourne-agency-owner-runs-about-2-900-hermes-sessions-from-a-2012-mac-mini-called-wally-from-voice-note-posts-to-a-client-clinic-s-read-only-invoice-checker",
+    "niche": true,
+    "added": "2026-12-03"
+  },
+  {
+    "title": "A Vermont youth basketball coach's Grok Bot researches 600+ local businesses for jersey sponsors, drafts every ask and raises over $3,000",
+    "description": "Justin Fredette (@justinfredette), an Army veteran in Vermont who coaches youth basketball, works full time and has two kids, needed new jerseys for his son's team. His rule is that the Grok Bot drafts and waits for his yes. It got 5 local quotes and found the 3 best online retailers for quality and price so they knew the real goal; after they picked a jersey and got samples, it researched more than 600 businesses within driving distance of the school district, put past sponsors of community events and sports programs at the top, found contact details for each and drafted personalized outreach based on each business's website and social profiles. It set up a follow-up sequence, drafted a reply to every no, and kept a live spreadsheet and the group text with the other coaches and the athletic director up to date. They raised over $3,000.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/justinfredette/status/2126668683120382009",
+    "sourceName": "Justin Fredette (@justinfredette) on X",
+    "slug": "a-vermont-youth-basketball-coach-s-grok-bot-researches-600-local-businesses-for-jersey-sponsors-drafts-every-ask-and-raises-over-3-000",
+    "niche": true,
+    "added": "2026-12-03"
   }
 ]

@@ -16,12 +16,15 @@ const prev = sameCat.length > 1 ? sameCat[(ci - 1 + sameCat.length) % sameCat.le
 const next = sameCat.length > 2 ? sameCat[(ci + 1) % sameCat.length] : null;
 const cite = `${NAME}. (${(d.added ?? modified).slice(0, 4)}). ${d.title}. Retrieved from ${abs(path)} (original source: ${d.source})`;
 const auth = sourceAuthor(d);
+// Open Graph article metadata (ogp.me article:*): publish and correction dates, section and tags,
+// read by Bing, LinkedIn, Facebook, Slack and answer engines that parse OG rather than JSON-LD.
+const ogMeta: [string, string][] = [...(d.added ? [['article:published_time', d.added] as [string, string]] : []), ['article:modified_time', modified], ['og:updated_time', modified], ['article:section', d.category], ...[...d.tools, ...tps.map(t => t.name)].map(t => ['article:tag', t] as [string, string])];
 const ld = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, url: abs(path), ...(d.added ? { datePublished: d.added } : {}), dateModified: modified, mainEntityOfPage: { '@type': 'WebPage', '@id': abs(path) }, author: { '@type': 'Organization', name: NAME, url: abs('/') }, image: { '@type': 'ImageObject', url: abs(`/og/${d.slug}.png`), width: 1200, height: 630 }, articleSection: d.category, keywords: [...d.tools, d.category].join(', '), about: d.tools.map(agentRef), isPartOf: { '@type': 'CollectionPage', name: `${d.category} AI agent use cases`, url: abs(`/categories/${slugify(d.category)}/`) }, isBasedOn: sourceLd(d), citation: sourceLd(d), creditText: cite, copyrightNotice: `Summary by ${NAME}; original content belongs to its author at ${d.source}`, publisher: { '@type': 'Organization', name: NAME, url: abs('/') }, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lead'] } },
   crumbs([['Home', '/'], [d.category, `/categories/${slugify(d.category)}/`], [d.title, path]])
 ];
 ---
-<Base title={title} desc={desc} path={path} ld={ld} type="article" md={`/use-cases/${d.slug}.md`} json={`/use-cases/${d.slug}.json`} bib={`/use-cases/${d.slug}.bib`} meta={citationMeta(d)} image={`/og/${d.slug}.png`} imageAlt={`${d.title} (${d.tools.join(", ")} use case)`}>
+<Base title={title} desc={desc} path={path} ld={ld} type="article" md={`/use-cases/${d.slug}.md`} json={`/use-cases/${d.slug}.json`} bib={`/use-cases/${d.slug}.bib`} meta={citationMeta(d)} ogMeta={ogMeta} image={`/og/${d.slug}.png`} imageAlt={`${d.title} (${d.tools.join(", ")} use case)`}>
 <p class="bc"><a href="/">Home</a> › <a href={`/categories/${slugify(d.category)}/`}>{d.category}</a> › {d.title}</p>
 <article>
 <h1>{d.title}</h1>
