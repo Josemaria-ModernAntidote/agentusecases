@@ -30,6 +30,8 @@ if (existsSync(f)) {
     { src: '^/$', headers: { Vary: 'Accept', Link: '</llms.txt>; rel="alternate"; type="text/plain", </.well-known/api-catalog>; rel="api-catalog"' }, continue: true },
     // RFC 9727 API catalog: serve the extensionless file with its linkset media type.
     { src: '^/\\.well-known/api-catalog/?$', headers: { 'Content-Type': 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"', 'Access-Control-Allow-Origin': '*' }, continue: true },
+    // NLWeb Schema Feed: static .jsonl files have no default media type on Vercel, so name it (JSON Lines).
+    { src: '^/schema-feed\\.jsonl$', headers: { 'Content-Type': 'application/jsonl; charset=utf-8' }, continue: true },
     // MCP discovery: Server Card (extensionless, at /mcp/server-card and the legacy .well-known path) and AI Catalog media types.
     { src: '^/(mcp/server-card|\\.well-known/mcp/server-card\\.json)/?$', headers: { 'Content-Type': 'application/mcp-server-card+json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     { src: '^/\\.well-known/ai-catalog\\.json$', headers: { 'Content-Type': 'application/ai-catalog+json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
