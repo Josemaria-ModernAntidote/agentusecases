@@ -12,6 +12,8 @@ export async function GET() {
     [`/use-cases/${items[items.length - 1].slug}.bib`, 'application/x-bibtex', 'One use case as a BibTeX @misc record (pattern /use-cases/<slug>.bib) for LaTeX and reference managers'],
     ['/use-cases.csv', 'text/csv', 'Full dataset as CSV, one row per use case'],
     ['/croissant.json', 'application/ld+json', 'Croissant 1.0 (MLCommons) dataset metadata: schema.org Dataset plus a typed description of every CSV column, with the CSV sha256, for ML tooling and dataset search'],
+    ['/schema-feed.jsonl', 'application/jsonl', 'NLWeb Schema Feed: the schema.org Article JSON-LD of every use case, one object per line (the same object each page embeds)'],
+    ['/schemamap.xml', 'application/xml', 'Schema Map (NLWeb Schema Feeds) listing the schema.org JSONL feed and the RSS feed, advertised by Schemamap: in robots.txt'],
     ['/feed.json', 'application/feed+json', 'JSON Feed 1.1 of every use case, newest first'],
     ['/rss.xml', 'application/rss+xml', 'RSS feed of new use cases'],
     ['/llms.txt', 'text/plain', 'llms.txt summary index for AI assistants'],

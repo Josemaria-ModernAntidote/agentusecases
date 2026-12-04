@@ -4747,5 +4747,97 @@
     "slug": "a-vermont-youth-basketball-coach-s-grok-bot-researches-600-local-businesses-for-jersey-sponsors-drafts-every-ask-and-raises-over-3-000",
     "niche": true,
     "added": "2026-12-03"
+  },
+  {
+    "title": "A cat owner's Grok Bot phones every emergency vet nearby about urgency, price and wait times and finds a closer one in time for a urinary blockage",
+    "description": "ThreatSage (@ThreatSage), who posts about cybersecurity and threat intel, noticed his cat Dante struggling in the litter box with bloody discharge late at night. His Grok Bot, which he named Asimov, ran through the symptoms with him and gave recommendations, then called all the emergency vets in his area to ask how urgent it was, what it would cost and how long the wait was. It turned up an emergency vet closer to his house that he did not know existed. The staff told him they got Dante there just in time: his bladder was hard and could have ruptured. He posted an update the next day that Dante was getting treatment.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/ThreatSage/status/2128180314111709455",
+    "sourceName": "ThreatSage (@ThreatSage) on X",
+    "slug": "a-cat-owner-s-grok-bot-phones-every-emergency-vet-nearby-about-urgency-price-and-wait-times-and-finds-a-closer-one-in-time-for-a-urinary-blockage",
+    "niche": true,
+    "added": "2026-12-04"
+  },
+  {
+    "title": "A solo dev builds Rob a Garden, a browser game where you steal seeds and grow your own garden, 100% with Claude Code and hits 700k plays in 5 weeks",
+    "description": "Thomas Tschinkel (@Tschinkel_), a solo developer making free-to-play games with AI, built Rob a Garden, a three.js browser game where you sneak into gardens, steal seeds and grow them into a garden of your own. He says it was built 100% with Claude Code (Claude Pro, Opus 5.5), with every 3D asset made by Claude directly in code and only the thumbnails made in ChatGPT. The first version took 4 days; his job was writing specs, playtesting and deciding. It reached 700k plays on CrazyGames in 5 weeks with nothing spent on marketing. His recipe: check what is trending on Roblox, add one small twist (steal eggs becomes steal seeds) and build it in a few days.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/Tschinkel_/status/2127787897739006382",
+    "sourceName": "Thomas Tschinkel (@Tschinkel_) on X",
+    "slug": "a-solo-dev-builds-rob-a-garden-a-browser-game-where-you-steal-seeds-and-grow-your-own-garden-100-with-claude-code-and-hits-700k-plays-in-5-weeks",
+    "niche": true,
+    "added": "2026-12-04"
+  },
+  {
+    "title": "A cybersecurity consultant rebuilds his Belgian village of Smetlede in 3D with Codex and Claude Code, down to the café walls, crop seasons and his own house",
+    "description": "Yoshi Parlevliet, a cybersecurity consultant and not a game developer, directed OpenAI Codex and Claude Code to build Brieltje, a walkable 3D model of the village of Smetlede (Lede, Belgium) and the hamlet of Briel that runs in the browser, alone or with up to 16 friends. The agents wrote the game, the data tools and the Blender scripts. More than 80 buildings are modeled by hand from street-level photos, including the church square, the school, the Sparrenhof café and his own house with its orchard and beech hedge. Maize, cereals and beet grow and get harvested with the calendar, the sun sits as high as it really does over Smetlede that day, and rain leaves puddles that dry. There are Paintball and co-op Zombies modes, a big-screen watch page for local game nights, and a DECISIONS.md explaining every choice.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "OpenAI Codex",
+      "Claude Code"
+    ],
+    "source": "https://github.com/yopazerbot/brieltje",
+    "sourceName": "Yoshi Parlevliet (yopazerbot/brieltje) on GitHub",
+    "slug": "a-cybersecurity-consultant-rebuilds-his-belgian-village-of-smetlede-in-3d-with-codex-and-claude-code-down-to-the-caf-walls-crop-seasons-and-his-own-house",
+    "niche": true,
+    "added": "2026-12-04"
+  },
+  {
+    "title": "A Hokkaido farmer builds tractor autosteer from a Raspberry Pi, his phone and open-source AgOpenGPS instead of buying a packaged system",
+    "description": "Tomiyasu (@tomiyasu16), a director at a farm in Biratori, Hokkaido that grows broccoli, green onions and soybeans, assumed tractor autosteer was something you could only buy as a finished package. Working with Leave a Nest Knowledge (@danielvoTech), he used AI plus open-source software to build his own autosteer app. It started on a tablet; now a Raspberry Pi is the computer and his own smartphone is the screen, and the tractor steers itself. He says it costs less than off-the-shelf systems while being practical enough for real use, and thanked OpenAI's developer team; Danny Bernstein of Reservoir Farms, sharing it, describes the rig as an RTK antenna, a motorized steering wheel and AgOpenGPS with the app built with Codex.",
+    "category": "Physical World",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/tomiyasu16/status/2127747947215593762",
+    "sourceName": "Tomiyasu (@tomiyasu16) on X",
+    "slug": "a-hokkaido-farmer-builds-tractor-autosteer-from-a-raspberry-pi-his-phone-and-open-source-agopengps-instead-of-buying-a-packaged-system",
+    "niche": true,
+    "added": "2026-12-04"
+  },
+  {
+    "title": "An Adelaide web tradie's Grok Bot sends a 6am beach heads-up with the weather and any shark sightings before she decides to swim",
+    "description": "Milena Vujnic (@MilenaTheGreat), an Adelaide-based \"digital tradie\" who helps small businesses online, set up a morning routine on her Grok Bot one day and got her first result at 6am the next: a beach heads-up with the weather report and an alert for any shark sightings, in case she decides to go for a swim. She posted the view from the beach as proof, and had her Grok Bot put the post on her feed as a test.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/MilenaTheGreat/status/2128295752007049450",
+    "sourceName": "Milena Vujnic (@MilenaTheGreat) on X",
+    "slug": "an-adelaide-web-tradie-s-grok-bot-sends-a-6am-beach-heads-up-with-the-weather-and-any-shark-sightings-before-she-decides-to-swim",
+    "niche": true,
+    "added": "2026-12-04"
+  },
+  {
+    "title": "A solo founder's Grok Bot phones GoDaddy support for 8 minutes 41 seconds about a missed renewal and gets a $124 refund",
+    "description": "John Boyle (@johnboyle), a Seattle founder who runs his company solo with a team of Grok Bots, had his Grok Bot call GoDaddy to ask for a refund on a service renewal he had missed. It spoke with a support rep named Seth for 8 minutes and 41 seconds and got him $124 back. He shared the account validation codes through the app's UI mid-call, could listen to the recording afterwards, and says the call used about half a percent of his usage.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/johnboyle/status/2128210017576988809",
+    "sourceName": "John Boyle (@johnboyle) on X",
+    "slug": "a-solo-founder-s-grok-bot-phones-godaddy-support-for-8-minutes-41-seconds-about-a-missed-renewal-and-gets-a-124-refund",
+    "niche": true,
+    "added": "2026-12-04"
+  },
+  {
+    "title": "A Chicago app founder's Grok Bot digs through a year of phone bills, argues in support chat and files FCC complaints until the carrier agrees to a refund",
+    "description": "Rishabh Tayal (@Rishabh_Tayal), a Chicago Shopify app founder, had a billing mistake his cellular carrier had dragged its feet on for a year. His Grok Bot went through his bills, worked out exactly what he was owed, pushed back in the carrier's support chat and filed complaints with the FCC. The carrier then called him and agreed to refund him, which he says means the bot paid for itself.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Rishabh_Tayal/status/2127844214725652917",
+    "sourceName": "Rishabh Tayal (@Rishabh_Tayal) on X",
+    "slug": "a-chicago-app-founder-s-grok-bot-digs-through-a-year-of-phone-bills-argues-in-support-chat-and-files-fcc-complaints-until-the-carrier-agrees-to-a-refund",
+    "niche": true,
+    "added": "2026-12-04"
   }
 ]

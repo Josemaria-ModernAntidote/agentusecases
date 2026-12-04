@@ -374,3 +374,12 @@ export const citationMeta = (d: Entry): [string, string][] => {
     ['DC.rights', abs('/license.xml')],
   ];
 };
+
+// The schema.org Article for one use case: the JSON-LD on its page and, line for line, its record in
+// the NLWeb Schema Feed (/schema-feed.jsonl), so both always say the same thing.
+export const articleLd = (d: (typeof items)[number]) => {
+  const path = `/use-cases/${d.slug}/`;
+  const modified = (d as any).updated ?? d.added ?? lastUpdated;
+  const cite = `${NAME}. (${(d.added ?? modified).slice(0, 4)}). ${d.title}. Retrieved from ${abs(path)} (original source: ${d.source})`;
+  return { '@context': 'https://schema.org', '@type': 'Article', '@id': abs(`${path}#article`), headline: d.title, description: d.description, url: abs(path), ...(d.added ? { datePublished: d.added } : {}), dateModified: modified, mainEntityOfPage: { '@type': 'WebPage', '@id': abs(path) }, author: { '@type': 'Organization', name: NAME, url: abs('/') }, image: { '@type': 'ImageObject', url: abs(`/og/${d.slug}.png`), width: 1200, height: 630 }, articleSection: d.category, keywords: [...d.tools, d.category].join(', '), about: d.tools.map(agentRef), isPartOf: { '@type': 'CollectionPage', name: `${d.category} AI agent use cases`, url: abs(`/categories/${slugify(d.category)}/`) }, isBasedOn: sourceLd(d), citation: sourceLd(d), creditText: cite, copyrightNotice: `Summary by ${NAME}; original content belongs to its author at ${d.source}`, publisher: { '@type': 'Organization', name: NAME, url: abs('/') }, license: abs('/license.xml'), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lead'] } };
+};

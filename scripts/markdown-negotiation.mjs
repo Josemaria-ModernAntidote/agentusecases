@@ -13,7 +13,7 @@ if (existsSync(f)) {
   // Top-level pages /<page>/ with a twin at /<page>.md.
   const pages = ['new', 'niche', 'stats', 'archive', 'compare', 'sources', 'topics', 'use-cases', 'authors'].filter(p => existsSync(`${root}/${p}.md`));
   const hub = `^/(${dirs.join('|')})/([^/.]+)/?$`, top = `^/(${pages.join('|')})/?$`;
-  const cors = '^/(.*\\.(json|md|txt|csv|xml|bib)|\\.well-known/llms\\.txt)$';
+  const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|jsonl)|\\.well-known/llms\\.txt)$';
   // WebSub discovery at the protocol layer: every feed advertises its hub and canonical self URL
   // (the feeds also carry them in-document: atom:link in RSS, hubs in the JSON Feed).
   const lic = '<https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"';

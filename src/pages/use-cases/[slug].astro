@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { items, slugify, crumbs, abs, lastUpdated, NAME, clip, relatedTo, topicsFor, topicItems, sourceType, sourceLabel, sourceLd, sourceAuthor, agentRef, authorAnchor, citationMeta, bibtex } from '../../lib/site';
+import { items, slugify, crumbs, abs, lastUpdated, NAME, clip, relatedTo, topicsFor, topicItems, sourceType, sourceLabel, sourceLd, sourceAuthor, agentRef, authorAnchor, citationMeta, bibtex, articleLd } from '../../lib/site';
 export function getStaticPaths() { return items.map(d => ({ params: { slug: d.slug }, props: { d } })); }
 const { d } = Astro.props;
 const by = d.tools.join(', ');
@@ -20,7 +20,7 @@ const auth = sourceAuthor(d);
 // read by Bing, LinkedIn, Facebook, Slack and answer engines that parse OG rather than JSON-LD.
 const ogMeta: [string, string][] = [...(d.added ? [['article:published_time', d.added] as [string, string]] : []), ['article:modified_time', modified], ['og:updated_time', modified], ['article:section', d.category], ...[...d.tools, ...tps.map(t => t.name)].map(t => ['article:tag', t] as [string, string])];
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, url: abs(path), ...(d.added ? { datePublished: d.added } : {}), dateModified: modified, mainEntityOfPage: { '@type': 'WebPage', '@id': abs(path) }, author: { '@type': 'Organization', name: NAME, url: abs('/') }, image: { '@type': 'ImageObject', url: abs(`/og/${d.slug}.png`), width: 1200, height: 630 }, articleSection: d.category, keywords: [...d.tools, d.category].join(', '), about: d.tools.map(agentRef), isPartOf: { '@type': 'CollectionPage', name: `${d.category} AI agent use cases`, url: abs(`/categories/${slugify(d.category)}/`) }, isBasedOn: sourceLd(d), citation: sourceLd(d), creditText: cite, copyrightNotice: `Summary by ${NAME}; original content belongs to its author at ${d.source}`, publisher: { '@type': 'Organization', name: NAME, url: abs('/') }, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lead'] } },
+  articleLd(d),
   crumbs([['Home', '/'], [d.category, `/categories/${slugify(d.category)}/`], [d.title, path]])
 ];
 ---

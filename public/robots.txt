@@ -65,5 +65,7 @@ Allow: /
 # RSS: https://agent-uses.com/rss.xml
 # Site search (OpenSearch): https://agent-uses.com/opensearch.xml
 # Markdown twin of every page: https://agent-uses.com/sitemap-markdown.xml
+# NLWeb Schema Feed: every use case's schema.org JSON-LD, one per line: https://agent-uses.com/schema-feed.jsonl
 Sitemap: https://agent-uses.com/sitemap-index.xml
 Sitemap: https://agent-uses.com/sitemap-markdown.xml
+Schemamap: https://agent-uses.com/schemamap.xml
