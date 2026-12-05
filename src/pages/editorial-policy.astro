@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { items, editorialPolicy, policyLd, POLICY_PATH, crumbs, abs, NAME, lastUpdated } from '../lib/site';
+// Editorial policy: inclusion rules, verification, corrections and removals. Referenced as
+// publishingPrinciples / verificationFactCheckingPolicy / correctionsPolicy in the JSON-LD.
+const secs = editorialPolicy();
+const desc = `How ${NAME} chooses, verifies, corrects and removes its ${items.length} source-linked AI agent use cases, and how to report an error.`;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': abs(POLICY_PATH), name: `Editorial policy | ${NAME}`, description: desc, url: abs(POLICY_PATH), dateModified: lastUpdated, isPartOf: { '@type': 'WebSite', name: NAME, url: abs('/') }, about: { '@type': 'Organization', name: NAME, url: abs('/'), ...policyLd }, hasPart: secs.map(s => ({ '@type': 'WebPageElement', '@id': abs(`${POLICY_PATH}#${s.id}`), name: s.h })) },
+  crumbs([['Home', '/'], ['Editorial policy', POLICY_PATH]])
+];
+---
+<Base title={`Editorial policy: how use cases are verified and corrected | ${NAME}`} desc={desc} path={POLICY_PATH} ld={ld} md="/editorial-policy.md">
+<p class="bc"><a href="/">Home</a> › Editorial policy</p>
+<h1>Editorial policy</h1>
+<p class="lead">How the {items.length} entries in this directory are chosen, checked against their sources, corrected and, when a source disappears, removed. Last updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href="/editorial-policy.md" type="text/markdown">Markdown version</a>.</p>
+<p class="mut">On this page: {secs.map((s, i) => <>{i ? ' · ' : ''}<a href={`#${s.id}`}>{s.h}</a></>)}</p>
+{secs.map(s => <section id={s.id}><h2>{s.h}</h2>{s.p.map(t => <p>{t}</p>)}</section>)}
+<p class="mut">See also: <a href="/about/">About &amp; FAQ</a> · <a href="/sources/">Use cases by source type</a> · <a href="/authors/">Original authors</a>.</p>
+</Base>

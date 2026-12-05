@@ -8,11 +8,11 @@ const desc = `A searchable directory of ${data.length} real AI agent use cases a
 const url = 'https://agent-uses.com/';
 const slugify = (s) => s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const ogImage = 'https://agent-uses.com/og.png';
-import { lastUpdated } from '../lib/site';
+import { lastUpdated, policyLd } from '../lib/site';
 const firstAdded = data.map(d => d.added).filter(Boolean).sort()[0] || lastUpdated;
 const ld = [
   { '@context':'https://schema.org','@type':'WebSite', name: 'AI Agent Use Cases', url: Astro.site ? new URL('/', Astro.site).href : 'https://agent-uses.com/', description: desc, potentialAction: { '@type':'SearchAction', target: { '@type':'EntryPoint', urlTemplate: (Astro.site ? new URL('/', Astro.site).href : 'https://agent-uses.com/') + '?q={search_term_string}' }, 'query-input':'required name=search_term_string' } },
-  { '@context':'https://schema.org','@type':'Organization', name: 'AI Agent Use Cases', url: Astro.site ? new URL('/', Astro.site).href : 'https://agent-uses.com/', logo: ogImage },
+  { '@context':'https://schema.org','@type':'Organization', name: 'AI Agent Use Cases', url: Astro.site ? new URL('/', Astro.site).href : 'https://agent-uses.com/', logo: ogImage, ...policyLd },
   { '@context':'https://schema.org','@type':'Dataset', name: 'AI Agent Use Cases dataset', url, description: `${data.length} real-world AI agent use cases across ${cats.length} categories and ${agents.length} agents (${agents.join(', ')}). Each entry has a title, description, category, agents used, date added and a link to its original public source.`, keywords: ['AI agents','AI agent use cases',...agents], isAccessibleForFree: true, creator: { '@type':'Organization', name: 'AI Agent Use Cases', url }, dateModified: lastUpdated, temporalCoverage: `${firstAdded}/${lastUpdated}`, variableMeasured: ['title','description','category','agents','niche','added','source'], distribution: [ { '@type':'DataDownload', encodingFormat: 'application/json', contentUrl: 'https://agent-uses.com/use-cases.json' }, { '@type':'DataDownload', encodingFormat: 'text/csv', contentUrl: 'https://agent-uses.com/use-cases.csv' }, { '@type':'DataDownload', encodingFormat: 'text/plain', contentUrl: 'https://agent-uses.com/llms-full.txt' }, { '@type':'DataDownload', encodingFormat: 'application/rss+xml', contentUrl: 'https://agent-uses.com/rss.xml' }, { '@type':'DataDownload', encodingFormat: 'application/feed+json', contentUrl: 'https://agent-uses.com/feed.json' } ], subjectOf: { '@type':'DigitalDocument', name: 'Croissant 1.0 metadata (MLCommons) for this dataset', encodingFormat: 'application/ld+json', url: 'https://agent-uses.com/croissant.json' } },
   { '@context':'https://schema.org','@type':'ItemList', name: title, itemListElement: data.map((d,i)=>({'@type':'ListItem',position:i+1,name:d.title,url:'https://agent-uses.com/use-cases/'+d.slug+'/'})) }
 ];
@@ -71,7 +71,7 @@ try{const r=await fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':
 m.textContent=d.ok?'Thanks! You are subscribed.':(d.error||'Something went wrong.');if(d.ok)f.reset();}catch{m.textContent='Something went wrong.';}});
 </script>
 <div class="sponsor"><span>⭐ Your product here. Reach builders exploring AI agents.</span><a class="btn" href="mailto:josemaria@mail.grokbot.com?subject=Sponsor%20AI%20Agent%20Use%20Cases">Sponsor this site</a></div>
-<footer>Every entry links to its original public source. Machine-readable list: <a href="/llms.txt">/llms.txt</a> · <a href="/llms-full.txt">/llms-full.txt</a> · <a href="/about/">About &amp; FAQ</a> · <a href="/sitemap-index.xml">Sitemap</a></footer>
+<footer>Every entry links to its original public source. Machine-readable list: <a href="/llms.txt">/llms.txt</a> · <a href="/llms-full.txt">/llms-full.txt</a> · <a href="/about/">About &amp; FAQ</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/sitemap-index.xml">Sitemap</a></footer>
 </div>
 <script>
 import { track } from '@vercel/analytics';

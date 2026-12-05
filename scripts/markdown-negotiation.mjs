@@ -11,7 +11,7 @@ if (existsSync(f)) {
   // Hubs whose every page /<dir>/<slug>/ has a twin at /<dir>/<slug>.md.
   const dirs = ['use-cases', 'agents', 'categories', 'compare', 'archive', 'topics'].filter(d => existsSync(`${root}/${d}`) && readdirSync(`${root}/${d}`).some(n => n.endsWith('.md')));
   // Top-level pages /<page>/ with a twin at /<page>.md.
-  const pages = ['new', 'niche', 'stats', 'archive', 'compare', 'sources', 'topics', 'use-cases', 'authors'].filter(p => existsSync(`${root}/${p}.md`));
+  const pages = ['new', 'niche', 'stats', 'archive', 'compare', 'sources', 'topics', 'use-cases', 'authors', 'editorial-policy'].filter(p => existsSync(`${root}/${p}.md`));
   const hub = `^/(${dirs.join('|')})/([^/.]+)/?$`, top = `^/(${pages.join('|')})/?$`;
   const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|jsonl)|\\.well-known/llms\\.txt)$';
   // WebSub discovery at the protocol layer: every feed advertises its hub and canonical self URL
@@ -32,6 +32,8 @@ if (existsSync(f)) {
     { src: '^/\\.well-known/api-catalog/?$', headers: { 'Content-Type': 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"', 'Access-Control-Allow-Origin': '*' }, continue: true },
     // NLWeb Schema Feed: static .jsonl files have no default media type on Vercel, so name it (JSON Lines).
     { src: '^/schema-feed\\.jsonl$', headers: { 'Content-Type': 'application/jsonl; charset=utf-8' }, continue: true },
+    // OpenSearch description: Vercel served it as generic application/xml; browsers and agents match the registered media type.
+    { src: '^/opensearch\\.xml$', headers: { 'Content-Type': 'application/opensearchdescription+xml; charset=utf-8' }, continue: true },
     // MCP discovery: Server Card (extensionless, at /mcp/server-card and the legacy .well-known path) and AI Catalog media types.
     { src: '^/(mcp/server-card|\\.well-known/mcp/server-card\\.json)/?$', headers: { 'Content-Type': 'application/mcp-server-card+json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     { src: '^/\\.well-known/ai-catalog\\.json$', headers: { 'Content-Type': 'application/ai-catalog+json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },

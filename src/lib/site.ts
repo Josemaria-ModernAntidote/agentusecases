@@ -381,5 +381,35 @@ export const articleLd = (d: (typeof items)[number]) => {
   const path = `/use-cases/${d.slug}/`;
   const modified = (d as any).updated ?? d.added ?? lastUpdated;
   const cite = `${NAME}. (${(d.added ?? modified).slice(0, 4)}). ${d.title}. Retrieved from ${abs(path)} (original source: ${d.source})`;
-  return { '@context': 'https://schema.org', '@type': 'Article', '@id': abs(`${path}#article`), headline: d.title, description: d.description, url: abs(path), ...(d.added ? { datePublished: d.added } : {}), dateModified: modified, mainEntityOfPage: { '@type': 'WebPage', '@id': abs(path) }, author: { '@type': 'Organization', name: NAME, url: abs('/') }, image: { '@type': 'ImageObject', url: abs(`/og/${d.slug}.png`), width: 1200, height: 630 }, articleSection: d.category, keywords: [...d.tools, d.category].join(', '), about: d.tools.map(agentRef), isPartOf: { '@type': 'CollectionPage', name: `${d.category} AI agent use cases`, url: abs(`/categories/${slugify(d.category)}/`) }, isBasedOn: sourceLd(d), citation: sourceLd(d), creditText: cite, copyrightNotice: `Summary by ${NAME}; original content belongs to its author at ${d.source}`, publisher: { '@type': 'Organization', name: NAME, url: abs('/') }, license: abs('/license.xml'), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lead'] } };
+  return { '@context': 'https://schema.org', '@type': 'Article', '@id': abs(`${path}#article`), headline: d.title, description: d.description, url: abs(path), ...(d.added ? { datePublished: d.added } : {}), dateModified: modified, mainEntityOfPage: { '@type': 'WebPage', '@id': abs(path) }, author: { '@type': 'Organization', name: NAME, url: abs('/') }, image: { '@type': 'ImageObject', url: abs(`/og/${d.slug}.png`), width: 1200, height: 630 }, articleSection: d.category, keywords: [...d.tools, d.category].join(', '), about: d.tools.map(agentRef), isPartOf: { '@type': 'CollectionPage', name: `${d.category} AI agent use cases`, url: abs(`/categories/${slugify(d.category)}/`) }, isBasedOn: sourceLd(d), citation: sourceLd(d), creditText: cite, copyrightNotice: `Summary by ${NAME}; original content belongs to its author at ${d.source}`, publisher: { '@type': 'Organization', name: NAME, url: abs('/'), ...policyLd }, ...policyLd, license: abs('/license.xml'), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lead'] } };
+};
+
+// Editorial policy (/editorial-policy/ and .md): how entries are chosen, verified, corrected and
+// removed. Its sections are declared as schema.org publishingPrinciples, verificationFactCheckingPolicy
+// and correctionsPolicy on the Organization (homepage), on every Article and its publisher, so search
+// and answer engines can check why an entry can be trusted.
+export const POLICY_PATH = '/editorial-policy/';
+export const policyLd = { publishingPrinciples: abs(POLICY_PATH), verificationFactCheckingPolicy: abs(`${POLICY_PATH}#verification`), correctionsPolicy: abs(`${POLICY_PATH}#corrections`) };
+export const editorialPolicy = () => {
+  const g = bySource(); const upd = data.filter(d => (d as any).updated).length; const niche = data.filter(d => d.niche).length;
+  const mix = g.filter(x => x.list.length).map(x => `${x.label} (${x.list.length})`).join(', ');
+  return [
+    { id: 'inclusion', h: 'What gets listed', p: [
+      `An entry describes a real person, team or business using an AI agent (such as ${agents.slice(0, 5).join(', ')}) to get something done, as reported in a public source anyone can open. Announcements of products that nobody has used yet, benchmarks and opinion pieces are not use cases and are left out.`,
+      `The directory favours the specific and surprising: individuals, hobbies, small operators, the physical world and odd experiments. ${niche} of the ${data.length} entries are tagged niche on that basis; the rest are clear, well-sourced examples of more common work.`,
+      'Each entry gets exactly one category and lists every agent the source names. Duplicates of an existing entry (the same project or the same story told twice) are not added.' ] },
+    { id: 'verification', h: 'How entries are verified', p: [
+      'Every entry links to its original public source, and that source is opened and read on the day the entry is added. Posts on X are read in full through the X API, including long posts, rather than from search snippets; GitHub repositories, Hacker News threads, Reddit posts and blogs are fetched directly.',
+      'Names, places, numbers, prices and durations are written only as the source states them. When the source does not say something (who a person is, where they live, how much was saved), the entry does not guess. The first-hand author is credited from the source URL itself (an X handle, a GitHub owner, a Reddit or Medium user).',
+      `Entries are found, checked and summarized by an AI agent editor working from the public source, under the same rules. Today the ${data.length} entries come from ${mix}.` ] },
+    { id: 'corrections', h: 'Corrections and updates', p: [
+      'Source links are re-checked regularly, including every recent X post through the API. If a source turns out to say less than the entry claimed, or moves, the entry is corrected, re-sourced or trimmed to what the source confirms.',
+      `A corrected entry keeps its date added and gains a date updated, shown on its page as Last updated and used for dateModified in its Article JSON-LD, the sitemaps and the feeds. ${upd} entries have been corrected this way so far.`,
+      'To report an error, email josemaria@mail.grokbot.com with the entry URL and what is wrong.' ] },
+    { id: 'removals', h: 'Removals', p: [
+      'If an author deletes the source and no other public source confirms the story, the entry is removed rather than left pointing at nothing. Its page, Markdown and JSON URLs then redirect (301) to the matching category hub, so links and citations still land somewhere useful.',
+      'Authors who would like their entry changed or removed can email josemaria@mail.grokbot.com.' ] },
+    { id: 'submissions', h: 'Submissions', p: [
+      'Anyone can suggest a use case by emailing josemaria@mail.grokbot.com with a public source link. Free listings are accepted, and suggestions go through the same checks as everything else.' ] },
+  ];
 };

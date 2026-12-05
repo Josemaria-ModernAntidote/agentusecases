@@ -4839,5 +4839,96 @@
     "slug": "a-chicago-app-founder-s-grok-bot-digs-through-a-year-of-phone-bills-argues-in-support-chat-and-files-fcc-complaints-until-the-carrier-agrees-to-a-refund",
     "niche": true,
     "added": "2026-12-04"
+  },
+  {
+    "title": "A doctor's Grok Bot reads the label on a misdelivered Amazon box, spends 16 minutes on the phone with UPS and has a driver collect it within the hour",
+    "description": "A US physician who posts as LogicallyConsistentMD (@LogicalMD33) had UPS leave someone else's Amazon package, about 10 items in one box, at his house, when it was meant for an address 40 miles away. Rather than work through the return process himself, he photographed the shipping label and told his Grok Bot to take care of it. It called UPS, stayed on the line for 16 minutes and arranged for a driver to come back. All he did was put the box back on the porch, and it was picked up within an hour.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/LogicalMD33/status/2128631004818465122",
+    "sourceName": "LogicallyConsistentMD (@LogicalMD33) on X",
+    "slug": "a-doctor-s-grok-bot-reads-the-label-on-a-misdelivered-amazon-box-spends-16-minutes-on-the-phone-with-ups-and-has-a-driver-collect-it-within-the-hour",
+    "niche": true,
+    "added": "2026-12-05"
+  },
+  {
+    "title": "A Missouri creator's Grok Bot cuts a 59-scene music video in chat, every cut on the beat and all 54 lyric captions timed to the vocals",
+    "description": "Rich Silver (@RichSilver), a Missouri maker of art and music videos, wrote a song with Suno and then had his Grok Bot build the whole music video in chat without opening a video editor: 59 scenes with every cut landing on the beat, all 54 lyric captions timed to the vocals, plus a title card and credits. The finished video was upscaled with Topaz.",
+    "category": "Creative & Building",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/RichSilver/status/2129000483578912815",
+    "sourceName": "Rich Silver (@RichSilver) on X",
+    "slug": "a-missouri-creator-s-grok-bot-cuts-a-59-scene-music-video-in-chat-every-cut-on-the-beat-and-all-54-lyric-captions-timed-to-the-vocals",
+    "niche": true,
+    "added": "2026-12-05"
+  },
+  {
+    "title": "Back Announce: a Perth music writer uses Claude Code to gather nearly 200 hand-picked radio shows, mixes and podcasts into one algorithm-free timeline",
+    "description": "Angus Paterson (@AngusTPaterson), a Perth freelance writer and former music journalist, missed the radio presenter's \"back announce\", the moment a DJ tells you what you just heard. What began as a simple page inside Claude for tracking a handful of radio shows became, over a month of work with Claude Code, a proper app on GitHub that he uses on his phone every day. Back Announce gathers new episodes every morning from nearly 200 shows, mixes, podcasts and music writers he picked by hand, including genre shows from triple j and the BBC and specialist electronic shows on NTS and Rinse FM, shows what is on air now in Perth, London and Sydney time, and lets anyone switch shows on or off. No algorithm and no account.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/AngusTPaterson/status/2128751576450023610",
+    "sourceName": "Angus Paterson (@AngusTPaterson) on X",
+    "slug": "back-announce-a-perth-music-writer-uses-claude-code-to-gather-nearly-200-hand-picked-radio-shows-mixes-and-podcasts-into-one-algorithm-free-timeline",
+    "niche": true,
+    "added": "2026-12-05"
+  },
+  {
+    "title": "A Houston auto accessories shop owner who also works full time has a Grok Bot named Nova call the Texas Comptroller about a sales tax permit",
+    "description": "The owner of a small Houston auto accessories shop (@MVE_clinTrials), who runs it alongside a full-time job, handed a state tax question to a Grok Bot assistant called Nova. Nova phoned the Texas Comptroller and came back with clear answers about the shop's sales tax permit, which the owner describes as polite, professional and very patient.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/MVE_clinTrials/status/2129109426489426234",
+    "sourceName": "MEWAshburn (@MVE_clinTrials) on X",
+    "slug": "a-houston-auto-accessories-shop-owner-who-also-works-full-time-has-a-grok-bot-named-nova-call-the-texas-comptroller-about-a-sales-tax-permit",
+    "niche": true,
+    "added": "2026-12-05"
+  },
+  {
+    "title": "A Hermes Agent does rubber duck debugging with a Microduck desk toy that nods, stands up and quacks at the buggy line",
+    "description": "witcheer (@witcheer), who works on community at Nous Research, had Hermes Agent explain a shell script row by row to a Microduck. The duck nods twice, then stands up and quacks on TERM=${TERM:-0}: TERM already holds the terminal type, so the default of 0 never applies. The bug was real and had sat in one of witcheer's own training scripts since October. Hermes Agent found it 3 times out of 3 with no hint, then wrote the duck's moves itself, and the skill that writes the act is shared.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/witcheer/status/2128859368695427360",
+    "sourceName": "witcheer (@witcheer) on X",
+    "slug": "a-hermes-agent-does-rubber-duck-debugging-with-a-microduck-desk-toy-that-nods-stands-up-and-quacks-at-the-buggy-line",
+    "niche": true,
+    "added": "2026-12-05"
+  },
+  {
+    "title": "A Richmond generator service company's techs use Grok Bot to check filters and batteries against each generator's make and model before a winter service call",
+    "description": "Jamey Cabell (@JameyCabell) founded Managed Generator Services in Richmond, Virginia. On winter preventive maintenance visits the worst thing a tech can have on the truck is the wrong filter or battery, so his techs now use Grok Bot to verify parts against the generator's make and model before they order or install anything. He says it means less time on the phone, more wrench time and fewer return trips.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/JameyCabell/status/2128890770023149592",
+    "sourceName": "Jamey Cabell (@JameyCabell) on X",
+    "slug": "a-richmond-generator-service-company-s-techs-use-grok-bot-to-check-filters-and-batteries-against-each-generator-s-make-and-model-before-a-winter-service-call",
+    "niche": true,
+    "added": "2026-12-05"
+  },
+  {
+    "title": "Lord of the Maps: after watching Rings of Power, a hobbyist Claude-codes a tool that redraws your own neighborhood as a Tolkien-style map",
+    "description": "Alan Villalobos had long wanted to try stylized maps but never made time to learn, so over a couple of evenings, possibly prompted by season 3 of Rings of Power, he Claude-coded Lord of the Maps. Enter an address or coordinates, pick a circle or rectangle up to 15 or 30 miles, choose details like railways, winter vegetation and arrows to nearby towns, and it draws your surroundings from OpenStreetMap data as part of Tolkien's world in an IM FELL English typeface, ready to download as SVG or PNG. It runs entirely in the browser, favors looks over accuracy and is open source.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://news.ycombinator.com/item?id=50770324",
+    "sourceName": "Show HN",
+    "slug": "lord-of-the-maps-after-watching-rings-of-power-a-hobbyist-claude-codes-a-tool-that-redraws-your-own-neighborhood-as-a-tolkien-style-map",
+    "niche": true,
+    "added": "2026-12-05"
   }
 ]
