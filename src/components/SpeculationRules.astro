@@ -1,0 +1,6 @@
+---
+// Speculation Rules: prefetch same-site HTML pages on pointer hover or tap start (moderate eagerness),
+// never data files, feeds, /mcp, /api or query URLs. Prefetch only, so no page is run ahead of time
+// and analytics count only the pages people actually open.
+---
+<script type="speculationrules" is:inline set:html={JSON.stringify({ prefetch: [{ source: 'document', where: { and: [{ href_matches: '/*' }, { not: { href_matches: ['/api/*', '/mcp', '/*.md', '/*.json', '/*.jsonl', '/*.xml', '/*.txt', '/*.csv', '/*.bib', '/*.png', '/*\\?*'] } }, { not: { selector_matches: '[rel~=nofollow], [download]' } }] }, eagerness: 'moderate' }] })} />
