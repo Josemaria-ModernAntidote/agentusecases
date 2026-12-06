@@ -4930,5 +4930,84 @@
     "slug": "lord-of-the-maps-after-watching-rings-of-power-a-hobbyist-claude-codes-a-tool-that-redraws-your-own-neighborhood-as-a-tolkien-style-map",
     "niche": true,
     "added": "2026-12-05"
+  },
+  {
+    "title": "A London dad gives Claude Code read-only access to 78,000 family photos on his NAS and gets back 35 travel guides in a week, down to a forgotten boat name read off a hull",
+    "description": "Piotr Zagórowski wanted to take his kids back to the best stops of a long 2012 Norway road trip but could no longer say which places were worth it. He mounted his home NAS photo share read-only for Claude Code, which could open any photo but never move, rename or delete one, and pointed it at his Obsidian trip notes and a local archive of about 29,000 old emails. It rebuilt trips day by day, read signs, menus and receipts in the pictures, and even found the name BOM DIA - LAGOS painted on a schooner from an Algarve boat trip he had long forgotten booking. Guesses never go on the page as facts. In one week, mostly from his phone, it turned into 35 mini travel guides covering 24 countries on his Hugo blog.",
+    "category": "Personal Life",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://coffeejourneys.blog/travel-photos-to-travel-guides-with-claude-code/",
+    "sourceName": "Coffee Journeys (Piotr Zagórowski)",
+    "slug": "a-london-dad-gives-claude-code-read-only-access-to-78-000-family-photos-on-his-nas-and-gets-back-35-travel-guides-in-a-week-down-to-a-forgotten-boat-name-read-off-a-hull",
+    "niche": true,
+    "added": "2026-12-06"
+  },
+  {
+    "title": "A bakery's Grok Bot named Jumlop designs, tests and ships the bakery's own app, and adds a returned-bread log for the dispatch room overnight",
+    "description": "Mas (@Masa_HM) explained to his Grok Bot, Jumlop, how the bakery runs. Jumlop wrote the design first, asked about business rules and tested with practice data and phone screenshots, and nothing went live until he said publish, with a backup and a rollback ready. The app grew in small versions from real use: when a manager asked for a way to log bread sent back to the dispatch room, it was designed, tested and live the next morning.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Masa_HM/status/2129261624817029372",
+    "sourceName": "Mas (@Masa_HM) on X",
+    "slug": "a-bakery-s-grok-bot-named-jumlop-designs-tests-and-ships-the-bakery-s-own-app-and-adds-a-returned-bread-log-for-the-dispatch-room-overnight",
+    "niche": true,
+    "added": "2026-12-06"
+  },
+  {
+    "title": "Left a credit card at a restaurant that won't pick up? A Chicago man's Grok Bot phones another location of the chain and gets the message passed along",
+    "description": "When Grok Bot calling started working in Illinois, BLK_TRK (@BP_CYBRTRK), a Chicago Cybertruck and Model Y owner who runs his home and bills with single-job bots, tried it on a real problem: he had left his credit card at a restaurant that was not answering the phone. His Grok Bot called another location instead, reached a person and got the message about the card passed along, while he got on with something else.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/BP_CYBRTRK/status/2129226974996381755",
+    "sourceName": "BLK_TRK (@BP_CYBRTRK) on X",
+    "slug": "left-a-credit-card-at-a-restaurant-that-won-t-pick-up-a-chicago-man-s-grok-bot-phones-another-location-of-the-chain-and-gets-the-message-passed-along",
+    "niche": true,
+    "added": "2026-12-06"
+  },
+  {
+    "title": "A broken washing machine, a $30 temperature sensor and two screws: Grok Bot finds the replacement part and saves a roughly $120 repair visit",
+    "description": "When TheIllix's (@TheIllix) washer stopped working because of a faulty temperature sensor, he used Grok Bot to track down the right replacement part, which cost $30. After watching a video, the fix turned out to be two screws once the back panel was off and a plug-in connector. The washer works again, and he skipped the roughly $120 it would have cost just to have a repair technician come out.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/TheIllix/status/2128961643216576744",
+    "sourceName": "TheIllix (@TheIllix) on X",
+    "slug": "a-broken-washing-machine-a-30-temperature-sensor-and-two-screws-grok-bot-finds-the-replacement-part-and-saves-a-roughly-120-repair-visit",
+    "niche": true,
+    "added": "2026-12-06"
+  },
+  {
+    "title": "A homelab tinkerer builds a $20 Grok Bot Charm, a talk-to-it E Ink pendant he pitches against a $299 gadget, with Grok Build",
+    "description": "Kevin (@kevincxy), who posts about tech, homelabs and AI, built his own voice charm for about $20: he speaks to it and his Grok Bot answers, and an E Ink display gives it weeks of battery life. He made it with Grok Build, xAI's coding agent, set the price against the $299 Muse Charm, and is asking whether he should open source it.",
+    "category": "Creative & Building",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/kevincxy/status/2128820393997730227",
+    "sourceName": "Kevin (@kevincxy) on X",
+    "slug": "a-homelab-tinkerer-builds-a-20-grok-bot-charm-a-talk-to-it-e-ink-pendant-he-pitches-against-a-299-gadget-with-grok-build",
+    "niche": true,
+    "added": "2026-12-06"
+  },
+  {
+    "title": "Lofi fish radio from snapping shrimp: a San Francisco builder spends three Sundays with Codex and Claude making 12 apps for a 72x16 LED BUSY Bar",
+    "description": "Dmitry Buykin (@tzakus) treats the BUSY Bar, a desk device with a 72x16 pixel LED display, as a weekend hobby, coding with Codex and Claude on his own time. Across three Sundays he made 12 single-purpose apps for the BUSY Bar apps contest: a focus timer that invites him to a kettlebell break led by a coach 16 pixels tall, a gym clock, a breathing pacer, all 46 Hokusai prints from The Met Open Access rendered in LEDs (one with koto music), a beehive, and Lofi Fish, music to swim to composed from ocean creatures, where snapping shrimp play the hi-hat. The source is GPL-3.0.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "OpenAI Codex",
+      "Claude"
+    ],
+    "source": "https://x.com/tzakus/status/2129504521042698316",
+    "sourceName": "tzakus (@tzakus) on X",
+    "slug": "lofi-fish-radio-from-snapping-shrimp-a-san-francisco-builder-spends-three-sundays-with-codex-and-claude-making-12-apps-for-a-72x16-led-busy-bar",
+    "niche": true,
+    "added": "2026-12-06"
   }
 ]
