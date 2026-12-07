@@ -5009,5 +5009,96 @@
     "slug": "lofi-fish-radio-from-snapping-shrimp-a-san-francisco-builder-spends-three-sundays-with-codex-and-claude-making-12-apps-for-a-72x16-led-busy-bar",
     "niche": true,
     "added": "2026-12-06"
+  },
+  {
+    "title": "A Tennessee custom home builder sketches a scupper adapter on a sticky note, has his Grok Bot draw the CAD, prints two in PETG and installs them on a customer's house",
+    "description": "Josh Idell (@joshidell), a custom home builder in Tennessee who builds with AI and a 3D printer, needed a scupper adapter to carry roof water off a customer's house. He sketched it on a sticky note, his Grok Bot built the CAD, he printed it in PETG on his Bambu H2D and installed two, feeding the roof water into 4 inch corrugated pipe. He can do CAD himself; this was just easier and faster.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/joshidell/status/2129552452919894416",
+    "sourceName": "Josh Idell (@joshidell) on X",
+    "slug": "a-tennessee-custom-home-builder-sketches-a-scupper-adapter-on-a-sticky-note-has-his-grok-bot-draw-the-cad-prints-two-in-petg-and-installs-them-on-a-customer-s-house",
+    "niche": true,
+    "added": "2026-12-07"
+  },
+  {
+    "title": "A restaurant can't find replacement glass light shades, so a first-time 3D scanner rebuilds one with Claude Code over 18 versions and the test print fits the fixture",
+    "description": "Evan Furniss (@EvanFurniss), in the Quad Cities, was asked to copy a restaurant's broken glass light shades that had no replacements. He had never 3D scanned anything: a Revopoint POP 4 gave a rough scan of the front, he measured the rest with calipers, and a Python script he built with Claude Code combined the scan for the outside with his measurements for the inside. The leaves kept coming out wrong until he scribbled the leaf lines on a screenshot of the model, and at version 14 he found he had modeled the walls at 2.5 to 4 mm when the glass was 5 to 10 mm. After 18 versions over 3 days, a printed third of the shade went into the fixture, and the restaurant texted back: \"Yahoo. The fit is good.\"",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/EvanFurniss/status/2128663403119935784",
+    "sourceName": "Evan Furniss (@EvanFurniss) on X",
+    "slug": "a-restaurant-can-t-find-replacement-glass-light-shades-so-a-first-time-3d-scanner-rebuilds-one-with-claude-code-over-18-versions-and-the-test-print-fits-the-fixture",
+    "niche": true,
+    "added": "2026-12-07"
+  },
+  {
+    "title": "84 minutes after buying his wife a camera on a Thailand trip, a dad starts a Claude Code app that teaches her to use it with one quest a day, then open sources it as a gift kit",
+    "description": "Ravikumar R (@_ravikumar_r), an engineering manager in Bengaluru, bought his wife an Osmo Pocket camera on a family trip to Krabi and Phuket and did not want to hand her a manual. He made the first commit 84 minutes later and built the app with Claude Code in about 14 hours while they were still there. It unlocks one small camera quest a day: shoot a short clip, upload it, take a three question quiz and get notes back from a coach, with 8 quests, two boss days, a 15 lesson Academy and a reward at the end. He open sourced it as gift-quest so anyone can swap in their own quests and dates and give it with a new camera.",
+    "category": "Personal Life",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/_ravikumar_r/status/2128885633078939656",
+    "sourceName": "Ravikumar R (@_ravikumar_r) on X",
+    "slug": "84-minutes-after-buying-his-wife-a-camera-on-a-thailand-trip-a-dad-starts-a-claude-code-app-that-teaches-her-to-use-it-with-one-quest-a-day-then-open-sources-it-as-a-gift-kit",
+    "niche": true,
+    "added": "2026-12-07"
+  },
+  {
+    "title": "His daughter loves it when he pretends to be a robot, so a Bay Area dad builds a Claude Code app that reads his legs from his pocket and plays whirs and clanks as he walks",
+    "description": "Mahdi Farra (@mahdif), a design engineer in the Bay Area, noticed his daughter loves it when he pretends to be a robot and makes robot sounds. To make it more realistic he is building an app with Claude Code: the phone goes in his pocket, reads how his legs move and plays the whirs and clanks in time with his steps. He posted one of the first walking tests on video.",
+    "category": "Personal Life",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/mahdif/status/2128678891443351720",
+    "sourceName": "Mahdi Farra (@mahdif) on X",
+    "slug": "his-daughter-loves-it-when-he-pretends-to-be-a-robot-so-a-bay-area-dad-builds-a-claude-code-app-that-reads-his-legs-from-his-pocket-and-plays-whirs-and-clanks-as-he-walks",
+    "niche": true,
+    "added": "2026-12-07"
+  },
+  {
+    "title": "A dad spends a weekend building his son an arcade with Codex that has to run on a 2014 iMac, and the son's favorite turns out to be the marble ramp game",
+    "description": "Komondor Capital (@KomondorCapital) built his son an arcade with OpenAI Codex over a weekend, with one constraint: it had to run on a 2014 iMac. To make it feel like an arcade rather than tech demos, he studied how old racing games sold speed, with a road that bends into the distance, scenery whipping by and instant controls, and concluded he did not need to make the games look newer, he needed to get better at making them look old. His son's favorite was the marble ramp game. He burned through his Codex usage getting that far.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/KomondorCapital/status/2129722045424705598",
+    "sourceName": "Komondor Capital (@KomondorCapital) on X",
+    "slug": "a-dad-spends-a-weekend-building-his-son-an-arcade-with-codex-that-has-to-run-on-a-2014-imac-and-the-son-s-favorite-turns-out-to-be-the-marble-ramp-game",
+    "niche": true,
+    "added": "2026-12-07"
+  },
+  {
+    "title": "A South Florida dad's Grok Bot books a two-night beach getaway direct for 20% off, after calling the front desk to check the pool is really open and asking about a free crib",
+    "description": "Bruno Munhoz (@bruno_munhoz), a Brazilian dad living in South Florida, says his Grok Bot booked the family's beach getaway by itself. It found the hotel and booked direct for 20% off, and before that it called the front desk to confirm the pool was really open, since the website said it was closed, and asked about a free crib for his baby girl. Two nights came to $485; he just tapped Pay.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/bruno_munhoz/status/2129563004286971999",
+    "sourceName": "Bruno Munhoz (@bruno_munhoz) on X",
+    "slug": "a-south-florida-dad-s-grok-bot-books-a-two-night-beach-getaway-direct-for-20-off-after-calling-the-front-desk-to-check-the-pool-is-really-open-and-asking-about-a-free-crib",
+    "niche": true,
+    "added": "2026-12-07"
+  },
+  {
+    "title": "A former NCAA head coach who has guided 700+ families turns his advice into a free 24/7 Grok Bot Q&A for parents of college-bound athletes",
+    "description": "Coach Beede (@CoachBeede), a former NCAA head coach and father of a two-time MLB first round pick, made a free, always-on parent Q&A on Grok Bot built on how he has guided over 700 families through college athletics recruiting. He demos it with a common question: does Division III give athletic scholarships? (No; aid there is academic and need-based.) He notes it is not him in the chat, and parents need a Grok Bot account to use it.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/CoachBeede/status/2129261683071758554",
+    "sourceName": "Coach Beede (@CoachBeede) on X",
+    "slug": "a-former-ncaa-head-coach-who-has-guided-700-families-turns-his-advice-into-a-free-24-7-grok-bot-q-a-for-parents-of-college-bound-athletes",
+    "niche": true,
+    "added": "2026-12-07"
   }
 ]

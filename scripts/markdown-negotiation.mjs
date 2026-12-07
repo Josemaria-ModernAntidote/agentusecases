@@ -21,6 +21,7 @@ if (existsSync(f)) {
   const twin = `^/(${dirs.join('|')})/([^/.]+)\\.md$`, jsonTwin = '^/use-cases/([^/.]+)\\.json$', bibTwin = '^/use-cases/([^/.]+)\\.bib$';
   const topTwin = `^/(${pages.join('|')})\\.md$`;
   const feeds = '^/((agents|categories|topics)/[^/]+/rss\\.xml|rss\\.xml|feed\\.json)$';
+  const rssType = '^/((agents|categories|topics)/[^/]+/)?rss\\.xml$';
   const routes = [
     { src: hub, has: [md], dest: '/$1/$2.md', headers: { Vary: 'Accept' } },
     { src: top, has: [md], dest: '/$1.md', headers: { Vary: 'Accept' } },
@@ -51,9 +52,11 @@ if (existsSync(f)) {
     { src: bibTwin, headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/x-bibtex; charset=utf-8', Link: `<https://agent-uses.com/use-cases/$1/>; rel="canonical", ${lic}` }, continue: true },
     { src: feeds, headers: { Link: '<https://pubsubhubbub.appspot.com/>; rel="hub", <https://agent-uses.com/$1>; rel="self", <https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"' }, continue: true },
     { src: '^/license\\.xml$', headers: { 'Content-Type': 'application/rsl+xml; charset=utf-8' }, continue: true },
+    // RSS feeds: Vercel served the static rss.xml files as generic application/xml; name the RSS media type (and UTF-8) so feed readers and crawlers recognise them.
+    { src: rssType, headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' }, continue: true },
   ];
   const at = c.routes.findIndex(r => r.handle === 'filesystem');
-  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|license/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
+  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|license/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
   c.routes.splice(c.routes.findIndex(r => r.handle === 'filesystem'), 0, ...routes);
   writeFileSync(f, JSON.stringify(c, null, 2));
   console.log(`markdown negotiation: ${dirs.length} hub dirs, ${pages.length} top pages (filesystem at ${at})`);
