@@ -25,6 +25,7 @@ export async function GET() {
     ['/opensearch.xml', 'application/opensearchdescription+xml', 'OpenSearch description of site search (/?q=<term>)'],
     ['/sitemap-index.xml', 'application/xml', 'XML sitemap of every page'],
     ['/mcp', 'application/json', 'Read-only MCP server (Streamable HTTP, JSON-RPC over POST, no auth): tools search_use_cases, get_use_case, latest_use_cases, list_agents'],
+    ['/ask?query=3d+printer', 'application/json', 'NLWeb /ask endpoint (pattern /ask?query=<question>, GET or POST, read-only, no auth): natural-language search that returns ranked use cases with url, name, score, description and the full schema.org Article as schema_object'],
     ['/mcp/server-card', 'application/mcp-server-card+json', 'MCP Server Card (SEP-2127) for the /mcp endpoint, also listed in /.well-known/ai-catalog.json'],
     ['/sitemap-markdown.xml', 'application/xml', 'XML sitemap of every Markdown version (use cases, hubs, indexes) with lastmod'],
   ];

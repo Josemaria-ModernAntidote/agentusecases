@@ -5,6 +5,7 @@
   <InputEncoding>UTF-8</InputEncoding>
   <Language>en</Language>
   <Url type="text/html" method="get" template="https://agent-uses.com/?q={searchTerms}"/>
+  <Url type="application/json" method="get" template="https://agent-uses.com/ask?query={searchTerms}"/>
   <Url type="application/opensearchdescription+xml" rel="self" template="https://agent-uses.com/opensearch.xml"/>
   <moz:SearchForm>https://agent-uses.com/</moz:SearchForm>
 </OpenSearchDescription>

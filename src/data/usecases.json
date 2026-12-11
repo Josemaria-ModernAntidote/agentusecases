@@ -5100,5 +5100,96 @@
     "slug": "a-former-ncaa-head-coach-who-has-guided-700-families-turns-his-advice-into-a-free-24-7-grok-bot-q-a-for-parents-of-college-bound-athletes",
     "niche": true,
     "added": "2026-12-07"
+  },
+  {
+    "title": "An Alaskan Army veteran's Grok Bot crew files the PTSD supplemental claim he had fought the VA over for 16 years, in one day",
+    "description": "An Army veteran, single dad and woodland spirit carver in Alaska (@MyAlaskaHome) says he had been fighting the VA over PTSD for 16 years, and his Grok Bot crew cleared the whole pile in one day: the PTSD Supplemental Claim filed, the stressor statement that sank him in 2012 and 2016 written and signed, an Intent to File, a Vocational Rehab application and a GI Bill application sent, his full military records requested from the National Archives, every VA health record and every claim letter back to 1992 pulled. The bots also caught a VA help page that did not match the federal rules, and built a new bot just for his claim with a deadline tracker. \"My VSO had 16 years. My bots needed one day.\"",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/MyAlaskaHome/status/2130158825999151122",
+    "sourceName": "MyAlaskaHome (@MyAlaskaHome) on X",
+    "slug": "an-alaskan-army-veteran-s-grok-bot-crew-files-the-ptsd-supplemental-claim-he-had-fought-the-va-over-for-16-years-in-one-day",
+    "niche": true,
+    "added": "2026-12-11"
+  },
+  {
+    "title": "An RV park operator gives his Grok Bot an 'auto mechanic' bot with a page per car, and it finds why a truck sat abandoned for 2 years; fixed in half an hour",
+    "description": "Mathew Birchard (@birchard_mathew), an RV park operator and veteran in Central Oregon, created a dedicated \"auto mechanic\" bot on his Grok Bot to look after his garage and help him diagnose and service his vehicles. It keeps a page for each car. It helped him find the issue that had left a truck abandoned for 2 years, and the fix took half an hour.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/birchard_mathew/status/2130474284766400700",
+    "sourceName": "Mathew Birchard (@birchard_mathew) on X",
+    "slug": "an-rv-park-operator-gives-his-grok-bot-an-auto-mechanic-bot-with-a-page-per-car-and-it-finds-why-a-truck-sat-abandoned-for-2-years-fixed-in-half-an-hour",
+    "niche": true,
+    "added": "2026-12-11"
+  },
+  {
+    "title": "A dad lets his Grok Bot secretly design and print a palm-sized surprise on his Bambu Lab P2S, runs a $5 guessing contest, and it turns out to be an articulated ladybug",
+    "description": "Tom (@TitaniumTomP), a software architect and musician in Stamford, Connecticut, made a Grok Bot that randomly designs a 3D print, connects to his Bambu Lab P2S and prints it. He loaded black, white and red filament and asked for something that fits in the palm of his hand and is a complete surprise to him, then offered $5 to whoever guessed it first. Grok chose an articulated ladybug; nobody guessed it, and he plans another random print the next day.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/TitaniumTomP/status/2130856762408571277",
+    "sourceName": "Tom (@TitaniumTomP) on X",
+    "slug": "a-dad-lets-his-grok-bot-secretly-design-and-print-a-palm-sized-surprise-on-his-bambu-lab-p2s-runs-a-5-guessing-contest-and-it-turns-out-to-be-an-articulated-ladybug",
+    "niche": true,
+    "added": "2026-12-11"
+  },
+  {
+    "title": "Breakfast Quest: a dad's school bot prints a weekend lesson sheet for his kids at 6 AM while his printer bot 3D prints a matching gift, like a hot air balloon",
+    "description": "Kamil Banc (@kamilbanc), founder of AI Adopters Club in Florida, runs a weekend Breakfast Quest with two Grok Bots. Maria, his school bot, writes a dated two-sided quest sheet on one topic with a question for each child at their own level and a QR code to a song, and a scheduled job prints it on his laser printer at 6 AM. Printer Bot designs and slices a sculpted gift on the same topic for his Snapmaker U1, but only starts after he says yes and confirms the plate is clear. About ten gifts so far, including a butterfly life cycle set and pit stop race cars; the latest was a hot air balloon for a December 5 quest on why balloons need a burner, with the basket kept to about 32 mm for little kids.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/kamilbanc/status/2129813507499548956",
+    "sourceName": "Kamil Banc (@kamilbanc) on X",
+    "slug": "breakfast-quest-a-dad-s-school-bot-prints-a-weekend-lesson-sheet-for-his-kids-at-6-am-while-his-printer-bot-3d-prints-a-matching-gift-like-a-hot-air-balloon",
+    "niche": true,
+    "added": "2026-12-11"
+  },
+  {
+    "title": "A dad plugs Claude Code into his 9-year-old's birthday 3D printer so the boy can design his own prints in Hebrew",
+    "description": "A father (@Eshet_Bnaya) whose son turned 9 and got a 3D printer (an AD5X), wanted the boy to design his own things, but his son's English is basic and everything around the printer speaks English. So he plugged Claude Code into it. Claude probed the printer over the home network (there is no official API) and wrote down what it confirmed; the first project took 38 rounds of Claude driving the slicer's window, so they built a pipeline around the hidden slicer engine, with a print pane and phone app. Later Claude moved to designing live in SolidCraft, a CAD app with an MCP server, using the printer's filaments as materials. He open sourced it, built for an AD5X, Hebrew and one kid.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/Eshet_Bnaya/status/2129576676912718277",
+    "sourceName": "bnaya work (@Eshet_Bnaya) on X",
+    "slug": "a-dad-plugs-claude-code-into-his-9-year-old-s-birthday-3d-printer-so-the-boy-can-design-his-own-prints-in-hebrew",
+    "niche": true,
+    "added": "2026-12-11"
+  },
+  {
+    "title": "A leathercrafter's 60-day experiment: a Facebook Page about 90% run by his Hermes Agent hits 1 million views and 4K followers on day 14",
+    "description": "Justin J (@justindotj), who posts about content, AI and leathercraft, is running a 60-day AI-led Facebook Page experiment. On day 14 the page passed 1M views, 4K followers and 45K reactions. He says it is about 90% run by his Hermes Agent, while he stays hands-on with story refinement, creative direction and reel editing, and insists it is \"not a slop farm account.\" 98% of the content is Reels in styles from cartoons and Vox-style explainers to dramatizations and map flyovers, and it is working on Instagram too.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/justindotj/status/2131347958499045687",
+    "sourceName": "Justin J (@justindotj) on X",
+    "slug": "a-leathercrafter-s-60-day-experiment-a-facebook-page-about-90-run-by-his-hermes-agent-hits-1-million-views-and-4k-followers-on-day-14",
+    "niche": true,
+    "added": "2026-12-11"
+  },
+  {
+    "title": "A shed hardware maker lets his Grok Bot design and send to the printer an enclosure for a bench device that simulates a car's ECM data stream",
+    "description": "Allen of Fox Labs (@FoxLabsNJ), a home-based hardware maker who builds PCBs, firmware, robot arms and 3D prints from his shed workshop in Mount Laurel, New Jersey, needed an enclosure for a bench test device that simulates an ECM (engine control module) data stream. He let his Grok Bot design it and send it to the 3D printer, and posted a clip of it printing.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/FoxLabsNJ/status/2130091550218784806",
+    "sourceName": "Allen, Fox Labs (@FoxLabsNJ) on X",
+    "slug": "a-shed-hardware-maker-lets-his-grok-bot-design-and-send-to-the-printer-an-enclosure-for-a-bench-device-that-simulates-a-car-s-ecm-data-stream",
+    "niche": true,
+    "added": "2026-12-11"
   }
 ]

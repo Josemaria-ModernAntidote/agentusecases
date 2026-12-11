@@ -33,6 +33,8 @@ if (existsSync(f)) {
     { src: '^/\\.well-known/api-catalog/?$', headers: { 'Content-Type': 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"', 'Access-Control-Allow-Origin': '*' }, continue: true },
     // NLWeb Schema Feed: static .jsonl files have no default media type on Vercel, so name it (JSON Lines).
     { src: '^/schema-feed\\.jsonl$', headers: { 'Content-Type': 'application/jsonl; charset=utf-8' }, continue: true },
+    // Croissant metadata is JSON-LD (the route sets application/ld+json, but the static .json file was served as application/json).
+    { src: '^/croissant\\.json$', headers: { 'Content-Type': 'application/ld+json; charset=utf-8' }, continue: true },
     // OpenSearch description: Vercel served it as generic application/xml; browsers and agents match the registered media type.
     { src: '^/opensearch\\.xml$', headers: { 'Content-Type': 'application/opensearchdescription+xml; charset=utf-8' }, continue: true },
     // MCP discovery: Server Card (extensionless, at /mcp/server-card and the legacy .well-known path) and AI Catalog media types.
