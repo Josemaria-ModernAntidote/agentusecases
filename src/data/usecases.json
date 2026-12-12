@@ -5191,5 +5191,96 @@
     "slug": "a-shed-hardware-maker-lets-his-grok-bot-design-and-send-to-the-printer-an-enclosure-for-a-bench-device-that-simulates-a-car-s-ecm-data-stream",
     "niche": true,
     "added": "2026-12-11"
+  },
+  {
+    "title": "A University of Toronto PhD student asks Claude to find Planet 9, and in under five hours it turns up a new dwarf planet candidate in public telescope data",
+    "description": "Nolan Koblischke, an astrophysics PhD student at the University of Toronto who studies galaxies and had never searched for a dwarf planet, gave Claude a short prompt to look for Planet 9 in public datasets. Claude wrote its own shift-and-stack software, spent most of its effort on subtracting starlight in the crowded Milky Way band, tried up to 25,000 paths per patch of sky and, in just under five hours, found a bright candidate in TESS images from 2019. It then recovered the object in later TESS, Zwicky Transient Facility and 2010 to 2014 Pan-STARRS images, and a Subaru image confirmed the predicted position. Estimated at 700 to 900 km across, about a third of Pluto's diameter, it was found in parallel by an MIT team as TESS TNO-2, and Koblischke joined their paper. It is not yet confirmed.",
+    "category": "Research & Learning",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "sourceName": "Nolan Koblischke on the Anthropic research blog",
+    "slug": "a-university-of-toronto-phd-student-asks-claude-to-find-planet-9-and-in-under-five-hours-it-turns-up-a-new-dwarf-planet-candidate-in-public-telescope-data",
+    "niche": true,
+    "added": "2026-12-12"
+  },
+  {
+    "title": "From Seattle, a maker sends a voice note and his Grok Bot plans the shot, runs a robotic telescope in Chile and stacks a photo of the Tarantula Nebula",
+    "description": "Abishek (@eter_inquirer), who says he likes to make things, took a picture of the Tarantula Nebula, about 160,000 light-years away, using a real robotic telescope in Chile more than 5,000 miles from him. His Grok Bot planned the shot, ran the scope and stacked the raw frames. He notes astrophotography always had a high barrier to entry and was cumbersome to get into, and now he just sends a voice note.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/eter_inquirer/status/2131492483167318192",
+    "sourceName": "Abishek (@eter_inquirer) on X",
+    "slug": "from-seattle-a-maker-sends-a-voice-note-and-his-grok-bot-plans-the-shot-runs-a-robotic-telescope-in-chile-and-stacks-a-photo-of-the-tarantula-nebula",
+    "niche": true,
+    "added": "2026-12-12"
+  },
+  {
+    "title": "His Lenovo monitor dies overnight, so his Hermes Agent turns a Galaxy Tab S12 Ultra into the screen for his Mac Studio",
+    "description": "Emmanuel Chukwuemeka Olalere (@emmagine79), a Nigerian YouTuber based in Kuala Lumpur, woke to a dead Lenovo monitor. Working from his ASUS ProArt P14, he had his Hermes Agent make his Samsung Galaxy Tab S12 Ultra the display for his Mac Studio, and posted a video of the setup.",
+    "category": "Physical World",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/emmagine79/status/2131736097629819361",
+    "sourceName": "Emmanuel Chukwuemeka Olalere (@emmagine79) on X",
+    "slug": "his-lenovo-monitor-dies-overnight-so-his-hermes-agent-turns-a-galaxy-tab-s12-ultra-into-the-screen-for-his-mac-studio",
+    "niche": true,
+    "added": "2026-12-12"
+  },
+  {
+    "title": "A Swiss solo dev's Grok Bot opens 160 online advent calendar doors every morning, and his wife wins festival tickets neither of them entered for",
+    "description": "Lars Kessler (@TheRealLarsKa), a solo developer in Switzerland, has his Grok Bot open every door of 160 company advent calendars with daily prize draws, answer the quizzes, enter him and his wife, and email them what they won. A few days later his wife received a letter saying she had won two festival tickets. Neither of them had entered, so he sent his Grok Bot a photo of the letter and asked if it was responsible. It was.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/TheRealLarsKa/status/2130973307914891433",
+    "sourceName": "Lars Kessler (@TheRealLarsKa) on X",
+    "slug": "a-swiss-solo-dev-s-grok-bot-opens-160-online-advent-calendar-doors-every-morning-and-his-wife-wins-festival-tickets-neither-of-them-entered-for",
+    "niche": true,
+    "added": "2026-12-12"
+  },
+  {
+    "title": "An XMLSpy co-creator builds two multiplayer game sites with Claude Code: Austrian Tarock for his wife and dominoes to play with his parents in Austria",
+    "description": "Alexander Falk (@afalk), co-founder and CEO of Altova and co-creator of XMLSpy, spent the fall building two complete multiplayer game sites with Claude Code: tarock.game, for the Austrian card game Tarock (Zwanzigerrufen) that his wife Nora loves, and tile.game, for dominoes, Triominoes and Mexican Train, so the family can play online with his parents in Austria. Both sites support computer players.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/afalk/status/2131543560214180261",
+    "sourceName": "Alexander Falk (@afalk) on X",
+    "slug": "an-xmlspy-co-creator-builds-two-multiplayer-game-sites-with-claude-code-austrian-tarock-for-his-wife-and-dominoes-to-play-with-his-parents-in-austria",
+    "niche": true,
+    "added": "2026-12-12"
+  },
+  {
+    "title": "A dad and his son assemble a 37-step flat-pack vanity as a Christmas present while Claude reads the photographed manual aloud and talks them out of skipping a rail",
+    "description": "Bill Higgins photographed every page of a paper manual for a makeup vanity that exists nowhere online (32 pages in 17 photos) and fed it to his personal AI system built on Claude Code. Claude explained each step in short spoken answers while he and his son Alexander built, checked phone photos with yes or no answers, planned a partial disassembly when a missed step 15 panel surfaced at step 31, and pushed back when Bill wanted to skip a second missed rail that the mirror locks into. Alexander's fix beat Claude's. Fourteen hours later the gift for his daughter Elizabeth lit up, and Claude saved the manual as a PDF plus lessons for next time.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://billhiggins.us/writing/some-assembly-required",
+    "sourceName": "Bill Higgins, \"Some Assembly Required\"",
+    "slug": "a-dad-and-his-son-assemble-a-37-step-flat-pack-vanity-as-a-christmas-present-while-claude-reads-the-photographed-manual-aloud-and-talks-them-out-of-skipping-a-rail",
+    "niche": true,
+    "added": "2026-12-12"
+  },
+  {
+    "title": "A grandfather in his mid-70s near Nashville names his Grok Bot Jarvis, and it makes his phone calls and books an anniversary dinner for him and his wife",
+    "description": "Henry Griner (@Henry_Griner), who is in his mid-70s, lives near Nashville and teaches regular people to use AI agents, set up a Grok Bot a few weeks earlier and named it Jarvis after Tony Stark's assistant in the Iron Man films. Jarvis has made phone calls for him, asked questions on his behalf and booked dinner for him and his wife on their anniversary.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Henry_Griner/status/2130286477464482078",
+    "sourceName": "Henry Griner (@Henry_Griner) on X",
+    "slug": "a-grandfather-in-his-mid-70s-near-nashville-names-his-grok-bot-jarvis-and-it-makes-his-phone-calls-and-books-an-anniversary-dinner-for-him-and-his-wife",
+    "niche": true,
+    "added": "2026-12-12"
   }
 ]

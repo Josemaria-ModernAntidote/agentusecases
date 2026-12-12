@@ -24,7 +24,7 @@ const ld = [
   crumbs([['Home', '/'], [d.category, `/categories/${slugify(d.category)}/`], [d.title, path]])
 ];
 ---
-<Base title={title} desc={desc} path={path} ld={ld} type="article" md={`/use-cases/${d.slug}.md`} json={`/use-cases/${d.slug}.json`} bib={`/use-cases/${d.slug}.bib`} meta={citationMeta(d)} ogMeta={ogMeta} image={`/og/${d.slug}.png`} imageAlt={`${d.title} (${d.tools.join(", ")} use case)`}>
+<Base title={title} desc={desc} path={path} ld={ld} type="article" md={`/use-cases/${d.slug}.md`} json={`/use-cases/${d.slug}.json`} bib={`/use-cases/${d.slug}.bib`} oembed meta={citationMeta(d)} ogMeta={ogMeta} image={`/og/${d.slug}.png`} imageAlt={`${d.title} (${d.tools.join(", ")} use case)`}>
 <p class="bc"><a href="/">Home</a> › <a href={`/categories/${slugify(d.category)}/`}>{d.category}</a> › {d.title}</p>
 <article>
 <h1>{d.title}</h1>
