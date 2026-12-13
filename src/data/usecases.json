@@ -5282,5 +5282,85 @@
     "slug": "a-grandfather-in-his-mid-70s-near-nashville-names-his-grok-bot-jarvis-and-it-makes-his-phone-calls-and-books-an-anniversary-dinner-for-him-and-his-wife",
     "niche": true,
     "added": "2026-12-12"
+  },
+  {
+    "title": "A bricked home Bitcoin miner with a dead power phase: its owner tells Grok Bot to figure it out, and it compiles custom firmware that routes around the fault",
+    "description": "Galaxy Mind Bitcoin (@GalaxyMind) had a NerdOctaxe, a small open-source Bitcoin miner, bricked with a voltage fault and a dead VRM phase, one of the power stages that feed its chips. Rather than replace the board, the owner told Grok Bot to figure it out. The bot isolated the bad phase, compiled custom firmware that disables it, flashed the update over the air, and the miner went back to hashing at 11.4 TH/s.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/GalaxyMind/status/2131937340637798827",
+    "sourceName": "Galaxy Mind Bitcoin (@GalaxyMind) on X",
+    "slug": "a-bricked-home-bitcoin-miner-with-a-dead-power-phase-its-owner-tells-grok-bot-to-figure-it-out-and-it-compiles-custom-firmware-that-routes-around-the-fault",
+    "niche": true,
+    "added": "2026-12-13"
+  },
+  {
+    "title": "Elf on the Shelf, upgraded: a dad and Claude Code turn a $60 Android photo frame into a screen his wife can beam the elf's morning videos to",
+    "description": "Charlie Barmore (@cbarmorecpa), a CPA who builds agents, says his wife was making Elf on the Shelf videos with her Muse agent for their kids, so he used Claude Code to set up a $60 Android digital photo frame she can send clips to from her phone. The frame skips its photo app and opens a looping video page served by an old Mac Pro on their home network. She taps a Frame icon on her iPhone, picks a clip, and it plays within seconds, after the Mac Pro converts HEVC, odd sizes and audio into something the frame's weak video chip can play, which was the hardest part. Now the kids race downstairs each morning to watch the new video, then hunt for Pickles, their elf.",
+    "category": "Personal Life",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/cbarmorecpa/status/2131723244117819523",
+    "sourceName": "Charlie Barmore (@cbarmorecpa) on X",
+    "slug": "elf-on-the-shelf-upgraded-a-dad-and-claude-code-turn-a-60-android-photo-frame-into-a-screen-his-wife-can-beam-the-elf-s-morning-videos-to",
+    "niche": true,
+    "added": "2026-12-13"
+  },
+  {
+    "title": "A first-time woodworker plans a terrace roof with Claude Code, from steel pillar rods to screw angles, and builds it for about 3,500 euros against a 10,000 euro quote",
+    "description": "A Reddit user who was totally new to carpentry wanted a roof over the terrace of a house built in 2022, but a company quoted around 10,000 euros. In an hour or two with Claude Code they had technical drawings, angles, how to set steel rods for the pillars, the concrete, wood type, sizes and amounts, every screw size and how to drive it, the paint system, and a standing seam metal roof suited to the 8 degree slope. After about two months of evenings and weekends (most of it four coats of paint), the frame went together on the first try. Total cost was about 3,500 euros including tools. Downsides they list: too many screws, and no warning how hard it is to cut beams thicker than 10 cm. They note Claude first refused the snow load math and told them to ask a real engineer.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://www.reddit.com/r/ClaudeCode/comments/1yhdn1y/ive_build_a_terrace_roof_with_claude_code/",
+    "sourceName": "Reddit (r/ClaudeCode)",
+    "slug": "a-first-time-woodworker-plans-a-terrace-roof-with-claude-code-from-steel-pillar-rods-to-screw-angles-and-builds-it-for-about-3-500-euros-against-a-10-000-euro-quote",
+    "niche": true,
+    "added": "2026-12-13"
+  },
+  {
+    "title": "A developer left Claude, Codex and Gemini running 24/7 for 15 days to write a video codec, and they came back with half a million lines of Rust for six formats",
+    "description": "Hacker News user bernandocribben set out to see how far AI coding agents could get building a fast software video encoder for drones, robots and remote cameras. For the first 15 days the agents ran around the clock, mostly unsupervised: Claude was in charge and farmed out tasks to Codex and Gemini, and the developer dropped in every few hours to chat about ideas, most of which were Claude's. On four consumer subscriptions (about $800 a month) plus about $1,000 of AWS for builds and benchmarks, they produced roughly 500,000 lines of Rust and 4,000 commits: nanocodec, encoders and in-browser decoders for H.264, HEVC, VVC, AV1, VP9 and AV2. The write-up also covers three days of apparently successful optimizations that made several encoders worse because a missing CPU measurement scored as zero cost.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Claude",
+      "OpenAI Codex",
+      "Gemini"
+    ],
+    "source": "https://news.ycombinator.com/item?id=50866957",
+    "sourceName": "Show HN",
+    "slug": "a-developer-left-claude-codex-and-gemini-running-24-7-for-15-days-to-write-a-video-codec-and-they-came-back-with-half-a-million-lines-of-rust-for-six-formats",
+    "niche": true,
+    "added": "2026-12-13"
+  },
+  {
+    "title": "Name a song, get a pedalboard: a Las Vegas guitarist's Grok Bot team hands Alice in Chains to Tone, his guitar bot, which builds Quad Cortex scenes for his Jazzmaster",
+    "description": "Paul Frederiksen (@iamdesertpaul), a photographer in Las Vegas, asked his Grok Bot team for the tone of \"No Excuses\" by Alice in Chains, rhythm and solo. His coordinator bot handed the job to Tone, his dedicated guitar bot, which researched the rig used on the recording session and wrote a preset spec with four scenes for his Jazzmaster on a Neural DSP Quad Cortex amp modeler. When he asked for diagrams of the signal chain, it added those too. A few minutes from naming the song to having a preset to build.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/iamdesertpaul/status/2131419247771574366",
+    "sourceName": "Paul Frederiksen (@iamdesertpaul) on X",
+    "slug": "name-a-song-get-a-pedalboard-a-las-vegas-guitarist-s-grok-bot-team-hands-alice-in-chains-to-tone-his-guitar-bot-which-builds-quad-cortex-scenes-for-his-jazzmaster",
+    "niche": true,
+    "added": "2026-12-13"
+  },
+  {
+    "title": "At 78, a self-published author who never used AI before November 2025 runs a Shopify shop and a book list with Grok Bot: three print-ready kids' books in one week",
+    "description": "JAI (@boomerbayb), whose profile promotes Christian romance novellas set in post-war Tuscany and a shop, posts: \"I'm 78, run a Shopify shop, and published 25 books this year\", having never used AI before November 2025. In just one week with Grok Bot came three print-ready children's books, an audiobook cover and a Spanish download, a week of social posts, and updates to two websites.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/boomerbayb/status/2131886086272041341",
+    "sourceName": "JAI (@boomerbayb) on X",
+    "slug": "at-78-a-self-published-author-who-never-used-ai-before-november-2025-runs-a-shopify-shop-and-a-book-list-with-grok-bot-three-print-ready-kids-books-in-one-week",
+    "niche": true,
+    "added": "2026-12-13"
   }
 ]

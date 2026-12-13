@@ -28,7 +28,7 @@ if (existsSync(f)) {
     { src: '^/$', has: [md], dest: '/llms.txt', headers: { Vary: 'Accept' } },
     { src: hub, headers: { Vary: 'Accept', Link: '</$1/$2.md>; rel="alternate"; type="text/markdown"' }, continue: true },
     { src: top, headers: { Vary: 'Accept', Link: '</$1.md>; rel="alternate"; type="text/markdown"' }, continue: true },
-    { src: '^/$', headers: { Vary: 'Accept', Link: '</llms.txt>; rel="alternate"; type="text/plain", </.well-known/api-catalog>; rel="api-catalog"' }, continue: true },
+    { src: '^/$', headers: { Vary: 'Accept', Link: '</llms.txt>; rel="alternate"; type="text/plain", </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json"' }, continue: true },
     // RFC 9727 API catalog: serve the extensionless file with its linkset media type.
     { src: '^/\\.well-known/api-catalog/?$', headers: { 'Content-Type': 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"', 'Access-Control-Allow-Origin': '*' }, continue: true },
     // NLWeb Schema Feed: static .jsonl files have no default media type on Vercel, so name it (JSON Lines).
@@ -44,6 +44,8 @@ if (existsSync(f)) {
     // so browser-based agents and tools can fetch them cross-origin. HTML pages are left alone.
     // RSL 1.0 license discovery at the protocol layer for the data files (HTML pages carry <link rel="license">).
     { src: cors, headers: { 'Access-Control-Allow-Origin': '*', Link: '<https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"' }, continue: true },
+    // OpenAPI 3.1 description of the read-only API: registered OpenAPI media type (the static .json would go out as application/json); after the CORS route so its Link header (service-doc plus license) wins.
+    { src: '^/openapi\\.json$', headers: { 'Content-Type': 'application/vnd.oai.openapi+json; charset=utf-8', 'Access-Control-Allow-Origin': '*', Link: '<https://agent-uses.com/llms.txt>; rel="service-doc", <https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"' }, continue: true },
     // Canonical at the protocol layer (RFC 6596, honored by Google for non-HTML files): every Markdown
     // twin and per-entry JSON names its HTML page as canonical, so duplicate representations fold their
     // signals into the page instead of competing with it. Placed after the CORS route because a later
@@ -58,7 +60,7 @@ if (existsSync(f)) {
     { src: rssType, headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' }, continue: true },
   ];
   const at = c.routes.findIndex(r => r.handle === 'filesystem');
-  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|license/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
+  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|license|openapi/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
   c.routes.splice(c.routes.findIndex(r => r.handle === 'filesystem'), 0, ...routes);
   writeFileSync(f, JSON.stringify(c, null, 2));
   console.log(`markdown negotiation: ${dirs.length} hub dirs, ${pages.length} top pages (filesystem at ${at})`);

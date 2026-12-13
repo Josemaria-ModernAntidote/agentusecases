@@ -6,6 +6,9 @@ export async function GET() {
   const cat = abs('/.well-known/api-catalog');
   const doc = { href: abs('/llms.txt'), type: 'text/plain', title: 'llms.txt: what every endpoint contains' };
   const about = { href: abs('/about/'), type: 'text/html', title: 'About and FAQ' };
+  // RFC 9727 section 4: an API's machine-readable description is its service-desc (OpenAPI 3.1 here).
+  const desc = { href: abs('/openapi.json'), type: 'application/vnd.oai.openapi+json', title: 'OpenAPI 3.1 description of the read-only API' };
+  const described = new Set(['/use-cases.json', '/use-cases.csv', '/mcp']);
   const eps: [string, string, string][] = [
     ['/use-cases.json', 'application/json', `Full dataset as JSON: ${items.length} use cases with title, description, category, agents, date added and source URL`],
     [`/use-cases/${items[items.length - 1].slug}.json`, 'application/json', 'One use case as JSON (pattern /use-cases/<slug>.json): title, description, agents, category, source, citation and related entries'],
@@ -27,12 +30,13 @@ export async function GET() {
     ['/mcp', 'application/json', 'Read-only MCP server (Streamable HTTP, JSON-RPC over POST, no auth): tools search_use_cases, get_use_case, latest_use_cases, list_agents'],
     ['/ask?query=3d+printer', 'application/json', 'NLWeb /ask endpoint (pattern /ask?query=<question>, GET or POST, read-only, no auth): natural-language search that returns ranked use cases with url, name, score, description and the full schema.org Article as schema_object'],
     [`/oembed?url=${encodeURIComponent(abs(`/use-cases/${items[items.length - 1].slug}/`))}`, 'application/json+oembed', 'oEmbed provider (pattern /oembed?url=<use case page URL>, JSON, read-only, no auth): a rich embed card for any use case (title, summary, agents, original source, preview image) for WordPress, Ghost, Notion, Discord, Slack and other oEmbed consumers'],
+    ['/openapi.json', 'application/vnd.oai.openapi+json', 'OpenAPI 3.1 description of the read-only HTTP API (/ask, /oembed, /use-cases.json, /use-cases/<slug>.json, /use-cases.csv, /mcp) with typed parameters, response schemas and agent and category enums, for agent frameworks, GPT actions and code generators'],
     ['/mcp/server-card', 'application/mcp-server-card+json', 'MCP Server Card (SEP-2127) for the /mcp endpoint, also listed in /.well-known/ai-catalog.json'],
     ['/sitemap-markdown.xml', 'application/xml', 'XML sitemap of every Markdown version (use cases, hubs, indexes) with lastmod'],
   ];
   const linkset = [
-    { anchor: cat, item: eps.map(([p, type, title]) => ({ href: abs(p), type, title })), 'service-doc': [doc, about] },
-    ...eps.map(([p]) => ({ anchor: abs(p), 'service-doc': [doc], describedby: [about] })),
+    { anchor: cat, item: eps.map(([p, type, title]) => ({ href: abs(p), type, title })), 'service-doc': [doc, about], 'service-desc': [desc] },
+    ...eps.map(([p]) => ({ anchor: abs(p), 'service-doc': [doc], describedby: [about], ...(described.has(p) || /^\/(ask|oembed)\?|^\/use-cases\/[^/]+\.json$/.test(p) ? { 'service-desc': [desc] } : {}) })),
     { anchor: abs('/agents/'), item: agents.map(a => ({ href: abs(`/agents/${slugify(a)}/rss.xml`), type: 'application/rss+xml', title: `${a} use cases (RSS)` })) },
     { anchor: abs('/categories/'), item: cats.map(c => ({ href: abs(`/categories/${slugify(c)}/rss.xml`), type: 'application/rss+xml', title: `${c} use cases (RSS)` })) },
     { anchor: abs('/topics/'), item: topics.filter(t => topicItems(t).length >= 3).map(t => ({ href: abs(`/topics/${t.slug}/rss.xml`), type: 'application/rss+xml', title: `${t.q} (RSS)` })) },
