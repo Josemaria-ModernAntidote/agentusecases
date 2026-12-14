@@ -1,0 +1,5 @@
+---
+// WebMCP: in browsers that support it, register the directory's read-only tools (search_use_cases,
+// get_use_case, latest_use_cases, list_agents) for in-browser AI agents. Nothing loads elsewhere.
+---
+<script type="module" is:inline>if('modelContext' in document){const p=import('/webmcp.js').then(m=>m.ready);document.modelContext.waitForToolsUntil?.(p);}</script>

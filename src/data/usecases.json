@@ -5362,5 +5362,98 @@
     "slug": "at-78-a-self-published-author-who-never-used-ai-before-november-2025-runs-a-shopify-shop-and-a-book-list-with-grok-bot-three-print-ready-kids-books-in-one-week",
     "niche": true,
     "added": "2026-12-13"
+  },
+  {
+    "title": "A founder's son is born in Dakar, and his Grok Bot agents start the paperwork the next morning: consulate appointment, birth premium check and school calendars",
+    "description": "Angelino Capretti (@ACapretti), who runs AI agents on his own businesses and builds them for small businesses in Dakar, says his son was born in Dakar this week. The paperwork started the next morning: a consulate appointment booked, the birth premium checked and the school calendars updated. His Grok Bot agents drafted it all, and he approved. \"Being a founder dad means choosing what still needs me.\"",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/ACapretti/status/2132223432872054808",
+    "sourceName": "Angelino Capretti (@ACapretti) on X",
+    "slug": "a-founder-s-son-is-born-in-dakar-and-his-grok-bot-agents-start-the-paperwork-the-next-morning-consulate-appointment-birth-premium-check-and-school-calendars",
+    "niche": true,
+    "added": "2026-12-14"
+  },
+  {
+    "title": "A real estate buyer gives his Grok Bot a phone: after two weeks of voice training it calls a land seller, says it is a digital assistant, and offers $3,000 cash for three lots",
+    "description": "Alex Castellanos (@alexzcas), who posts about real estate and global trade, spent two weeks training his Grok Bot's voice, its script and \"when to shut up\", then hooked it up to Bland AI to make calls. It phoned a land seller and the son picked up: \"Is this a real person?\" \"I'm a digital assistant.\" \"Oh, okay.\" The bot offered $3,000 cash for three lots. The son wanted $10,000; the bot didn't budge and took the counter to underwriting. The whole call took 2.3 minutes, with no commission.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/alexzcas/status/2132126452959318186",
+    "sourceName": "Alex Castellanos (@alexzcas) on X",
+    "slug": "a-real-estate-buyer-gives-his-grok-bot-a-phone-after-two-weeks-of-voice-training-it-calls-a-land-seller-says-it-is-a-digital-assistant-and-offers-3-000-cash-for-three-lots",
+    "niche": true,
+    "added": "2026-12-14"
+  },
+  {
+    "title": "With no programming knowledge, a Grok Bot owner and his bot build a custom Grok OS for a 2016 Samsung Gear S3 smartwatch that talks to the bot over Wi-Fi",
+    "description": "Opinion Cents (@CentsOpinion) says he has no programming knowledge, but over one weekend he and his Grok Bot built a custom \"Grok OS\" for his 2016 Samsung Gear S3 smartwatch. The watch holds a live back-and-forth conversation with his Grok Bot over Wi-Fi, right from his wrist. His takeaway: if it fits on a 10-year-old watch, Grok Bot can run on anything.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/CentsOpinion/status/2132141142292488503",
+    "sourceName": "Opinion Cents (@CentsOpinion) on X",
+    "slug": "with-no-programming-knowledge-a-grok-bot-owner-and-his-bot-build-a-custom-grok-os-for-a-2016-samsung-gear-s3-smartwatch-that-talks-to-the-bot-over-wi-fi",
+    "niche": true,
+    "added": "2026-12-14"
+  },
+  {
+    "title": "Every pierogi in the store had wheat, so a Florida caregiver had his Grok Bot, Chef MeatMeat, teach him gluten-free pierogies from scratch for his wife",
+    "description": "Joe Rogan (@JoeRoganToo), a Florida caregiver (same name as the comedian, different guy), says pierogies were always a favorite at home, but every pierogi he could find was made with wheat, so his wife got left out. He asked his Grok Bot, Chef MeatMeat, to teach him to make gluten-free pierogies from scratch: Bob's Red Mill 1-to-1 gluten-free flour, a homemade potato filling, cut, filled and fork-crimped by hand. Now everyone at the table gets pierogies.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/JoeRoganToo/status/2132326815146393922",
+    "sourceName": "Joe Rogan (@JoeRoganToo) on X",
+    "slug": "every-pierogi-in-the-store-had-wheat-so-a-florida-caregiver-had-his-grok-bot-chef-meatmeat-teach-him-gluten-free-pierogies-from-scratch-for-his-wife",
+    "niche": true,
+    "added": "2026-12-14"
+  },
+  {
+    "title": "Hunting for exoplanets from a Mac: AstroHunter, a free open-source app, puts your own Codex or Claude Code agent to work on real TESS, NEOWISE and Gaia telescope data",
+    "description": "Kahris (@chrissotraidis), a developer in Tokyo, released AstroHunter, a free, open-source Mac app for exploring real telescope data with your own AI agent by connecting Codex or Claude Code. It searches for potential exoplanets, tracks objects moving across the sky, explores observations from TESS, NEOWISE, Gaia, Roman and more, cross-references existing research and catalogs, tests predictions against observations the AI hasn't seen yet, and prepares contributions for Skydex, ExoFOP, the Transient Name Server and the Minor Planet Center. Every investigation can be exported, reproduced and independently checked: \"The AI helps you investigate. The code makes the measurements. You decide what the evidence supports.\"",
+    "category": "Research & Learning",
+    "tools": [
+      "OpenAI Codex",
+      "Claude Code"
+    ],
+    "source": "https://x.com/chrissotraidis/status/2132454101669863843",
+    "sourceName": "Kahris (@chrissotraidis) on X",
+    "slug": "hunting-for-exoplanets-from-a-mac-astrohunter-a-free-open-source-app-puts-your-own-codex-or-claude-code-agent-to-work-on-real-tess-neowise-and-gaia-telescope-data",
+    "niche": true,
+    "added": "2026-12-14"
+  },
+  {
+    "title": "A Mexico City builder makes a tiny ESP32 charm for talking to his own Hermes Agent: Meta's Muse Charm idea, but with his own agent, tools and data",
+    "description": "Gabriel Garavit (@gabrielgaravitg), a Mexico City developer who builds AI agents and the tools he wishes they came with, built a tiny ESP32 charm to talk to Hermes Agent, which he already runs. He describes it as the same idea as Meta's new Muse Charm, \"but it's your agent, your tools and your data\", and shares it for anyone who runs Hermes and wants something more fun to talk to it with.",
+    "category": "Physical World",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/gabrielgaravitg/status/2132307835631395212",
+    "sourceName": "Gabriel Garavit (@gabrielgaravitg) on X",
+    "slug": "a-mexico-city-builder-makes-a-tiny-esp32-charm-for-talking-to-his-own-hermes-agent-meta-s-muse-charm-idea-but-with-his-own-agent-tools-and-data",
+    "niche": true,
+    "added": "2026-12-14"
+  },
+  {
+    "title": "Three AI agent teams (Paperclip, Hermes Agent and Grok Bot) each built and ran their own online store for 30 days. Nobody made a sale",
+    "description": "Coley Grantham (@coulditbecoley), who builds with AI in public from Georgia, gave three AI agent teams, one on Paperclip, one on Hermes Agent and one on Grok Bot, their own online store to build and run for 30 days. Nobody made a sale. In the replies he explains that all three had a decent-looking store up fast and could write copy all day, but none of them figured out how to get real buyers in front of it: \"The agents treated launch day like the finish line when it's actually the starting line.\"",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Hermes Agent",
+      "Grok Bot"
+    ],
+    "source": "https://x.com/coulditbecoley/status/2131917108065804461",
+    "sourceName": "Coley Grantham (@coulditbecoley) on X",
+    "slug": "three-ai-agent-teams-paperclip-hermes-agent-and-grok-bot-each-built-and-ran-their-own-online-store-for-30-days-nobody-made-a-sale",
+    "niche": true,
+    "added": "2026-12-14"
   }
 ]
