@@ -5455,5 +5455,96 @@
     "slug": "three-ai-agent-teams-paperclip-hermes-agent-and-grok-bot-each-built-and-ran-their-own-online-store-for-30-days-nobody-made-a-sale",
     "niche": true,
     "added": "2026-12-14"
+  },
+  {
+    "title": "A gardener in Somerset has Grok Bot build his whole business system: customers mark their lawn on a satellite map, get a price and book",
+    "description": "Steven (@_STEVEN_W), a gardener in Somerset, England, says Grok Bot built his whole system: a website, a customer portal and a CRM. Customers mark their lawn on a satellite view, get a price and book the job themselves. He says the paperwork is gone, it saves him at least 20 hours a week and gave him his evenings back with his kids. Next on his list: apps for before and after job photos and for tracking leaflet drops.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/_STEVEN_W/status/2132732954342240469",
+    "sourceName": "Steven (@_STEVEN_W) on X",
+    "slug": "a-gardener-in-somerset-has-grok-bot-build-his-whole-business-system-customers-mark-their-lawn-on-a-satellite",
+    "niche": true,
+    "added": "2026-12-15"
+  },
+  {
+    "title": "A man asks Grok Bot to order his pizza, and it phones the local pizza shop with an AI voice and places the order",
+    "description": "John Bikis (@johnbikis), an Ohio founder who asks Grok Bot to do real tasks on camera, asked it to order his pizza. Grok Bot ran the task and phoned the shop, with Bland supplying the voice, and placed the order with EOC Pizza with no help from him. He posted a recording of the whole call.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/johnbikis/status/2132626594602922041",
+    "sourceName": "John Bikis (@johnbikis) on X",
+    "slug": "a-man-asks-grok-bot-to-order-his-pizza-and-it-phones-the-local-pizza-shop-with-an-ai-voice-and-places-the",
+    "niche": true,
+    "added": "2026-12-15"
+  },
+  {
+    "title": "A grandson gives Claude Code a year of his grandma's bank statements and finds $1,432 a year in forgotten charges, including his late grandpa's gym",
+    "description": "Blakthor (@blakthor0) gave Claude Code 12 months of his grandmother's bank statements and one prompt. In 7 minutes it listed every recurring charge: dial-up internet from 2004 she had not used since getting cable in 2011, a $299 a year \"pc protection\" plan from a pop-up, two streaming services with no smart TV, insurance on a phone replaced in 2022 and his grandfather's gym membership, years after he died. The agent contacted no one; it wrote how to cancel each one and a phone script, and the two of them made 5 calls in one afternoon. The bank refunded the $299 as fraud. He shares the exact prompt so others can check their own parents' statements.",
+    "category": "Personal Life",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/blakthor0/status/2132294503612461219",
+    "sourceName": "Blakthor (@blakthor0) on X",
+    "slug": "a-grandson-gives-claude-code-a-year-of-his-grandma-s-bank-statements-and-finds-1-432-a-year-in-forgotten",
+    "niche": true,
+    "added": "2026-12-15"
+  },
+  {
+    "title": "His wife wanted a custom play table, so he built an open-source Claude furniture designer that outputs a 3D model, prices and a DIY build guide",
+    "description": "Florian Follonier (@FloFollonier) in Zurich set out to make the custom play table his wife wanted and ended up building, with Claude Code, an open-source configurator for any solid-wood furniture. You describe a piece in chat, or show a photo or sketch, and a team of Claude agents designs it in 3D, checks it for tipping, sag and sway, prices it at three cost levels, turns it into a shopping list of standard boards for Swiss DIY stores to cut to size, and writes a step-by-step build guide with drill plans. The code is on GitHub as flo7up/furniture-configurator.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/FloFollonier/status/2132131915519930372",
+    "sourceName": "Florian Follonier (@FloFollonier) on X",
+    "slug": "his-wife-wanted-a-custom-play-table-so-he-built-an-open-source-claude-furniture-designer-that-outputs-a-3d",
+    "niche": true,
+    "added": "2026-12-15"
+  },
+  {
+    "title": "Grok Bot finds a cheaper Apple Watch on Amazon, gets Best Buy's chat to approve a price match and checks out for same-hour pickup",
+    "description": "Jay (@that1evguyjay), a blue-collar dad in Northern California, wanted an Apple Watch so he could use Grok Bot from his wrist at work. He asked for the latest Series 12, bigger face, no Ultra. Grok Bot found it at Best Buy for $379 and on Amazon for $359, read Best Buy's price match rules, got into Best Buy's chat, had the match approved and checked out at $359, ready for pickup within an hour. \"No haggling, no hassle, and $20 saved.\"",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/that1evguyjay/status/2132308209708990773",
+    "sourceName": "Jay (@that1evguyjay) on X",
+    "slug": "grok-bot-finds-a-cheaper-apple-watch-on-amazon-gets-best-buy-s-chat-to-approve-a-price-match-and-checks-out",
+    "niche": true,
+    "added": "2026-12-15"
+  },
+  {
+    "title": "A dad's home-server Hermes Agent reads both kids' school boards, decodes his wife's shift roster from a photo and plans dinners around her shifts",
+    "description": "dom (@dom51143825), a solo developer in Germany with a day job, runs Hermes Agent on a server at home to track the family's \"50 tiny dates nobody tracks\". Every Friday at 2pm it logs into both kids' school boards, reads the notices and attachments and puts every date into the family Google Calendar, checking for duplicates and reading each entry back. His wife sends a photo of her shift roster and it turns the shift codes into real hours on her calendar. On Thursdays it plans Monday to Friday dinners around her shifts and fills the grocery cart, which he still orders himself. His rule for every job: tell me only what needs me.",
+    "category": "Personal Life",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/dom51143825/status/2132477620323299583",
+    "sourceName": "dom (@dom51143825) on X",
+    "slug": "a-dad-s-home-server-hermes-agent-reads-both-kids-school-boards-decodes-his-wife-s-shift-roster-from-a-photo",
+    "niche": true,
+    "added": "2026-12-15"
+  },
+  {
+    "title": "A retired Navy veteran builds Thrift Tripper with Grok Bot, an app that maps thrift, consignment and antique stores along a road trip",
+    "description": "Cindy Wagner-Gullen (@CindyGullen), a retired US Navy veteran and small business owner in Punta Gorda, Florida, built and launched Thrift Tripper (thrifttripper.com) with Grok Bot and Grok Build. The app maps thrift, consignment and antique stores along your route, lets you grade and save favorite stops, finds lunch spots nearby and awards Crowns and Tiaras along the way. Shoppers pay $19.99 a year, and local shops can sponsor a featured listing for $10 a month with a QR window sticker.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/CindyGullen/status/2132145197848895869",
+    "sourceName": "Cindy Wagner-Gullen (@CindyGullen) on X",
+    "slug": "a-retired-navy-veteran-builds-thrift-tripper-with-grok-bot-an-app-that-maps-thrift-consignment-and-antique",
+    "niche": true,
+    "added": "2026-12-15"
   }
 ]

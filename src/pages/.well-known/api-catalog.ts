@@ -32,6 +32,7 @@ export async function GET() {
     [`/oembed?url=${encodeURIComponent(abs(`/use-cases/${items[items.length - 1].slug}/`))}`, 'application/json+oembed', 'oEmbed provider (pattern /oembed?url=<use case page URL>, JSON, read-only, no auth): a rich embed card for any use case (title, summary, agents, original source, preview image) for WordPress, Ghost, Notion, Discord, Slack and other oEmbed consumers'],
     ['/openapi.json', 'application/vnd.oai.openapi+json', 'OpenAPI 3.1 description of the read-only HTTP API (/ask, /oembed, /use-cases.json, /use-cases/<slug>.json, /use-cases.csv, /mcp) with typed parameters, response schemas and agent and category enums, for agent frameworks, GPT actions and code generators'],
     ['/mcp/server-card', 'application/mcp-server-card+json', 'MCP Server Card (SEP-2127) for the /mcp endpoint, also listed in /.well-known/ai-catalog.json'],
+    ['/.well-known/agent-skills/index.json', 'application/json', 'Agent Skills discovery index (RFC draft v0.2.0) listing the find-ai-agent-use-cases SKILL.md with its sha256 digest, so skills-capable agents learn how to search and cite this directory'],
     ['/sitemap-markdown.xml', 'application/xml', 'XML sitemap of every Markdown version (use cases, hubs, indexes) with lastmod'],
   ];
   const linkset = [
