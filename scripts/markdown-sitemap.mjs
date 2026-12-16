@@ -24,6 +24,8 @@ if (existsSync(root)) {
   if (existsSync(idx)) {
     let s = readFileSync(idx, 'utf8');
     if (!s.includes('sitemap-markdown.xml')) s = s.replace('</sitemapindex>', `<sitemap><loc>${SITE}/sitemap-markdown.xml</loc><lastmod>${updated}</lastmod></sitemap></sitemapindex>`);
+    // Google News sitemap (src/pages/news-sitemap.xml.ts): entries added in the last two days.
+    if (existsSync(`${root}/news-sitemap.xml`) && !s.includes('news-sitemap.xml')) s = s.replace('</sitemapindex>', `<sitemap><loc>${SITE}/news-sitemap.xml</loc><lastmod>${updated}</lastmod></sitemap></sitemapindex>`);
     writeFileSync(idx, s);
   }
   console.log(`markdown sitemap: ${files.length} Markdown URLs`);

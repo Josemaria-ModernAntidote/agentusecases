@@ -2402,19 +2402,6 @@
     "added": "2026-10-29"
   },
   {
-    "title": "A shop's Hermes Agent pages the owner's son with every speaker and the receipt printer",
-    "description": "Melih installed Hermes Agent at his uncle's shop to manage orders. One day his uncle was out and could not reach his son, so he asked the agent to \"send him a signal\". The agent announced \"CALL YOUR DAD\" through every speaker in the shop three or four times and also printed a receipt telling the son to call his dad.",
-    "category": "Weird & Experimental",
-    "tools": [
-      "Hermes Agent"
-    ],
-    "source": "https://x.com/meialtin/status/2115760935134441947",
-    "sourceName": "@meialtin (X)",
-    "slug": "a-shop-s-hermes-agent-pages-the-owner-s-son-with-every-speaker-and-the-receipt-printer",
-    "niche": true,
-    "added": "2026-10-29"
-  },
-  {
     "title": "A Grok Bot revives a dusty 3D printer through a MacBook with a broken screen",
     "description": "X user @S_Padival connected a Grok Bot to a 3D printer that had been collecting dust, using a MacBook Pro with a broken screen as the go-between. The bot updated the printer to an open source firmware and takes snapshots through the MacBook's camera to check on prints. The next step is a HomeKit smart plug so the bot can switch the printer on and off itself.",
     "category": "Physical World",
@@ -5546,5 +5533,72 @@
     "slug": "a-retired-navy-veteran-builds-thrift-tripper-with-grok-bot-an-app-that-maps-thrift-consignment-and-antique",
     "niche": true,
     "added": "2026-12-15"
+  },
+  {
+    "title": "A Berlin café owner wires a label printer to a Raspberry Pi with Claude, and now his Grok Bot prints his to-dos and his kids get telegrams from him",
+    "description": "Marco Prüfer (@marcopruefer1), who is building three cafés in Berlin, prints his to-do list on small labels because paper distracts him less than a screen. Tired of booting his laptop to print, he bought his first Raspberry Pi and set it up with Claude between 10 pm and 1 am one Saturday; now his Grok Bot prints his to-do list every morning. He added an iPhone app (or \"Hey Siri, letter home\") that prints telegrams at home, TELEGRAM on top and STOP between sentences, such as \"KIDS, I'M DONE FOR THE DAY STOP WILL YOU MAKE ME A TEA? STOP\". On weekdays at 7 it prints a puzzle or joke, the weather and a what to wear tip for his son, and a coloring page for his daughter at 7:30. After Claude asked why the kids can't reply, an iPad app lets four-year-old Lili tap a parent's photo to send a heart or drawing, and Max has an \"I'm home\" button. Only Marco can print, or the label roll would be gone in no time.",
+    "category": "Personal Life",
+    "tools": [
+      "Claude",
+      "Grok Bot"
+    ],
+    "source": "https://x.com/marcopruefer1/status/2133136671856005296",
+    "sourceName": "Marco Prüfer (@marcopruefer1) on X",
+    "slug": "a-berlin-caf-owner-wires-a-label-printer-to-a-raspberry-pi-with-claude-and-now-his-grok-bot-prints-his-to-dos-and-his-kids-get-telegrams-from-him",
+    "niche": true,
+    "added": "2026-12-16"
+  },
+  {
+    "title": "His solar inverter kept tripping, so he built a Codex dashboard with Discord alerts, caught a 60.4V phase gap at night and got the power company to fix it the same day",
+    "description": "DevDoSomething (@devdosomething), an ex-lawyer, had a solar inverter that kept tripping, so he vibe coded a monitoring dashboard with OpenAI Codex and set up Discord alerts. It caught a 60.4V gap between phases at night with zero solar generation, which gave him data to back up his complaint to the power company, and they did the fix the same day because of the evidence. After the grid fix the gap was 5.4V max across 8,083 readings, down 91%.",
+    "category": "Physical World",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/devdosomething/status/2133112140416667893",
+    "sourceName": "DevDoSomething (@devdosomething) on X",
+    "slug": "his-solar-inverter-kept-tripping-so-he-built-a-codex-dashboard-with-discord-alerts-caught-a-60-4v-phase-gap-at-night-and-got-the-power-company-to-fix-it-the-same-day",
+    "niche": true,
+    "added": "2026-12-16"
+  },
+  {
+    "title": "An Estonian researcher uses Claude Code and Codex on 3,759 hobbyist logs to rebuild the codebook of UVB-76, Russia's Buzzer numbers station, and forecast its drill",
+    "description": "Erik Markus Kannike combined a 1986 Soviet radio manual, code tables published in Russian municipal decrees and 3,759 messages logged by radio hobbyists to rebuild most of the book that UVB-76, the military station buzzing on 4625 kHz for more than 40 years, reads from. Claude Code collected the logs and wrote the analysis scripts, and OpenAI's Codex and Google's agy went through the same data separately; every claim was rerun before it went in. Sorting number pairs by what comes before and after gave one list of 341 lines, and the 2024 to 25 round named the next message of the 2025 to 26 round 62% of the time against 0.3% for a blind guess. He forecast the 9 December drill two days ahead, and seven of eight predicted messages arrived within 13 minutes. His conclusion: the everyday messages are a roll call proving someone is at the radio, while what any single message orders sits in sealed envelopes.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Claude Code",
+      "OpenAI Codex"
+    ],
+    "source": "https://100toolkit.com/blog/uvb-76/",
+    "sourceName": "Erik Markus Kannike on 100toolkit.com",
+    "slug": "an-estonian-researcher-uses-claude-code-and-codex-on-3-759-hobbyist-logs-to-rebuild-the-codebook-of-uvb-76-russia-s-buzzer-numbers-station-and-forecast-its-drill",
+    "niche": true,
+    "added": "2026-12-16"
+  },
+  {
+    "title": "A Tesla owner connects his Grok Bot to the Tesla Fleet API, and every night it checks the car is locked and plugged in",
+    "description": "jayhawk (@txjhock) hooked his Tesla up to the official Fleet API with his Grok Bot and listed what it can do: read charge level, range, climate, tire pressures, location and Supercharger busyness; start or stop charging and set limits; pre-heat or pre-cool, Dog Mode and Camp Mode; lock, unlock, Sentry and Valet Mode; open the frunk, trunk and windows; trigger HomeLink for the garage door; and send an address straight to the screen. It cannot start a light show, summon or drive the car, add multiple stops or show live cameras. His bot checks every night that the car is locked and plugged in, and one day it sent a restaurant to his nav before he walked out the door. Every command waits for his OK.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/txjhock/status/2133017590733640172",
+    "sourceName": "jayhawk (@txjhock) on X",
+    "slug": "a-tesla-owner-connects-his-grok-bot-to-the-tesla-fleet-api-and-every-night-it-checks-the-car-is-locked-and-plugged-in",
+    "niche": true,
+    "added": "2026-12-16"
+  },
+  {
+    "title": "A songwriter in McCall, Idaho has his Grok Bot find a niche, ship a live mix product and ask a 74,000 member live sound Facebook group's admin before posting",
+    "description": "AJ Depew (@sidemanlabs), a songwriter and founder of songpilot.ai, says that a few days after not even having a live mix product, his Grok Bot put live.songpilot.ai in front of 74,000 potential customers before 7am. The bot researched where his mixing engine had an underserved use case and spotted live sound engineers mixing multitrack console recordings, kicked off his engineering setup to build and ship the product, found a 74K member Facebook group of live sound engineers and messaged the admin for permission before posting anything. Overnight the admin said yes and asked for a feature; AJ approved it, the bot kicked off that feature with engineering and published the post with the admin's blessing.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/sidemanlabs/status/2132119594869412340",
+    "sourceName": "AJ Depew (@sidemanlabs) on X",
+    "slug": "a-songwriter-in-mccall-idaho-has-his-grok-bot-find-a-niche-ship-a-live-mix-product-and-ask-a-74-000-member-live-sound-facebook-group-s-admin-before-posting",
+    "niche": true,
+    "added": "2026-12-16"
   }
 ]
