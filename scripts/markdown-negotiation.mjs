@@ -13,7 +13,7 @@ if (existsSync(f)) {
   // Top-level pages /<page>/ with a twin at /<page>.md.
   const pages = ['new', 'niche', 'stats', 'archive', 'compare', 'sources', 'topics', 'use-cases', 'authors', 'editorial-policy'].filter(p => existsSync(`${root}/${p}.md`));
   const hub = `^/(${dirs.join('|')})/([^/.]+)/?$`, top = `^/(${pages.join('|')})/?$`;
-  const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|jsonl)|\\.well-known/llms\\.txt)$';
+  const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|jsonl|opml)|\\.well-known/llms\\.txt)$';
   // WebSub discovery at the protocol layer: every feed advertises its hub and canonical self URL
   // (the feeds also carry them in-document: atom:link in RSS, hubs in the JSON Feed).
   const lic = '<https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"';
@@ -33,6 +33,8 @@ if (existsSync(f)) {
     { src: '^/\\.well-known/api-catalog/?$', headers: { 'Content-Type': 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"', 'Access-Control-Allow-Origin': '*' }, continue: true },
     // NLWeb Schema Feed: static .jsonl files have no default media type on Vercel, so name it (JSON Lines).
     { src: '^/schema-feed\\.jsonl$', headers: { 'Content-Type': 'application/jsonl; charset=utf-8' }, continue: true },
+    // OPML feed directory: static .opml files have no default media type on Vercel, so name it (text/x-opml, as OPML readers expect).
+    { src: '^/feeds\\.opml$', headers: { 'Content-Type': 'text/x-opml; charset=utf-8' }, continue: true },
     // Croissant metadata is JSON-LD (the route sets application/ld+json, but the static .json file was served as application/json).
     { src: '^/croissant\\.json$', headers: { 'Content-Type': 'application/ld+json; charset=utf-8' }, continue: true },
     // OpenSearch description: Vercel served it as generic application/xml; browsers and agents match the registered media type.
@@ -62,7 +64,7 @@ if (existsSync(f)) {
     { src: rssType, headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' }, continue: true },
   ];
   const at = c.routes.findIndex(r => r.handle === 'filesystem');
-  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|agent-skills|license|openapi/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
+  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|agent-skills|license|openapi|opml/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
   c.routes.splice(c.routes.findIndex(r => r.handle === 'filesystem'), 0, ...routes);
   writeFileSync(f, JSON.stringify(c, null, 2));
   console.log(`markdown negotiation: ${dirs.length} hub dirs, ${pages.length} top pages (filesystem at ${at})`);

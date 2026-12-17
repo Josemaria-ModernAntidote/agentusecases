@@ -27,6 +27,7 @@ export async function GET() {
     ['/authors.md', 'text/markdown', 'Every credited original author (X, GitHub, Reddit, Medium) with all the use cases they reported, in Markdown'],
     ['/opensearch.xml', 'application/opensearchdescription+xml', 'OpenSearch description of site search (/?q=<term>)'],
     ['/sitemap-index.xml', 'application/xml', 'XML sitemap of every page'],
+    ['/feeds.opml', 'text/x-opml', `OPML 2.0 directory of every feed (site RSS and JSON Feed, ${agents.length} agent, ${cats.length} category and the topic RSS feeds), for one-step import into feed readers`],
     ['/news-sitemap.xml', 'application/xml', 'Google News sitemap of the use cases added in the last two days (news:publication, date added, title)'],
     ['/mcp', 'application/json', 'Read-only MCP server (Streamable HTTP, JSON-RPC over POST, no auth): tools search_use_cases, get_use_case, latest_use_cases, list_agents'],
     ['/ask?query=3d+printer', 'application/json', 'NLWeb /ask endpoint (pattern /ask?query=<question>, GET or POST, read-only, no auth): natural-language search that returns ranked use cases with url, name, score, description and the full schema.org Article as schema_object'],

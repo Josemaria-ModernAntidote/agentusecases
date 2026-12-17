@@ -5600,5 +5600,83 @@
     "slug": "a-songwriter-in-mccall-idaho-has-his-grok-bot-find-a-niche-ship-a-live-mix-product-and-ask-a-74-000-member-live-sound-facebook-group-s-admin-before-posting",
     "niche": true,
     "added": "2026-12-16"
+  },
+  {
+    "title": "A brand new JBL soundbar randomly blasted piano radio for over a year, until Claude Code read the Home Assistant logs and found three stations he never added",
+    "description": "Stefan (@coka_stefan) says his brand new JBL soundbar, a Bar 500, had been randomly blasting \"SOLO PIANO & GUITAR\" for over a year. He had Claude Code go through his Home Assistant logs, which luckily track everything the bar does: every single time, the music started about 12 seconds after a voice announcement. Claude Code then asked the bar what it had saved and found three radio stations he never added (solo piano & guitar, calming piano and smooth jazz), all carrying the ID of some other device rather than his soundbar. Even their TuneIn partner ID differed from his other stations, tagged \"WiiMHomeLinkPlay\", and WiiM is a different audio brand he doesn't own a device from. He has asked JBL how they got there.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/coka_stefan/status/2132882496807186640",
+    "sourceName": "Stefan (@coka_stefan) on X",
+    "slug": "a-brand-new-jbl-soundbar-randomly-blasted-piano-radio-for-over-a-year-until-claude-code-read-the-home-assistant-logs-and-found-three-stations-he-never-added",
+    "niche": true,
+    "added": "2026-12-17"
+  },
+  {
+    "title": "A Texas state representative screenshots every spam call, and his Grok Bot files the FTC Do Not Call complaint for him",
+    "description": "Brent Money (@brentmoney), a lawyer and Texas State Representative for HD2 from Greenville, Texas, gives his Grok Bot a screenshot of every spam call. It reads the number, caller and time, checks for repeats and files a Do Not Call complaint with the FTC without asking him. His shared prompt tells it to pull any callback number or offer from the screenshot, mark the call as a robocall unless a live person called, never refile the same number on the same date, mention the earlier numbers when the same caller name shows up on a new number, end every comment with \"I never gave written permission.\" and tell him when the complaint is accepted.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/brentmoney/status/2133293771618156677",
+    "sourceName": "Brent Money (@brentmoney) on X",
+    "slug": "a-texas-state-representative-screenshots-every-spam-call-and-his-grok-bot-files-the-ftc-do-not-call-complaint-for-him",
+    "niche": true,
+    "added": "2026-12-17"
+  },
+  {
+    "title": "A Texas pastor's Grok Bot phones American Airlines and works the AA chat at the same time to get his missing miles attached",
+    "description": "Teddy W Sorrells Jr (@pastorteddy), a pastor in Holliday, Texas and Army veteran combat medic, had his Grok Bot book his flights to Indianapolis for the SBC Annual Meeting. He forgot to tell it to book through his American Airlines account, so it went through a third party and his AA miles did not attach. The bot said a simple phone call to AA would fix it, so he told it to make the call itself (\"Ok, calling right now.\"). While it fought AA's phone AI to reach a human, he suggested trying chat too, and the bot signed into his AA account and worked the chat at the same time. Both reached a real person at about the same moment: chat fixed it and the rep on the phone verified it. He told his Travel Grok Bot he may never make another phone call again.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/pastorteddy/status/2133407436958519337",
+    "sourceName": "Teddy W Sorrells Jr (@pastorteddy) on X",
+    "slug": "a-texas-pastor-s-grok-bot-phones-american-airlines-and-works-the-aa-chat-at-the-same-time-to-get-his-missing-miles-attached",
+    "niche": true,
+    "added": "2026-12-17"
+  },
+  {
+    "title": "A Louisiana AM/FM DXer has Codex turn a cheap ESP32 touchscreen knob into a tactile tuning controller for SDR#, then shares a kit so anyone's AI assistant can build one",
+    "description": "Loyd Van Horn (W4LVH), owner of DX Central, a site devoted to AM/FM DX, picked up an inexpensive ESP32 rotary knob and touchscreen controller on Amazon and had OpenAI Codex create an app and plugin so the knob controls SDR#, the software defined radio program: tuning that follows SDR#'s step, volume, mute and SDR#'s AGC Learn button. \"In the age of SDRs, it is nice to have something tactile you can use to connect you back to your radio.\" He packaged it as the SDR Knob Vibe Development Kit on GitHub (the ESP32 screen, a Windows companion, the SDR# plugin, regression tests and an AI starter prompt) so other listeners can hand it to their own AI assistant, and next plans to have it control his other SDR programs so a turn of the knob changes frequency and volume whichever one he is using.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/DXCentral/status/2133359570588192885",
+    "sourceName": "DX Central (Loyd Van Horn, W4LVH) on X",
+    "slug": "a-louisiana-am-fm-dxer-has-codex-turn-a-cheap-esp32-touchscreen-knob-into-a-tactile-tuning-controller-for-sdr-then-shares-a-kit-so-anyone-s-ai-assistant-can-build-one",
+    "niche": true,
+    "added": "2026-12-17"
+  },
+  {
+    "title": "An 80-year-old Zen practitioner who co-founded The Farm builds the Wisdom Table on his iPad by talking it through with Claude",
+    "description": "Hacker News user pmandelstein is 80. He has been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and has practiced Zen in Suzuki Roshi's lineage for six decades. He is not a programmer, but over a few months he built wisdomtable.ai on his iPad by talking it through with Claude. You bring a real question and choose up to ten of 79 voices (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother) or add your own, and they answer together, nodding to or gently differing with each other; you can ask one voice to tell you more or sum up where the table agrees, where it differs and one thing to carry with you. The replies are imagined by AI from each person's real teachings, not quotes, and the site says so. It is one HTML page on GitHub Pages with a small Cloudflare Worker that calls Claude: no accounts, no ads, nothing stored, and he covers the AI costs as a gift. His Show HN drew more than 340 points.",
+    "category": "Creative & Building",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://news.ycombinator.com/item?id=50927560",
+    "sourceName": "Show HN",
+    "slug": "an-80-year-old-zen-practitioner-who-co-founded-the-farm-builds-the-wisdom-table-on-his-ipad-by-talking-it-through-with-claude",
+    "niche": true,
+    "added": "2026-12-17"
+  },
+  {
+    "title": "He only gets to see a starling murmuration every two or three weeks, so he built a simulator with Claude Code that flies under his real local sky and weather",
+    "description": "Hacker News user michalpleban loves watching starling murmurations but only gets the chance once every two to three weeks, so he built a realistic simulator he can watch any time, murmuration.watch, with Claude Code assisting on the simulation and the apps. It is built on boids with changes drawn from real flocks: each bird reacts to a fixed seven neighbors (following Ballerini et al.) so a stretched flock regroups instead of falling apart, decisions come with a small staggered delay, birds bank, and turns pass from bird to bird with a slight decay to mimic the waves of a real murmuration. The engine is about 600 lines of plain C compiled to WebAssembly and drawn with WebGL, and the OpenMeteo API pulls real weather so the sky follows his time of day, with occasional geese, an airliner's vapor trail or a sailboat on the lake. It runs in the browser, in new tabs and as a live wallpaper or screensaver on Windows, macOS, Android and Android TV, plus Apple TV.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://news.ycombinator.com/item?id=50918600",
+    "sourceName": "Show HN",
+    "slug": "he-only-gets-to-see-a-starling-murmuration-every-two-or-three-weeks-so-he-built-a-simulator-with-claude-code-that-flies-under-his-real-local-sky-and-weather",
+    "niche": true,
+    "added": "2026-12-17"
   }
 ]
