@@ -35,6 +35,7 @@ export async function GET() {
     ['/openapi.json', 'application/vnd.oai.openapi+json', 'OpenAPI 3.1 description of the read-only HTTP API (/ask, /oembed, /use-cases.json, /use-cases/<slug>.json, /use-cases.csv, /mcp) with typed parameters, response schemas and agent and category enums, for agent frameworks, GPT actions and code generators'],
     ['/mcp/server-card', 'application/mcp-server-card+json', 'MCP Server Card (SEP-2127) for the /mcp endpoint, also listed in /.well-known/ai-catalog.json'],
     ['/.well-known/agent-skills/index.json', 'application/json', 'Agent Skills discovery index (RFC draft v0.2.0) listing the find-ai-agent-use-cases SKILL.md with its sha256 digest, so skills-capable agents learn how to search and cite this directory'],
+    ['/.well-known/tdmrep.json', 'application/json', 'W3C Text and Data Mining Reservation Protocol (TDMRep) declaring tdm-reservation: 0 with tdm-policy pointing to /license.xml, so EU DSM and AI crawlers see explicit reuse permission'],
     ['/sitemap-markdown.xml', 'application/xml', 'XML sitemap of every Markdown version (use cases, hubs, indexes) with lastmod'],
   ];
   const linkset = [

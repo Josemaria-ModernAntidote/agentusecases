@@ -5678,5 +5678,84 @@
     "slug": "he-only-gets-to-see-a-starling-murmuration-every-two-or-three-weeks-so-he-built-a-simulator-with-claude-code-that-flies-under-his-real-local-sky-and-weather",
     "niche": true,
     "added": "2026-12-17"
+  },
+  {
+    "title": "A non-coder in Libya has Claude reverse engineer his 2011 Hyundai Azera's Windows CE head unit over Wi-Fi and build a custom home screen with a Libyan map",
+    "description": "Unwilling to rip out his 2011 Hyundai Azera's stock screen for an aftermarket Android unit and lose the AC display and car notifications, an owner who says he cannot write a line of code found a three-button combo into the Windows CE system behind Hyundai's dated Korean UI. After first swapping stock UI images over USB with Claude on his Mac, he plugged a Wi-Fi adapter into the head unit and used a small app from Claude to detect the hardware and install its driver so Claude could see the screen and transfer files live. ChatGPT designed the new home screen and music player, Claude built the clickable Windows CE executable, cropped 72 frames from a Veo 3 spin video of his car photos into a 360-degree 3D model, loaded a 129 MB Libyan OpenStreetMap to replace the unusable Korean map, and reverse engineered the physical map button so pressing it launches his new map.",
+    "category": "Physical World",
+    "tools": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "source": "https://www.reddit.com/r/ClaudeCode/comments/1ymeogt/claude_reverse_engineered_my_15yo_car_head_unit/",
+    "sourceName": "Reddit (r/ClaudeCode)",
+    "niche": true,
+    "added": "2026-12-18",
+    "slug": "a-non-coder-in-libya-has-claude-reverse-engineer-his-2011-hyundai-azera-s-windows-ce-head-unit-over-wi-fi-and-build-a-custom-home-screen-with-a-libyan-map"
+  },
+  {
+    "title": "He installs Claude Code on his mother-in-law's laptop over Thanksgiving as a full-time IT consultant for her 10 Brother and Canon printers",
+    "description": "His mother-in-law has run an e-commerce business out of her home for 20 years with about 10 Brother and Canon printers running all day to make her products, dealing for years with poor printer uptime and constant IT troubleshooting while his father-in-law tried sending phone screenshots to ChatGPT with little luck. Over Thanksgiving, he installed Claude Code locally on her laptop so it could close the loop on printer issues directly, giving her an AI IT consultant in 30 minutes, and added a small Python GUI app that runs hourly checks and triages failures. A week later she has had nearly 100% uptime for the first time in decades and is already planning new products and scaling up.",
+    "category": "Small Business",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://www.reddit.com/r/ClaudeCode/comments/1ybiwtk/claude_code_reinvented_my_mother_in_laws_business/",
+    "sourceName": "Reddit (r/ClaudeCode)",
+    "niche": true,
+    "added": "2026-12-18",
+    "slug": "he-installs-claude-code-on-his-mother-in-law-s-laptop-over-thanksgiving-as-a-full-time-it-consultant-for-her-10-brother-and-canon-printers"
+  },
+  {
+    "title": "A UK dad runs Hermes Agent in Docker under the stairs with Home Assistant and an unofficial Tesco MCP server to fill the family grocery basket while he puts the kids to bed",
+    "description": "Jon Rippon runs Nous Research's Hermes Agent in Docker on a home server under the stairs, talking to it through a private Telegram bot with outbound polling so no router ports are opened, backed by a Flash-class model via OpenRouter with a monthly spend cap and a local Ollama model for background summaries. A separate non-admin Home Assistant account and SOUL.md rules keep it from unlocking doors, opening the garage, disarming alarms or changing kids' room heating at night, while scheduled House Steward jobs run Python pre-scripts 48 times a day for device health, daily smart-meter and balcony solar checks, and a Sunday report for pennies a month. For groceries, family members shout items at Alexa into a Home Assistant to-do list, and every Thursday evening Hermes uses Basketeer (an open-source Tesco MCP server restricted via an allowlist to search, basket and favourites, with checkout and slot booking never loaded) to match items against a usuals file, fill the basket and message him on Telegram about anything uncertain so he only has to click checkout.",
+    "category": "Personal Life",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://medium.com/@jonrippon/how-hermes-home-assistant-and-mcp-turned-my-home-into-an-ai-agent-that-does-the-tesco-shop-27143eb7c70f",
+    "sourceName": "Jon Rippon (Medium)",
+    "niche": true,
+    "added": "2026-12-18",
+    "slug": "a-uk-dad-runs-hermes-agent-in-docker-under-the-stairs-with-home-assistant-and-an-unofficial-tesco-mcp-server-to-fill-the-family-grocery-basket-while-he-puts-the-kids-to-bed"
+  },
+  {
+    "title": "A solo developer in Turkey runs up to eight parallel Claude Code agents to write 590 parametric low-poly 3D models as JavaScript code, enforced by a strict geometry validator",
+    "description": "Building Gaitkit solo from Turkey, a developer created a catalogue of 590 low-poly 3D models across 60 themed kits (130 of them walking on inverse-kinematics legs) where every asset is a small three.js JavaScript module with live knobs instead of a static mesh file. He ran up to eight Claude Code agents at once, one per kit, each writing code and inspecting screenshots of its own renders until everything passed his build validator, which rejects any model whose planted foot slides more than 1 mm during a walk cycle, exceeds 6,000 triangles at any knob setting, uses Math.random, fails to rest on y=0 facing +Z, or has zero-area faces or z-fighting decals. He reviews every kit by eye before merging, exposes the catalogue as a remote MCP server (gaitkit.com/mcp), and just made his first sale from a stranger who found a model through ChatGPT.",
+    "category": "Creative & Building",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://www.reddit.com/r/ClaudeAI/comments/1ynbkx4/i_had_claude_code_agents_write_590_lowpoly_3d/",
+    "sourceName": "Reddit (r/ClaudeAI)",
+    "niche": true,
+    "added": "2026-12-18",
+    "slug": "a-solo-developer-in-turkey-runs-up-to-eight-parallel-claude-code-agents-to-write-590-parametric-low-poly-3d-models-as-javascript-code-enforced-by-a-strict-geometry-validator"
+  },
+  {
+    "title": "He builds PC Aquarium with Claude Code and Rust so every running program on his Windows desktop swims as a 3D fish whose size tracks RAM and speed tracks CPU",
+    "description": "Developer Ahmet Sahin used Claude Code to build PC Aquarium (ahmtsahin/pc-aquarium on GitHub), a free, MIT-licensed 3D aquarium live wallpaper and system monitor in Rust and wgpu with no game engine or external 3D models. Every running program becomes a procedurally generated fish: RAM usage sets fish size so heavy apps turn into whales in real time, CPU usage sets swimming speed, Windows Defender patrols as a shark, network connections rise as bubbles carrying country flags, and lighting shifts naturally through the day. Users can feed or startle the fish and hover for live system stats across multiple monitors; it ships as a single 13 MB executable with no telemetry and drops to 2 FPS when the desktop is covered.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://www.reddit.com/r/ClaudeAI/comments/1yijifu/i_built_a_living_3d_aquarium_with_claude_code_and/",
+    "sourceName": "Reddit (r/ClaudeAI)",
+    "niche": true,
+    "added": "2026-12-18",
+    "slug": "he-builds-pc-aquarium-with-claude-code-and-rust-so-every-running-program-on-his-windows-desktop-swims-as-a-3d-fish-whose-size-tracks-ram-and-speed-tracks-cpu"
+  },
+  {
+    "title": "After visiting a real tarot shop, a woman with no coding experience builds Moonlit Curios with Claude and puts her tarot card shop simulator on Steam",
+    "description": "Inspired by a real-life visit to a tarot shop six or seven months earlier, a woman with no software development background learned how to use Claude, GitHub and branches from her husband, a software developer of 13 years, and built a tarot card shop simulator game called Moonlit Curios on her own. After months of iterating through the highs and lows of directing Claude with careful attention to detail, she launched the official Steam store page for the game.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://www.reddit.com/r/vibecoding/comments/1yhrmxx/i_taught_my_wife_how_to_use_claude_and_she/",
+    "sourceName": "Reddit (r/vibecoding)",
+    "niche": true,
+    "added": "2026-12-18",
+    "slug": "after-visiting-a-real-tarot-shop-a-woman-with-no-coding-experience-builds-moonlit-curios-with-claude-and-puts-her-tarot-card-shop-simulator-on-steam"
   }
 ]

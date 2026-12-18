@@ -42,6 +42,8 @@ if (existsSync(f)) {
     // MCP discovery: Server Card (extensionless, at /mcp/server-card and the legacy .well-known path) and AI Catalog media types.
     { src: '^/(mcp/server-card|\\.well-known/mcp/server-card\\.json)/?$', headers: { 'Content-Type': 'application/mcp-server-card+json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     { src: '^/\\.well-known/ai-catalog\\.json$', headers: { 'Content-Type': 'application/ai-catalog+json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
+    // W3C TDM Reservation Protocol: allow cross-origin reads and 1-hour caching.
+    { src: '^/\\.well-known/tdmrep\\.json$', headers: { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     // Agent Skills discovery: name the Markdown media type for SKILL.md and let it be cached for an hour.
     { src: '^/\\.well-known/agent-skills/.*SKILL\\.md$', headers: { 'Content-Type': 'text/markdown; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     // CORS for machine-readable files (dataset, per-entry JSON, Markdown, llms.txt, feeds, sitemaps)
@@ -64,7 +66,7 @@ if (existsSync(f)) {
     { src: rssType, headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' }, continue: true },
   ];
   const at = c.routes.findIndex(r => r.handle === 'filesystem');
-  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|agent-skills|license|openapi|opml/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
+  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|agent-skills|tdmrep|license|openapi|opml/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
   c.routes.splice(c.routes.findIndex(r => r.handle === 'filesystem'), 0, ...routes);
   writeFileSync(f, JSON.stringify(c, null, 2));
   console.log(`markdown negotiation: ${dirs.length} hub dirs, ${pages.length} top pages (filesystem at ${at})`);

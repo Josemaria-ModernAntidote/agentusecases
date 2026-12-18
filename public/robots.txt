@@ -68,6 +68,7 @@ Allow: /
 # Markdown twin of every page: https://agent-uses.com/sitemap-markdown.xml
 # Agent Skill (SKILL.md for skills-capable agents): https://agent-uses.com/.well-known/agent-skills/index.json
 # Google News sitemap (entries added in the last two days): https://agent-uses.com/news-sitemap.xml
+# W3C TDM Reservation Protocol (explicit AI/TDM opt-in, tdm-reservation: 0): https://agent-uses.com/.well-known/tdmrep.json
 # NLWeb Schema Feed: every use case's schema.org JSON-LD, one per line: https://agent-uses.com/schema-feed.jsonl
 Sitemap: https://agent-uses.com/sitemap-index.xml
 Sitemap: https://agent-uses.com/sitemap-markdown.xml
