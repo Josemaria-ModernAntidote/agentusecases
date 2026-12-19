@@ -5757,5 +5757,84 @@
     "niche": true,
     "added": "2026-12-18",
     "slug": "after-visiting-a-real-tarot-shop-a-woman-with-no-coding-experience-builds-moonlit-curios-with-claude-and-puts-her-tarot-card-shop-simulator-on-steam"
+  },
+  {
+    "title": "He uses Claude Code to search digitized historical archives and uncovers new records on Milton, Chaucer, Spenser and Rembrandt in 24 hours",
+    "description": "Using Claude Code to comb through digitized historical archives, Evan Armstrong located previously overlooked primary-source records relating to John Milton, Geoffrey Chaucer, Edmund Spenser and Rembrandt within a single 24-hour stretch. More than 20 scholars wrote back after reviewing his findings to confirm the archival work held up.",
+    "category": "Research & Learning",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/itsurboyevan/status/2134024972863430982",
+    "sourceName": "@itsurboyevan (X)",
+    "niche": true,
+    "added": "2026-12-19",
+    "slug": "he-uses-claude-code-to-search-digitized-historical-archives-and-uncovers-new-records-on-milton-chaucer-spenser-and-rembrandt-in-24-hours"
+  },
+  {
+    "title": "A real estate appraiser's family runs Appraiser Bot on Grok Bot to build a full MLS appraisal file in 22 minutes while he is on the road",
+    "description": "While her husband is out inspecting properties, Mars runs a Grok Bot called Appraiser Bot that prepares a complete new appraisal file in 22 minutes using 5% of their weekly usage. It pulls comparable sales from the MLS, populates a copy of an earlier report, corrects fields that imported improperly, and emails him only the judgment calls he can answer while charging his car so the file is ready to finish when he gets home.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/MarsHomestead/status/2129353567425503439",
+    "sourceName": "@MarsHomestead (X)",
+    "niche": true,
+    "added": "2026-12-19",
+    "slug": "a-real-estate-appraiser-s-family-runs-appraiser-bot-on-grok-bot-to-build-a-full-mls-appraisal-file-in-22-minutes-while-he-is-on-the-road"
+  },
+  {
+    "title": "From a plane on Starlink Wi-Fi, she has her OpenClaw agent log into a second macOS account on her Mac mini to diagnose and revive her unresponsive Hermes Agent in five minutes",
+    "description": "When Sarah Skalaski Higgins Slacked her Hermes Agent mid-flight over Starlink Wi-Fi and got no reply, she messaged her OpenClaw agent running on another macOS user account on the same Mac mini. Because she needed a specific skill built on Hermes, OpenClaw logged into Hermes's user account, diagnosed why it had stopped responding, and restored it within five minutes.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "OpenClaw",
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/sarah_s_higgins/status/2131231258654949571",
+    "sourceName": "@sarah_s_higgins (X)",
+    "niche": true,
+    "added": "2026-12-19",
+    "slug": "from-a-plane-on-starlink-wi-fi-she-has-her-openclaw-agent-log-into-a-second-macos-account-on-her-mac-mini-to-diagnose-and-revive-her-unresponsive-hermes-agent-in-five-minutes"
+  },
+  {
+    "title": "A hydrographer with no game-dev background spends 13 weeks and 3,303 commits in Claude Code to ship Tide Table, a coastal-physics Unity sandbox game, on Steam",
+    "description": "With no software or game-development background beyond occasional Python and HTML, a professional hydrographer used Claude Code for roughly 700 hours across 13 weeks and 3,303 commits while barely opening the Unity editor. Drawing on his day-job knowledge of seabed mapping and coastal dynamics, he built Tide Table: A Coastal Sandbox, a diorama coastal-physics simulation whose playable demo launched on Steam.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://www.reddit.com/r/ClaudeCode/comments/1yg20qs/i_built_a_coastal_sandbox_game_with_claude_code/",
+    "sourceName": "Reddit (r/ClaudeCode)",
+    "niche": true,
+    "added": "2026-12-19",
+    "slug": "a-hydrographer-with-no-game-dev-background-spends-13-weeks-and-3-303-commits-in-claude-code-to-ship-tide-table-a-coastal-physics-unity-sandbox-game-on-steam"
+  },
+  {
+    "title": "Claude Code reverse-engineers an undocumented Bluetooth smart weighing scale from Android packet captures and builds a working Home Assistant integration",
+    "description": "After capturing Bluetooth HCI snoop logs from an Android phone paired with a beatXP SmartPlus weighing scale that has no public API, XDA writer Anurag Singh handed the packet captures, the Fitdays APK and a Bluetooth adapter to Claude Code, OpenAI Codex and Google Antigravity. Claude Code wrote a standalone Python decoder first to isolate fluctuating readings from the final weight, producing the only working Home Assistant BLE integration that logged weigh-ins reliably without opening the vendor app.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://www.xda-developers.com/asked-claude-code-codex-antigravity-write-home-assistant-integration-device-no-api-one-got-talking/",
+    "sourceName": "XDA Developers",
+    "niche": true,
+    "added": "2026-12-19",
+    "slug": "claude-code-reverse-engineers-an-undocumented-bluetooth-smart-weighing-scale-from-android-packet-captures-and-builds-a-working-home-assistant-integration"
+  },
+  {
+    "title": "Driving Blender through OpenAI Codex CLI to model, rig, animate and render a 30-second 3D sci-fi short film end to end",
+    "description": "An independent creator under the handle @LatentCut connected Blender to OpenAI Codex CLI so the agent could drive the entire 3D production pipeline for SUNMAKER (V1), a 30-second sci-fi short film. Codex CLI handled procedural modeling, character rigging, animation and final rendering autonomously from the command line, producing a complete working cut while surfacing concrete bottlenecks in silhouette detail, robot neck rigging and shared procedural materials.",
+    "category": "Creative & Building",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/LatentCut/status/2131719770147885432",
+    "sourceName": "@LatentCut (X)",
+    "niche": true,
+    "added": "2026-12-19",
+    "slug": "driving-blender-through-openai-codex-cli-to-model-rig-animate-and-render-a-30-second-3d-sci-fi-short-film-end-to-end"
   }
 ]

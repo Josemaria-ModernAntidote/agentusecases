@@ -13,7 +13,7 @@ if (existsSync(f)) {
   // Top-level pages /<page>/ with a twin at /<page>.md.
   const pages = ['new', 'niche', 'stats', 'archive', 'compare', 'sources', 'topics', 'use-cases', 'authors', 'editorial-policy'].filter(p => existsSync(`${root}/${p}.md`));
   const hub = `^/(${dirs.join('|')})/([^/.]+)/?$`, top = `^/(${pages.join('|')})/?$`;
-  const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|jsonl|opml)|\\.well-known/llms\\.txt)$';
+  const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|jsonl|opml|cff)|\\.well-known/llms\\.txt)$';
   // WebSub discovery at the protocol layer: every feed advertises its hub and canonical self URL
   // (the feeds also carry them in-document: atom:link in RSS, hubs in the JSON Feed).
   const lic = '<https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"';
@@ -44,6 +44,8 @@ if (existsSync(f)) {
     { src: '^/\\.well-known/ai-catalog\\.json$', headers: { 'Content-Type': 'application/ai-catalog+json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     // W3C TDM Reservation Protocol: allow cross-origin reads and 1-hour caching.
     { src: '^/\\.well-known/tdmrep\\.json$', headers: { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
+    // Citation File Format 1.2.0: static .cff files have no default media type on Vercel, so serve as text/yaml with CORS.
+    { src: '^/CITATION\\.cff$', headers: { 'Content-Type': 'text/yaml; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     // Agent Skills discovery: name the Markdown media type for SKILL.md and let it be cached for an hour.
     { src: '^/\\.well-known/agent-skills/.*SKILL\\.md$', headers: { 'Content-Type': 'text/markdown; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     // CORS for machine-readable files (dataset, per-entry JSON, Markdown, llms.txt, feeds, sitemaps)
