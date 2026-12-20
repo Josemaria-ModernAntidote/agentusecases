@@ -5836,5 +5836,58 @@
     "niche": true,
     "added": "2026-12-19",
     "slug": "driving-blender-through-openai-codex-cli-to-model-rig-animate-and-render-a-30-second-3d-sci-fi-short-film-end-to-end"
+  },
+  {
+    "title": "A maker whose Creality K1C touchscreen died gives the 3D printer a new screen: a Claude plugin that checks progress, shows camera snapshots and pauses prints",
+    "description": "When the touchscreen on his Creality K1C died, a maker built 3D Printer Bridge (claude-printer-bridge), an MCP server and Claude Code plugin that connects Claude to printers on his home network. He now asks in plain English how a print is going, requests a first-layer camera look, preheats for PETG or says pause it, and Claude acts only after his OK before anything heats or moves. It also explained a foreign-object error flagged by the printer's AI camera, and supports Klipper, OctoPrint, Prusa, Bambu, Duet and stock K1 printers.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code",
+      "Claude"
+    ],
+    "source": "https://hol.org/blog/introducing-claude-printer-bridge",
+    "sourceName": "HOL Blog",
+    "niche": true,
+    "added": "2026-12-20",
+    "slug": "a-maker-whose-creality-k1c-touchscreen-died-gives-the-3d-printer-a-new-screen-a-claude-plugin-that-checks-progress-shows-camera-snapshots-and-pauses-prints"
+  },
+  {
+    "title": "An industrial designer with no robotics training has Claude design, optimise, slice and operate a 3D-printed robot arm in 15 days, with zero manual CAD",
+    "description": "Starting from the prompt 'can you design a robot arm that I can 3d print the housing from easy to get electronics and motors online', an industrial designer prompted Claude through nine versions of ClaudeBot: six printed parts, five serial bus servos, 200 mm links and a gripper. Claude defined, optimised, checked, sliced and logged every part from plain-language prompts plus photos and marked-up screenshots; he only paid for components, pressed Print, assembled and reported failures. The arm moves on every joint and draws with a pen, badly.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://www.designforam.com/p/claudebot-an-ai-agent-designed-optimised",
+    "sourceName": "Design for AM",
+    "niche": true,
+    "added": "2026-12-20",
+    "slug": "an-industrial-designer-with-no-robotics-training-has-claude-design-optimise-slice-and-operate-a-3d-printed-robot-arm-in-15-days-with-zero-manual-cad"
+  },
+  {
+    "title": "Thorsten Meyer's Bambu Lab X2D gets a bookkeeper: Lagvik, a read-only print log built in 10 days with AI coding agents (160 of 172 commits)",
+    "description": "Starting 21 November, Thorsten Meyer built Lagvik with AI coding agents to track what every print on his Bambu Lab X2D used, what it cost and how the machine is doing. The agent wrote a plan with acceptance criteria first, a second model from another vendor reviewed larger changes without write access, and hard rules kept the tool read-only toward the printer (MQTT status only, no commands, never switching the printer's plug). Ten days in it had 172 commits, 160 co-written by the agent.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://smartcr.org/ai-tools-automation/ai-agents-built-our-3d-printer-bookkeeper/",
+    "sourceName": "SmartCR",
+    "niche": true,
+    "added": "2026-12-20",
+    "slug": "thorsten-meyer-s-bambu-lab-x2d-gets-a-bookkeeper-lagvik-a-read-only-print-log-built-in-10-days-with-ai-coding-agents-160-of-172-commits"
+  },
+  {
+    "title": "Letting a Codex-driven agent loose on archival telescope images turns up a possible new near-Earth asteroid and extends a 2026 asteroid's history from 41 days to nearly six years",
+    "description": "Ben Tossell let an agent called Astra loose on archival telescope images. It tracked a moving object across 42 images from a Chile telescope over 2 hours 49 minutes and predicted where it would reappear, and it matched the 2026 asteroid KB3 in 2020 images from Hawaii and California across 5 nights (26 potential sightings). Hiding 30 known KB3 observations, the 2020 data cut prediction error by 67%. He plans to submit measurements to the Minor Planet Center if it checks out; results are preliminary.",
+    "category": "Research & Learning",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/bentossell/status/2134273689700982895",
+    "sourceName": "@bentossell (X)",
+    "niche": true,
+    "added": "2026-12-20",
+    "slug": "letting-a-codex-driven-agent-loose-on-archival-telescope-images-turns-up-a-possible-new-near-earth-asteroid-and-extends-a-2026-asteroid-s-history-from-41-days-to-nearly-six-years"
   }
 ]
