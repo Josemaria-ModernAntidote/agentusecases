@@ -5889,5 +5889,48 @@
     "niche": true,
     "added": "2026-12-20",
     "slug": "letting-a-codex-driven-agent-loose-on-archival-telescope-images-turns-up-a-possible-new-near-earth-asteroid-and-extends-a-2026-asteroid-s-history-from-41-days-to-nearly-six-years"
+  },
+  {
+    "title": "A family poultry farm gets AvisOS, an autonomous farm manager that watches flock temperature, water intake and soft-shell counts and can trigger cooling or WhatsApp the farmer",
+    "description": "A systems engineer built AvisOS on the Lua agent platform after watching his sister manage a commercial layer farm, where a small heat spike or calcium drop can cascade into molting, disease or lost egg production. The agent monitors temperature, water intake and soft-shell counts around the clock, can switch on cooling systems, sends emergency WhatsApp alerts to the farmer and can draft purchase orders to suppliers if it spots a feed deficiency. Written as a build story, not a production case study.",
+    "category": "Small Business",
+    "tools": [
+      "Lua"
+    ],
+    "source": "https://blog.heylua.ai/the-agritech-agent-how-i-built-avisos-to-halt-the-degrading-cascade-in-poultry-farming/",
+    "sourceName": "Lua Blog",
+    "niche": true,
+    "added": "2026-12-21",
+    "slug": "a-family-poultry-farm-gets-avisos-an-autonomous-farm-manager-that-watches-flock-temperature-water-intake-and-soft-shell-counts-and-can-trigger-cooling-or-whatsapp-the-farmer"
+  },
+  {
+    "title": "A local AI named Clippy runs a vegetable grow tent: smart plugs, soil sensors, water pumps and a Stack-chan robot that answers 'how's the garden?' out loud",
+    "description": "A home AI agent called Nexus runs entirely on a Mac (Whisper for speech, a local Ollama model, Home Assistant for devices) and now looks after a grow tent. Smart plugs run the lights and fans while reporting live watts, M5Stack sensors read temperature, humidity, VOCs and soil moisture, and a Stack-chan robot with a camera watches the plants and speaks the answers. Routine watering and fan runs happen without being asked. The tent was still waiting to be planted when the write-up was published.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Ollama",
+      "Home Assistant",
+      "Whisper"
+    ],
+    "source": "https://www.hackster.io/colonelpanic/clippy-s-garden-a-grow-tent-run-by-a-local-ai-8f3ec6",
+    "sourceName": "Hackster.io",
+    "niche": true,
+    "added": "2026-12-21",
+    "slug": "a-local-ai-named-clippy-runs-a-vegetable-grow-tent-smart-plugs-soil-sensors-water-pumps-and-a-stack-chan-robot-that-answers-how-s-the-garden-out-loud"
+  },
+  {
+    "title": "A writer lets Claude Code audit his smart home and it finds 15 weak spots, including a jailbroken Echo Show with debugging left open and a laptop SSH key that unlocks his servers",
+    "description": "How-To Geek writer Adam Davidson ran Claude Code from his MacBook Air against his own home network. It used Nmap to find about 70 devices, used his SSH key to look inside two Proxmox servers and their containers, and checked Home Assistant over MCP, with him approving only read-only commands. Claude found 15 weak spots, including Android Debug Bridge left on for a jailbroken living-room Echo Show, and flagged that the one laptop key could open his whole setup. It found no sign of intrusion or malware.",
+    "category": "Personal Life",
+    "tools": [
+      "Claude Code",
+      "Nmap",
+      "Home Assistant"
+    ],
+    "source": "https://www.howtogeek.com/i-let-claude-audit-my-smart-home-security/",
+    "sourceName": "How-To Geek",
+    "niche": true,
+    "added": "2026-12-21",
+    "slug": "a-writer-lets-claude-code-audit-his-smart-home-and-it-finds-15-weak-spots-including-a-jailbroken-echo-show-with-debugging-left-open-and-a-laptop-ssh-key-that-unlocks-his-servers"
   }
 ]
