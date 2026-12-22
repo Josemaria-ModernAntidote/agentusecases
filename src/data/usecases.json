@@ -5932,5 +5932,70 @@
     "niche": true,
     "added": "2026-12-21",
     "slug": "a-writer-lets-claude-code-audit-his-smart-home-and-it-finds-15-weak-spots-including-a-jailbroken-echo-show-with-debugging-left-open-and-a-laptop-ssh-key-that-unlocks-his-servers"
+  },
+  {
+    "title": "His Hermes agent digs through new Gaia satellite data and finds a possible new star cluster, 23 stars about 10,000 light-years away moving together, which he names Dano 1 after his dog",
+    "description": "Edd Withers had his Hermes Agent go through brand new data from the Gaia satellite. It picked out 23 stars about 10,000 light-years away that appear to move together, hiding inside a known cluster, and he named the possible new cluster Dano 1 after his dog. The finding is his own report and has not been confirmed.",
+    "category": "Research & Learning",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/eddwithers/status/2135149375328579980",
+    "sourceName": "@eddwithers (X)",
+    "niche": true,
+    "added": "2026-12-22",
+    "slug": "his-hermes-agent-digs-through-new-gaia-satellite-data-and-finds-a-possible-new-star-cluster-23-stars-about-10-000-light-years-away-moving-together-which-he-names-dano-1-after-his-dog"
+  },
+  {
+    "title": "He liked an apartment complex's paint colors, so his Grok Bot called PPG and Sherwin-Williams, hit a dead end, dug up the complex's old development name from city records and came back with the exact 2022 Sherwin-Williams color codes",
+    "description": "After driving past a local apartment complex whose exterior colors he liked for his own house, he asked Grok Bot to call the local PPG and Sherwin-Williams stores. PPG did not have it, and Sherwin-Williams could not find it under the current name and asked which commercial account it was under. While the associate waited on the line, the bot found the general contractor, the developer and the complex's original development name in city records, and came back with the exact Sherwin-Williams color names, codes and finishes from the 2022 orders, down to a custom-tweaked dark brown accent.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/CyberSUVGuy/status/2134005753027482066",
+    "sourceName": "@CyberSUVGuy (X)",
+    "niche": true,
+    "added": "2026-12-22",
+    "slug": "he-liked-an-apartment-complex-s-paint-colors-so-his-grok-bot-called-ppg-and-sherwin-williams-hit-a-dead-end-dug-up-the-complex-s-old-development-name-from-city-records-and-came-back-with-the-exact-2022-sherwin-williams-color-codes"
+  },
+  {
+    "title": "His elderly mom won't drive anymore, so his Grok Bot chief researches selling her car to CarMax, uploads the documents and schedules the pickup, after ordering a replacement title from the DMV",
+    "description": "Phil Holland's elderly mother will not be driving anymore. By text, his Grok Bot, which he calls Chief, researched a simple sale to CarMax, uploaded all the documents and scheduled the pickup time. A few weeks earlier, Chief had also ordered a replacement title from the DMV.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Phil_Holland/status/2134360720028643583",
+    "sourceName": "@Phil_Holland (X)",
+    "niche": true,
+    "added": "2026-12-22",
+    "slug": "his-elderly-mom-won-t-drive-anymore-so-his-grok-bot-chief-researches-selling-her-car-to-carmax-uploads-the-documents-and-schedules-the-pickup-after-ordering-a-replacement-title-from-the-dmv"
+  },
+  {
+    "title": "After breaking his kneecap in a hole at work, he builds Doc, a Grok Bot that runs his first workers' comp claim: it calls orthopedic specialists, tracks authorizations and keeps a 96-entry claim log",
+    "description": "He broke his kneecap stepping in a hole at work and set up a dedicated Grok Bot named Doc for his first workers' comp claim. Doc found, ranked and called in-network orthopedic knee specialists within 50 miles, tracked the specialist authorization and filed his work status report. It built a 96-entry, source-verified claim log, watches his inbox for claim emails and bills, drafts every email to the adjuster, employer and clinic for his one-click approval, and keeps private health insurance separate from workers' comp. It caught a wrong-knee error on an early X-ray report, missing ER record pages and an ER bill that needed workers' comp billing info, and keeps a weekly gaps check and a medical-trip mileage log.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Boomerang777777/status/2135038071301382351",
+    "sourceName": "@Boomerang777777 (X)",
+    "niche": true,
+    "added": "2026-12-22",
+    "slug": "after-breaking-his-kneecap-in-a-hole-at-work-he-builds-doc-a-grok-bot-that-runs-his-first-workers-comp-claim-it-calls-orthopedic-specialists-tracks-authorizations-and-keeps-a-96-entry-claim-log"
+  },
+  {
+    "title": "A dad turns an old MacBook into a cat cam for his Hermes agent: on-device vision cut 1,655 motion alerts to 24 real cat sightings, and asking 'How are the cats?' gets a live photo plus a nightly recap",
+    "description": "Gabriel Garavito turned an old MacBook into a cat camera that reports to his Hermes Agent. On-device vision filters out motion noise, so of 1,655 alerts only 24 were cats. He can ask 'How are the cats?' and get a live photo plus a nightly recap. He says it works with any cheap camera too.",
+    "category": "Physical World",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/gabrielgaravitg/status/2134085915790237914",
+    "sourceName": "@gabrielgaravitg (X)",
+    "niche": true,
+    "added": "2026-12-22",
+    "slug": "a-dad-turns-an-old-macbook-into-a-cat-cam-for-his-hermes-agent-on-device-vision-cut-1-655-motion-alerts-to-24-real-cat-sightings-and-asking-how-are-the-cats-gets-a-live-photo-plus-a-nightly-recap"
   }
 ]
