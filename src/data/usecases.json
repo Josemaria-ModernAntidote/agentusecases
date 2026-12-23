@@ -5997,5 +5997,83 @@
     "niche": true,
     "added": "2026-12-22",
     "slug": "a-dad-turns-an-old-macbook-into-a-cat-cam-for-his-hermes-agent-on-device-vision-cut-1-655-motion-alerts-to-24-real-cat-sightings-and-asking-how-are-the-cats-gets-a-live-photo-plus-a-nightly-recap"
+  },
+  {
+    "title": "Using his Neuralink implant, an ALS patient asks Grok Bot to build a bed-control app, moves his bed with his mind for the first time, then has it build a smart home command center",
+    "description": "Jake Schneider, who has ALS and uses a Neuralink brain implant, asked Grok Bot to build an app that controls his bed. It built the app and he moved his bed with his mind for the first time. He then had Grok Bot build him a smart home command center to regain more day-to-day independence.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/PairedWith_P7/status/2132830199540822281",
+    "sourceName": "@PairedWith_P7 (X)",
+    "niche": true,
+    "added": "2026-12-23",
+    "slug": "using-his-neuralink-implant-an-als-patient-asks-grok-bot-to-build-a-bed-control-app-moves-his-bed-with-his-mind-for-the-first-time-then-has-it-build-a-smart-home-command-center"
+  },
+  {
+    "title": "A non-coder with two offline jobs builds a 60,000-webcam database on a free Oracle server via Hermes Agent on Telegram, getting a live photo every minute from wherever it is high noon on Earth",
+    "description": "Working two offline jobs that never touch a computer, a self-described never-coder drove a Hermes Agent over Telegram messages to build a 60,000-webcam DuckLake database on a $0 Oracle free-tier server. Every minute, his Telegram bot sends him a live photo from an outdoor camera at the longitude where it is currently high noon, chasing the sun past Mt. Everest, McMurdo Station in Antarctica, airports and highway traffic cams.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Hermes Agent"
+    ],
+    "source": "https://x.com/witcheer/status/2134974663683875070",
+    "sourceName": "@witcheer (X)",
+    "niche": true,
+    "added": "2026-12-23",
+    "slug": "a-non-coder-with-two-offline-jobs-builds-a-60-000-webcam-database-on-a-free-oracle-server-via-hermes-agent-on-telegram-getting-a-live-photo-every-minute-from-wherever-it-is-high-noon-on-earth"
+  },
+  {
+    "title": "A dad has Grok Bot upscale screenshots of his kids' SpaceX stock certificates, send them to his local Walgreens for matte printing with a $0.51 coupon, and find frames at Michaels",
+    "description": "Dylan wanted to print and frame SpaceX stock certificates for his kids. He had Grok Bot improve the resolution of his screenshots, send them to his local Walgreens for a matte print, apply a coupon code that brought the total to $0.51, and locate matching frames at his local Michaels.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/dkmitc/status/2135112434037723636",
+    "sourceName": "@dkmitc (X)",
+    "niche": true,
+    "added": "2026-12-23",
+    "slug": "a-dad-has-grok-bot-upscale-screenshots-of-his-kids-spacex-stock-certificates-send-them-to-his-local-walgreens-for-matte-printing-with-a-0-51-coupon-and-find-frames-at-michaels"
+  },
+  {
+    "title": "A homebrew ESP32 and e-paper weather station built with Claude Code fetches the forecast every 15 minutes, watches its own barometer for incoming storms, and tells him what to wear",
+    "description": "Vince Buffalo built a practical home weather station using Claude Code with an ESP32, an e-paper display panel and a Raspberry Pi server. It pulls the local forecast every 15 minutes, monitors its own barometer for approaching storms, and displays what to wear.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/vsbuffalo/status/2133620864830906681",
+    "sourceName": "@vsbuffalo (X)",
+    "niche": true,
+    "added": "2026-12-23",
+    "slug": "a-homebrew-esp32-and-e-paper-weather-station-built-with-claude-code-fetches-the-forecast-every-15-minutes-watches-its-own-barometer-for-incoming-storms-and-tells-him-what-to-wear"
+  },
+  {
+    "title": "When a rose delivery runs late, he has Grok Bot call the florist; the bot sorts out the delivery and gets 6 extra roses added to the order",
+    "description": "Zach ordered roses for someone and they had not arrived yet, so he had Grok Bot phone the florist to handle it. The bot sorted out the late delivery for arrival by day's end and got 6 additional roses added to the order without him having to make a call.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/CryptoZachLA/status/2135494468807589984",
+    "sourceName": "@CryptoZachLA (X)",
+    "niche": true,
+    "added": "2026-12-23",
+    "slug": "when-a-rose-delivery-runs-late-he-has-grok-bot-call-the-florist-the-bot-sorts-out-the-delivery-and-gets-6-extra-roses-added-to-the-order"
+  },
+  {
+    "title": "Iterating on a 3D face model in Blender via Codex CLI, he has the agent build a local slider page that overlays the reference photo and live renders across 8 angles",
+    "description": "While refining a 3D face model named Aetheria in Blender through OpenAI Codex CLI, he had Codex spin up a local web page that stacks the reference photo against the live 3D render with a left/right comparison slider. It auto-refreshes after each ~30-second render so he can drag to check facial alignment across 8 angles.",
+    "category": "Creative & Building",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/kobe_acc/status/2135533478175478071",
+    "sourceName": "@kobe_acc (X)",
+    "niche": true,
+    "added": "2026-12-23",
+    "slug": "iterating-on-a-3d-face-model-in-blender-via-codex-cli-he-has-the-agent-build-a-local-slider-page-that-overlays-the-reference-photo-and-live-renders-across-8-angles"
   }
 ]

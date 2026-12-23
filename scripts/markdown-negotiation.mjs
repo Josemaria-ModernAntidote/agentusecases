@@ -44,6 +44,8 @@ if (existsSync(f)) {
     { src: '^/\\.well-known/ai-catalog\\.json$', headers: { 'Content-Type': 'application/ai-catalog+json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     // W3C TDM Reservation Protocol: allow cross-origin reads and 1-hour caching.
     { src: '^/\\.well-known/tdmrep\\.json$', headers: { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
+    // A2A Agent Card: allow cross-origin reads and 1-hour caching.
+    { src: '^/\\.well-known/agent-card\\.json$', headers: { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     // Citation File Format 1.2.0: static .cff files have no default media type on Vercel, so serve as text/yaml with CORS.
     { src: '^/CITATION\\.cff$', headers: { 'Content-Type': 'text/yaml; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=3600' }, continue: true },
     // Agent Skills discovery: name the Markdown media type for SKILL.md and let it be cached for an hour.
@@ -68,7 +70,7 @@ if (existsSync(f)) {
     { src: rssType, headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' }, continue: true },
   ];
   const at = c.routes.findIndex(r => r.handle === 'filesystem');
-  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|agent-skills|tdmrep|license|openapi|opml/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
+  c.routes = c.routes.filter(r => !(r.has || []).some(h => h.value === md.value) && !(r.headers?.Vary === 'Accept') && !/api-catalog|server-card|ai-catalog|agent-skills|agent-card|tdmrep|license|openapi|opml/.test(r.src || '') && r.src !== cors && r.src !== feeds && r.src !== rssType && r.src !== twin && r.src !== topTwin && r.src !== jsonTwin && r.src !== bibTwin);
   c.routes.splice(c.routes.findIndex(r => r.handle === 'filesystem'), 0, ...routes);
   writeFileSync(f, JSON.stringify(c, null, 2));
   console.log(`markdown negotiation: ${dirs.length} hub dirs, ${pages.length} top pages (filesystem at ${at})`);
