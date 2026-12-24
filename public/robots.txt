@@ -70,6 +70,7 @@ Allow: /
 # Google News sitemap (entries added in the last two days): https://agent-uses.com/news-sitemap.xml
 # W3C TDM Reservation Protocol (explicit AI/TDM opt-in, tdm-reservation: 0): https://agent-uses.com/.well-known/tdmrep.json
 # Citation File Format 1.2.0 (dataset citation metadata): https://agent-uses.com/CITATION.cff
+# Complete BibTeX bibliography (all entries): https://agent-uses.com/use-cases.bib
 # A2A Agent Card (Agent2Agent Protocol discovery manifest): https://agent-uses.com/.well-known/agent-card.json
 # NLWeb Schema Feed: every use case's schema.org JSON-LD, one per line: https://agent-uses.com/schema-feed.jsonl
 Sitemap: https://agent-uses.com/sitemap-index.xml

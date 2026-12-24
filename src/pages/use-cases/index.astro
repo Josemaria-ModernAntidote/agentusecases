@@ -14,10 +14,10 @@ const ld = [
   crumbs([['Home', '/'], ['All use cases', path]])
 ];
 ---
-<Base title={title} desc={desc} path={path} ld={ld} md="/use-cases.md">
+<Base title={title} desc={desc} path={path} ld={ld} md="/use-cases.md" bib="/use-cases.bib">
 <p class="bc"><a href="/">Home</a> › All use cases</p>
 <h1>All AI agent use cases, A to Z</h1>
-<p class="lead">Every one of the <b>{list.length}</b> real AI agent use cases in the directory, in alphabetical order, with its agent, category and the date it was added. Each entry page links to the original public source. Also browse by <a href="/agents/">agent</a>, <a href="/categories/">category</a>, <a href="/topics/">topic</a>, <a href="/archive/">month</a> or the <a href="/new/">newest additions</a>. Last updated <time datetime={lastUpdated}>{lastUpdated}</time>.</p>
+<p class="lead">Every one of the <b>{list.length}</b> real AI agent use cases in the directory, in alphabetical order, with its agent, category and the date it was added. Each entry page links to the original public source. Also browse by <a href="/agents/">agent</a>, <a href="/categories/">category</a>, <a href="/topics/">topic</a>, <a href="/archive/">month</a> or the <a href="/new/">newest additions</a> (download all citations as <a href="/use-cases.bib">BibTeX</a>). Last updated <time datetime={lastUpdated}>{lastUpdated}</time>.</p>
 <p class="mut">Jump to: {letters.map((l, i) => <>{i ? ' · ' : ''}<a href={`#${l === '#' ? 'num' : l.toLowerCase()}`}>{l}</a></>)}</p>
 {letters.map(l => <section id={l === '#' ? 'num' : l.toLowerCase()}><h2>{l}</h2><ul class="l">{list.filter(d => letter(d) === l).map(d => <li><a href={`/use-cases/${d.slug}/`}>{d.title}</a> <span class="mut">({d.tools.join(', ')} · <a href={`/categories/${slugify(d.category)}/`}>{d.category}</a> · {d.added})</span></li>)}</ul></section>)}
 </Base>

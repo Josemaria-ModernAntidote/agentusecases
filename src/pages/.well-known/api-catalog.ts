@@ -14,6 +14,7 @@ export async function GET() {
     [`/use-cases/${items[items.length - 1].slug}.json`, 'application/json', 'One use case as JSON (pattern /use-cases/<slug>.json): title, description, agents, category, source, citation and related entries'],
     [`/use-cases/${items[items.length - 1].slug}.bib`, 'application/x-bibtex', 'One use case as a BibTeX @misc record (pattern /use-cases/<slug>.bib) for LaTeX and reference managers'],
     ['/use-cases.csv', 'text/csv', 'Full dataset as CSV, one row per use case'],
+    ['/use-cases.bib', 'application/x-bibtex', `Complete BibTeX bibliography of all ${items.length} use cases in one file for LaTeX, Zotero, JabRef, Mendeley and research agents`],
     ['/croissant.json', 'application/ld+json', 'Croissant 1.0 (MLCommons) dataset metadata: schema.org Dataset plus a typed description of every CSV column, with the CSV sha256, for ML tooling and dataset search'],
     ['/.well-known/agent-card.json', 'application/json', 'A2A Agent Card (Agent2Agent Protocol v0.3.0): machine-readable discovery manifest listing this directory\'s read-only search skills, MCP, NLWeb /ask and OpenAPI endpoints'],
     ['/CITATION.cff', 'text/yaml', 'Citation File Format 1.2.0 (CFF) YAML citation metadata for the full dataset, with live entry count, version date, license URL and identifiers for GitHub, Zenodo, Zotero and research agents'],

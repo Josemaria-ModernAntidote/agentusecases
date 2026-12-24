@@ -6075,5 +6075,84 @@
     "niche": true,
     "added": "2026-12-23",
     "slug": "iterating-on-a-3d-face-model-in-blender-via-codex-cli-he-has-the-agent-build-a-local-slider-page-that-overlays-the-reference-photo-and-live-renders-across-8-angles"
+  },
+  {
+    "title": "Full-time trades worker has Grok Bot walk him through college admissions, FAFSA, prior-learning credit and class registration for $0 out of pocket",
+    "description": "After years away from a classroom while working full-time in the trades with kids, he had Grok Bot guide him step by step through admissions, FAFSA, financial aid, credit for prior learning, degree audits and building a class schedule around work. He is now registered for 16 credits starting in January, knocking out nearly a third of his degree in semester one at $0 out of pocket via grants and free tuition programs.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/WatchmansHorn/status/2136069589351985294",
+    "sourceName": "@WatchmansHorn (X)",
+    "niche": true,
+    "added": "2026-12-24",
+    "slug": "full-time-trades-worker-has-grok-bot-walk-him-through-college-admissions-fafsa-prior-learning-credit-and-class-registration-for-0-out-of-pocket"
+  },
+  {
+    "title": "24-year-old truck driver builds BroFri, a low-bridge route planner for trucks, with Claude Code and makes $2,294 in gross sales",
+    "description": "Simon Saxtorph, a 24-year-old truck driver, used Claude Code to build BroFri, a route planner that steers commercial trucks around low bridges so drivers do not wreck their rigs or cargo. He reports $2,294 in gross sales from turning day-to-day trucking knowledge into a niche tool.",
+    "category": "Small Business",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/makefunai/status/2135286657523802336",
+    "sourceName": "@makefunai (X)",
+    "niche": true,
+    "added": "2026-12-24",
+    "slug": "24-year-old-truck-driver-builds-brofri-a-low-bridge-route-planner-for-trucks-with-claude-code-and-makes-2-294-in-gross-sales"
+  },
+  {
+    "title": "Claude designs Kestrel, a two-arm wheeled household robot in MuJoCo, then Opus 5.6 controls it via 169 MCP calls to tidy a room",
+    "description": "In an open-source robotics experiment (github.com/gouthamk16/kestrel), Claude designed a two-arm wheeled mobile robot from scratch in a MuJoCo home environment, and Claude Opus 5.6 controlled it without a trained visuomotor policy. Using an MCP server that feeds head and wrist camera images, depth points and map localization, the agent placed an apple in a bowl, a lemon and lime on the dining table, and a spray can and milk can on a sideboard in 169 MCP calls.",
+    "category": "Research & Learning",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://www.reddit.com/r/MachineLearning/comments/1yr23b0/kestrel_claude_designed_a_twoarm_robot_then_opus/",
+    "sourceName": "u/Pleasant-Room9159 (r/MachineLearning)",
+    "niche": true,
+    "added": "2026-12-24",
+    "slug": "claude-designs-kestrel-a-two-arm-wheeled-household-robot-in-mujoco-then-opus-5-6-controls-it-via-169-mcp-calls-to-tidy-a-room"
+  },
+  {
+    "title": "Running Claude Code directly on a Pixel 9a inside Arch Linux ARM to voice-control an Android phone through a floating bubble",
+    "description": "As a free MIT-licensed Android alternative to desktop voice agents, the developer behind Omalauncher 2.0 runs Claude Code locally on a Pixel 9a inside Arch Linux ARM. Speaking to a floating overlay bubble lets the agent open a chess app, read the board, solve a mate-in-2 puzzle and explain the moves aloud, or open a browser and read back news updates.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://www.reddit.com/r/ClaudeAI/comments/1yopdnq/i_gave_claude_code_full_voice_control_over_my/",
+    "sourceName": "r/ClaudeAI",
+    "niche": true,
+    "added": "2026-12-24",
+    "slug": "running-claude-code-directly-on-a-pixel-9a-inside-arch-linux-arm-to-voice-control-an-android-phone-through-a-floating-bubble"
+  },
+  {
+    "title": "Home-server OpenClaw assistant updates quiet iPhone home and lock screen widgets like a desk note and learns from thumbs-up/down taps",
+    "description": "Running OpenClaw on a home server to monitor his home, book restaurants and track his calendar and inbox, he built a lightweight iOS widget client so the agent stops interrupting him with push notifications. Every 15 minutes it checks his context and quietly updates a home or lock screen widget with live flight tracking for a visiting family member, tomorrow's morning schedule or a fun fact, recording thumbs-up and thumbs-down taps in scratch notes to refine what it shows.",
+    "category": "Personal Life",
+    "tools": [
+      "OpenClaw"
+    ],
+    "source": "https://www.reddit.com/r/openclaw/comments/1ypryh0/my_openclaw_customizes_my_iphone_widgets_and_post/",
+    "sourceName": "r/openclaw",
+    "niche": true,
+    "added": "2026-12-24",
+    "slug": "home-server-openclaw-assistant-updates-quiet-iphone-home-and-lock-screen-widgets-like-a-desk-note-and-learns-from-thumbs-up-down-taps"
+  },
+  {
+    "title": "Wiring a private git repo and webhook as a dropbox so Claude Code can request generated images from Grok Bot with git push and pull",
+    "description": "Wanting Claude Code to ask his Grok Bot for generated images without building custom file storage or upload APIs, he wired a webhook to a private git repository. Claude Code pushes reference images to refs/, the webhook wakes Grok Bot to generate and commit outputs to out/<id>/, and Claude fetches the finished images with git pull.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Claude Code",
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Mauricedv/status/2136079300956692849",
+    "sourceName": "@Mauricedv (X)",
+    "niche": true,
+    "added": "2026-12-24",
+    "slug": "wiring-a-private-git-repo-and-webhook-as-a-dropbox-so-claude-code-can-request-generated-images-from-grok-bot-with-git-push-and-pull"
   }
 ]

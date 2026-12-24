@@ -64,6 +64,7 @@ if (existsSync(f)) {
     { src: topTwin, headers: { 'Access-Control-Allow-Origin': '*', Link: `<https://agent-uses.com/$1/>; rel="canonical", ${lic}` }, continue: true },
     { src: jsonTwin, headers: { 'Access-Control-Allow-Origin': '*', Link: `<https://agent-uses.com/use-cases/$1/>; rel="canonical", ${lic}` }, continue: true },
     { src: bibTwin, headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/x-bibtex; charset=utf-8', Link: `<https://agent-uses.com/use-cases/$1/>; rel="canonical", ${lic}` }, continue: true },
+    { src: '^/use-cases\\.bib$', headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/x-bibtex; charset=utf-8', Link: `<https://agent-uses.com/use-cases/>; rel="canonical", ${lic}` }, continue: true },
     { src: feeds, headers: { Link: '<https://pubsubhubbub.appspot.com/>; rel="hub", <https://agent-uses.com/$1>; rel="self", <https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"' }, continue: true },
     { src: '^/license\\.xml$', headers: { 'Content-Type': 'application/rsl+xml; charset=utf-8' }, continue: true },
     // RSS feeds: Vercel served the static rss.xml files as generic application/xml; name the RSS media type (and UTF-8) so feed readers and crawlers recognise them.
