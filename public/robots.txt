@@ -68,6 +68,7 @@ Allow: /
 # Markdown twin of every page: https://agent-uses.com/sitemap-markdown.xml
 # Agent Skill (SKILL.md for skills-capable agents): https://agent-uses.com/.well-known/agent-skills/index.json
 # Google News sitemap (entries added in the last two days): https://agent-uses.com/news-sitemap.xml
+# Google Image sitemap (homepage + all per-entry 1200x630 OG cards): https://agent-uses.com/image-sitemap.xml
 # W3C TDM Reservation Protocol (explicit AI/TDM opt-in, tdm-reservation: 0): https://agent-uses.com/.well-known/tdmrep.json
 # Citation File Format 1.2.0 (dataset citation metadata): https://agent-uses.com/CITATION.cff
 # Complete BibTeX bibliography (all entries): https://agent-uses.com/use-cases.bib
@@ -76,4 +77,5 @@ Allow: /
 Sitemap: https://agent-uses.com/sitemap-index.xml
 Sitemap: https://agent-uses.com/sitemap-markdown.xml
 Sitemap: https://agent-uses.com/news-sitemap.xml
+Sitemap: https://agent-uses.com/image-sitemap.xml
 Schemamap: https://agent-uses.com/schemamap.xml

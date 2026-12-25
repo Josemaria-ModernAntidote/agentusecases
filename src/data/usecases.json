@@ -6154,5 +6154,84 @@
     "niche": true,
     "added": "2026-12-24",
     "slug": "wiring-a-private-git-repo-and-webhook-as-a-dropbox-so-claude-code-can-request-generated-images-from-grok-bot-with-git-push-and-pull"
+  },
+  {
+    "title": "Claude Code turns a dumb washing machine into a Home Assistant device with an ESP32 and a vibration sensor",
+    "description": "Wanting to know when his non-smart washing machine finished a cycle without modifying the appliance, Anurag Singh mounted an MPU6050 three-axis accelerometer and an ESP32 on the outside of the cabinet and handed the build to Claude Code. The agent generated the wiring instructions, wrote the ESPHome YAML and cycle-detection logic to distinguish filling, agitating, spinning and complete states from drum vibration, compiled the firmware and flashed the board over USB to drive a Home Assistant dashboard.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code",
+      "Home Assistant"
+    ],
+    "source": "https://www.xda-developers.com/gave-claude-code-esp32-dumb-appliance-made-appliance-work-home-assistant/",
+    "sourceName": "XDA Developers",
+    "niche": true,
+    "added": "2026-12-25",
+    "slug": "claude-code-turns-a-dumb-washing-machine-into-a-home-assistant-device-with-an-esp32-and-a-vibration-sensor"
+  },
+  {
+    "title": "Grok Bot calls UPS and a retailer's supervisor by phone to resolve a package misdelivered to another town",
+    "description": "After UPS delivered her package to another town and refused to open a claim, Justine Moore asked her Grok Bot to handle it. The agent phoned UPS, navigated past the phone tree to a live human representative who said the claim had to go through the retailer, then called the retailer and got a supervisor to file and escalate the claim so a replacement would be sent.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/venturetwins/status/2135850951059845154",
+    "sourceName": "@venturetwins (X)",
+    "niche": true,
+    "added": "2026-12-25",
+    "slug": "grok-bot-calls-ups-and-a-retailer-s-supervisor-by-phone-to-resolve-a-package-misdelivered-to-another-town"
+  },
+  {
+    "title": "3D-style homebrew game for the ModRetro Chromatic built with an OpenAI Codex Cart",
+    "description": "Combining an OpenAI Codex Cart with pseudo-3D rendering techniques adapted from Benj Edwards' NES BX3D work, Jayson Margalus built a playable 3D-style homebrew game running on a ModRetro Chromatic handheld console.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/jaymargalus/status/2134847976812232875",
+    "sourceName": "@jaymargalus (X)",
+    "niche": true,
+    "added": "2026-12-25",
+    "slug": "3d-style-homebrew-game-for-the-modretro-chromatic-built-with-an-openai-codex-cart"
+  },
+  {
+    "title": "Grok Bot finds local auction houses and books a valuation to sell a late father's rare book",
+    "description": "Needing to sell a rare book that belonged to his late father, Neil M White handed the research and outreach chore to Grok Bot. The agent found local auction houses, sent out enquiries and booked a valuation, putting the book on schedule for a January auction with only his final sign-off.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/neilmwhite/status/2136122753447035131",
+    "sourceName": "@neilmwhite (X)",
+    "niche": true,
+    "added": "2026-12-25",
+    "slug": "grok-bot-finds-local-auction-houses-and-books-a-valuation-to-sell-a-late-father-s-rare-book"
+  },
+  {
+    "title": "Last-minute Christmas gift shopping list, budget and fastest store route planned in one call with Grok Bot",
+    "description": "With zero family Christmas gifts bought on December 22, he called his Grok Bot and described who he was buying for. In a single call, the agent picked four tailored gift ideas per person, estimated the full budget and built the fastest in-person shopping route with a direct Google Maps link.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/cabenX/status/2135390876339753142",
+    "sourceName": "@cabenX (X)",
+    "niche": true,
+    "added": "2026-12-25",
+    "slug": "last-minute-christmas-gift-shopping-list-budget-and-fastest-store-route-planned-in-one-call-with-grok-bot"
+  },
+  {
+    "title": "Grok Bot scores a week of X interactions by weight and builds a 200-avatar thank-you mosaic",
+    "description": "To thank the people he talked with most upon passing 4,100 followers, Jack Malinowski had his Grok Bot score every X interaction since December 18 using custom weights (repost 10, reply 5, like 1), rank the top 200 accounts, pull their profile avatars and assemble a thank-you mosaic image.",
+    "category": "Social Media",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/jack_startup/status/2136441348823650570",
+    "sourceName": "@jack_startup (X)",
+    "niche": true,
+    "added": "2026-12-25",
+    "slug": "grok-bot-scores-a-week-of-x-interactions-by-weight-and-builds-a-200-avatar-thank-you-mosaic"
   }
 ]

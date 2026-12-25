@@ -32,6 +32,7 @@ export async function GET() {
     ['/sitemap-index.xml', 'application/xml', 'XML sitemap of every page'],
     ['/feeds.opml', 'text/x-opml', `OPML 2.0 directory of every feed (site RSS and JSON Feed, ${agents.length} agent, ${cats.length} category and the topic RSS feeds), for one-step import into feed readers`],
     ['/news-sitemap.xml', 'application/xml', 'Google News sitemap of the use cases added in the last two days (news:publication, date added, title)'],
+    ['/image-sitemap.xml', 'application/xml', 'Google Image sitemap indexing the homepage and every per-entry 1200x630 OG card (/og/<slug>.png) with titles and captions'],
     ['/mcp', 'application/json', 'Read-only MCP server (Streamable HTTP, JSON-RPC over POST, no auth): tools search_use_cases, get_use_case, latest_use_cases, list_agents'],
     ['/ask?query=3d+printer', 'application/json', 'NLWeb /ask endpoint (pattern /ask?query=<question>, GET or POST, read-only, no auth): natural-language search that returns ranked use cases with url, name, score, description and the full schema.org Article as schema_object'],
     [`/oembed?url=${encodeURIComponent(abs(`/use-cases/${items[items.length - 1].slug}/`))}`, 'application/json+oembed', 'oEmbed provider (pattern /oembed?url=<use case page URL>, JSON, read-only, no auth): a rich embed card for any use case (title, summary, agents, original source, preview image) for WordPress, Ghost, Notion, Discord, Slack and other oEmbed consumers'],
