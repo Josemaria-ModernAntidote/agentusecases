@@ -13,7 +13,7 @@ if (existsSync(f)) {
   // Top-level pages /<page>/ with a twin at /<page>.md.
   const pages = ['new', 'niche', 'stats', 'archive', 'compare', 'sources', 'topics', 'use-cases', 'authors', 'editorial-policy'].filter(p => existsSync(`${root}/${p}.md`));
   const hub = `^/(${dirs.join('|')})/([^/.]+)/?$`, top = `^/(${pages.join('|')})/?$`;
-  const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|jsonl|opml|cff)|\\.well-known/llms\\.txt)$';
+  const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|ris|jsonl|opml|cff)|\\.well-known/llms\\.txt)$';
   // WebSub discovery at the protocol layer: every feed advertises its hub and canonical self URL
   // (the feeds also carry them in-document: atom:link in RSS, hubs in the JSON Feed).
   const lic = '<https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"';
@@ -65,6 +65,8 @@ if (existsSync(f)) {
     { src: jsonTwin, headers: { 'Access-Control-Allow-Origin': '*', Link: `<https://agent-uses.com/use-cases/$1/>; rel="canonical", ${lic}` }, continue: true },
     { src: bibTwin, headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/x-bibtex; charset=utf-8', Link: `<https://agent-uses.com/use-cases/$1/>; rel="canonical", ${lic}` }, continue: true },
     { src: '^/use-cases\\.bib$', headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/x-bibtex; charset=utf-8', Link: `<https://agent-uses.com/use-cases/>; rel="canonical", ${lic}` }, continue: true },
+    // Complete RIS bibliography: static .ris files have no default media type on Vercel, so name it; canonical points at the A to Z index.
+    { src: '^/use-cases\\.ris$', headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/x-research-info-systems; charset=utf-8', Link: `<https://agent-uses.com/use-cases/>; rel="canonical", ${lic}` }, continue: true },
     { src: feeds, headers: { Link: '<https://pubsubhubbub.appspot.com/>; rel="hub", <https://agent-uses.com/$1>; rel="self", <https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"' }, continue: true },
     { src: '^/license\\.xml$', headers: { 'Content-Type': 'application/rsl+xml; charset=utf-8' }, continue: true },
     // RSS feeds: Vercel served the static rss.xml files as generic application/xml; name the RSS media type (and UTF-8) so feed readers and crawlers recognise them.

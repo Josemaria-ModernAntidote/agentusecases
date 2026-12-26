@@ -6233,5 +6233,84 @@
     "niche": true,
     "added": "2026-12-25",
     "slug": "grok-bot-scores-a-week-of-x-interactions-by-weight-and-builds-a-200-avatar-thank-you-mosaic"
+  },
+  {
+    "title": "Grok Bot finds 20-year-old SoundCloud interviews with his late grandpa and grandma, transcribes them and animates them in their real voices",
+    "description": "While working on genealogy, Nik Fuller rediscovered audio interviews he had recorded with his grandpa and grandma almost 20 years earlier for a high school project. His Grok Bot found the old SoundCloud links, transcribed them and turned them into animated narrations using their real voices, letting him hear his grandpa, who died 14 years ago, tell how he met his Nanny at a wedding.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/NiklausFuller/status/2136270204741026033",
+    "sourceName": "@NiklausFuller (X)",
+    "niche": true,
+    "added": "2026-12-26",
+    "slug": "grok-bot-finds-20-year-old-soundcloud-interviews-with-his-late-grandpa-and-grandma-transcribes-them-and-animates-them-in-their-real-voices"
+  },
+  {
+    "title": "Grok Bot picks the best Christmas photos from 20 years of a dad's folders and builds contact sheets for an Aura frame",
+    "description": "On Christmas Eve his wife asked for a best-of of the family's Christmas photos, spread across 20 years of his dad's digital photos and scans organized only by year. He pointed Grok Bot at the folder on his Mac with the new Point and Chat feature; it asked which years to represent, he chose the older ones, and it built contact sheets and copied the winners into a folder ready to upload to an Aura frame, in about 7 minutes including setting up Mac access.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/TechOperator/status/2136158749375025635",
+    "sourceName": "@TechOperator (X)",
+    "niche": true,
+    "added": "2026-12-26",
+    "slug": "grok-bot-picks-the-best-christmas-photos-from-20-years-of-a-dad-s-folders-and-builds-contact-sheets-for-an-aura-frame"
+  },
+  {
+    "title": "Codex builds a local Home Assistant integration for a Rinnai C33 boiler by emulating its cloud on a Raspberry Pi",
+    "description": "His Rinnai C33 boiler's Wi-Fi controller only talked to Rinnai's cloud through a clunky, unreliable official app, so Hao built a local Home Assistant integration with Codex. A DNS override on OpenWrt redirects the controller to a Raspberry Pi that emulates the cloud server, with no hardware mods, no firmware flashing and no cloud dependency, and he published the code and setup guide on GitHub.",
+    "category": "Physical World",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/haowil/status/2136350533447213362",
+    "sourceName": "@haowil (X)",
+    "niche": true,
+    "added": "2026-12-26",
+    "slug": "codex-builds-a-local-home-assistant-integration-for-a-rinnai-c33-boiler-by-emulating-its-cloud-on-a-raspberry-pi"
+  },
+  {
+    "title": "Mid-outage, with the Powerwall at 13%, Claude Code builds a Home Assistant power outage mode that sheds loads and restores them exactly",
+    "description": "At 5:18 on Christmas Eve morning the grid went down and Nick Schmidt's Powerwall was at about 13% with no load-shedding plan. He gave Claude Code SSH access to Home Assistant and, while the power was still out, built a power outage mode that snapshots about two dozen plugs, shuts servers down cleanly before cutting their rack, keeps the fridge and freezers on, and restores exactly what was on once the grid has been back 10 minutes. The agent also caught a dead mobile notify group and for: timers that do not survive reloads, and he tested the whole loop later that morning.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code",
+      "Home Assistant"
+    ],
+    "source": "https://geekyschmidt.com/post/2026-12-24-poweroutagecurtail/",
+    "sourceName": "Nick Schmidt (Geeky Schmidt)",
+    "niche": true,
+    "added": "2026-12-26",
+    "slug": "mid-outage-with-the-powerwall-at-13-claude-code-builds-a-home-assistant-power-outage-mode-that-sheds-loads-and-restores-them-exactly"
+  },
+  {
+    "title": "A Claude Hardware Buddy on a 1998 Game Boy Color shows Claude's status and answers permission prompts with A for yes and B for no",
+    "description": "James Brine ported Anthropic's Bluetooth Hardware Buddy protocol, meant for ESP32 desk gadgets, to a Game Boy Color. An ESP32-S3 bridge receives the Claude desktop app's Bluetooth messages and passes them down the link cable, and the console shows a creature called Sprout that sleeps, works or looks alarmed, plus session counts and permission prompts that A allows and B denies, with guards against accidental presses.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://jamesbrine.com.au/wire-chat-claude-hardware-buddy-game-boy-color/",
+    "sourceName": "James Brine (jamesbrine.com.au)",
+    "niche": true,
+    "added": "2026-12-26",
+    "slug": "a-claude-hardware-buddy-on-a-1998-game-boy-color-shows-claude-s-status-and-answers-permission-prompts-with-a-for-yes-and-b-for-no"
+  },
+  {
+    "title": "Grok Bot builds a self-hosted AnyList-style grocery list app shared with his wife, with 200+ usuals sorted by store aisle",
+    "description": "To replace his grocery list app, he had Grok Bot recreate the AnyList workflow he liked, where usuals stay saved and one button unchecks everything before a Costco run, and host it on a spare desktop at home. The result installs on their iPhone Home Screens behind a PIN with nightly backups, is shared live with his wife, holds 200+ usual items sorted by store and aisle in walking order, switches between phone and desktop layouts, and connects to Grok Bot so he can tell or text it what to add.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/HVACBots/status/2136684710948466771",
+    "sourceName": "@HVACBots (X)",
+    "niche": true,
+    "added": "2026-12-26",
+    "slug": "grok-bot-builds-a-self-hosted-anylist-style-grocery-list-app-shared-with-his-wife-with-200-usuals-sorted-by-store-aisle"
   }
 ]
