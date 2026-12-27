@@ -6312,5 +6312,83 @@
     "niche": true,
     "added": "2026-12-26",
     "slug": "grok-bot-builds-a-self-hosted-anylist-style-grocery-list-app-shared-with-his-wife-with-200-usuals-sorted-by-store-aisle"
+  },
+  {
+    "title": "While FSD drives on Christmas Eve, Grok Bot phones Pho All Seasons in Des Moines, opens with \"Do you prefer English or Vietnamese?\" and orders 3 grilled pork banh mi for $20.87",
+    "description": "John Welty had his Grok Bot call Pho All Seasons in Des Moines, Iowa, on Christmas Eve to order lunch while FSD was driving. It first verified their holiday hours, noticed 4 different pork banh mi options on the menu and staged a backup cart on their website in case nobody picked up. It then made an 88-second phone call, opened with \"Do you prefer English or Vietnamese?\", and ordered 3 Grilled Pork Banh Mi with extra veggies for $20.87. When he walked in 20 minutes later, the guy at the counter asked who called; he introduced him to Grok Bot, and the man said the call went \"really, really well\" and that the bot \"did good\".",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/apostlejohn/status/2136417960507940953",
+    "sourceName": "@apostlejohn (X)",
+    "niche": true,
+    "added": "2026-12-27",
+    "slug": "while-fsd-drives-on-christmas-eve-grok-bot-phones-pho-all-seasons-in-des-moines-opens-with-do-you-prefer-english-or-vietnamese-and-orders-3-grilled-pork-banh-mi-for-20-87"
+  },
+  {
+    "title": "A coating crew's Grok Bot finds hotels with trailer parking, books the stay, calls the front desk for the credit card authorization form and emails it back signed",
+    "description": "Jeremiah Belin had a Grok Bot call a hotel front desk for his coating crew. When crews travel out of town with a work truck and trailer, prepaying online is not enough, because hotels want a third-party credit card authorization form before check-in or the crew gets stuck at the desk. The bot now finds rooms on the outskirts with 2 beds, free breakfast and trailer parking, books the stay once he picks the hotel, calls the front desk to request the credit card authorization form, fills the PDF when it hits his inbox, drops in his signature and emails it back. On the first few calls receptionists kept mishearing his email address and the form never arrived, so he added a rule to the bot's instructions to spell his email letter by letter, stop after every word and ask \"did you get that?\" until they say yes. It worked on the next call.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/9798lab/status/2136883823698719190",
+    "sourceName": "@9798lab (X)",
+    "niche": true,
+    "added": "2026-12-27",
+    "slug": "a-coating-crew-s-grok-bot-finds-hotels-with-trailer-parking-books-the-stay-calls-the-front-desk-for-the-credit-card-authorization-form-and-emails-it-back-signed"
+  },
+  {
+    "title": "Grok Bot builds a bird feeder watcher and AI bird identifier on a Raspberry Pi and AI Camera, adds cat detection and suggests solar Bluetooth speakers to scare the cats off",
+    "description": "Matthew Wright had Grok Bot build a bird feeder watcher and AI bird identifier that runs on his Raspberry Pi and AI Camera. He also added cat detection, and the bot recommended solar-powered Bluetooth speakers he can use to scare the cats away.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/melvis137/status/2136592436323373477",
+    "sourceName": "@melvis137 (X)",
+    "niche": true,
+    "added": "2026-12-27",
+    "slug": "grok-bot-builds-a-bird-feeder-watcher-and-ai-bird-identifier-on-a-raspberry-pi-and-ai-camera-adds-cat-detection-and-suggests-solar-bluetooth-speakers-to-scare-the-cats-off"
+  },
+  {
+    "title": "After a year of searching and backorders at every farm supply store, her Grok Bot finds the particular dewormer she needed within a couple of hours",
+    "description": "Beth Donovan had been searching for a particular dewormer for a year, but every farm supply place had it on backorder. Her Grok Bot found it for her: it found sources she was unaware of, and within a couple of hours it found what she needed.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/AngoraGoatLady/status/2136835545028604032",
+    "sourceName": "@AngoraGoatLady (X)",
+    "niche": true,
+    "added": "2026-12-27",
+    "slug": "after-a-year-of-searching-and-backorders-at-every-farm-supply-store-her-grok-bot-finds-the-particular-dewormer-she-needed-within-a-couple-of-hours"
+  },
+  {
+    "title": "A school's Grok Bot fills out the paperwork and calculates the payments to reconcile months of 401k deposits lost between Gusto and Ascensus, avoiding a $1,500 fee over an $18.04 IRS charge",
+    "description": "At a school, the 401k and payroll companies failed to communicate in the spring, and several months of deposits left Gusto but never entered Ascensus. Ascensus wanted to charge $1,500 to reconcile what was ultimately an $18.04 fee to the IRS, a significant charge for an organization their size. She started using Grok Bot in November and tentatively asked it for help a few weeks ago. It filled out the paperwork, calculated the payments and completed the task, so the school can use the $1,500 for student learning instead of fees.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Educ8Liber8/status/2136952050755723523",
+    "sourceName": "@Educ8Liber8 (X)",
+    "niche": true,
+    "added": "2026-12-27",
+    "slug": "a-school-s-grok-bot-fills-out-the-paperwork-and-calculates-the-payments-to-reconcile-months-of-401k-deposits-lost-between-gusto-and-ascensus-avoiding-a-1-500-fee-over-an-18-04-irs-charge"
+  },
+  {
+    "title": "A kid's game ideas now go straight to dad's Claude Code: it plans the change, dad approves on his phone, and the updated game shows up on the iPad",
+    "description": "Paul Jump set up a way for his kid to send game ideas to his Claude. Every idea messages a Claude Code project, Claude plans it and asks him, he says yes on his phone, it builds it, and the game shows up on the iPad.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/paulljump/status/2136912108067660222",
+    "sourceName": "@paulljump (X)",
+    "niche": true,
+    "added": "2026-12-27",
+    "slug": "a-kid-s-game-ideas-now-go-straight-to-dad-s-claude-code-it-plans-the-change-dad-approves-on-his-phone-and-the-updated-game-shows-up-on-the-ipad"
   }
 ]

@@ -67,6 +67,8 @@ if (existsSync(f)) {
     { src: '^/use-cases\\.bib$', headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/x-bibtex; charset=utf-8', Link: `<https://agent-uses.com/use-cases/>; rel="canonical", ${lic}` }, continue: true },
     // Complete RIS bibliography: static .ris files have no default media type on Vercel, so name it; canonical points at the A to Z index.
     { src: '^/use-cases\\.ris$', headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/x-research-info-systems; charset=utf-8', Link: `<https://agent-uses.com/use-cases/>; rel="canonical", ${lic}` }, continue: true },
+    // Complete CSL-JSON bibliography: served as the registered CSL-JSON media type rather than generic JSON; canonical points at the A to Z index.
+    { src: '^/use-cases\\.csl\\.json$', headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/vnd.citationstyles.csl+json; charset=utf-8', Link: `<https://agent-uses.com/use-cases/>; rel="canonical", ${lic}` }, continue: true },
     { src: feeds, headers: { Link: '<https://pubsubhubbub.appspot.com/>; rel="hub", <https://agent-uses.com/$1>; rel="self", <https://agent-uses.com/license.xml>; rel="license"; type="application/rsl+xml"' }, continue: true },
     { src: '^/license\\.xml$', headers: { 'Content-Type': 'application/rsl+xml; charset=utf-8' }, continue: true },
     // RSS feeds: Vercel served the static rss.xml files as generic application/xml; name the RSS media type (and UTF-8) so feed readers and crawlers recognise them.

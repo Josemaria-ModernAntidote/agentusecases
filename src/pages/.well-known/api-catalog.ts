@@ -16,6 +16,7 @@ export async function GET() {
     ['/use-cases.csv', 'text/csv', 'Full dataset as CSV, one row per use case'],
     ['/use-cases.bib', 'application/x-bibtex', `Complete BibTeX bibliography of all ${items.length} use cases in one file for LaTeX, Zotero, JabRef, Mendeley and research agents`],
     ['/use-cases.ris', 'application/x-research-info-systems', `Complete RIS bibliography of all ${items.length} use cases in one file, the tagged citation format imported by EndNote, Zotero, Mendeley, RefWorks, Citavi and Papers`],
+    ['/use-cases.csl.json', 'application/vnd.citationstyles.csl+json', `Complete CSL-JSON bibliography of all ${items.length} use cases in one file, the JSON citation format used by Pandoc citeproc, citeproc-js, Zotero and Juris-M`],
     ['/croissant.json', 'application/ld+json', 'Croissant 1.0 (MLCommons) dataset metadata: schema.org Dataset plus a typed description of every CSV column, with the CSV sha256, for ML tooling and dataset search'],
     ['/.well-known/agent-card.json', 'application/json', 'A2A Agent Card (Agent2Agent Protocol v0.3.0): machine-readable discovery manifest listing this directory\'s read-only search skills, MCP, NLWeb /ask and OpenAPI endpoints'],
     ['/CITATION.cff', 'text/yaml', 'Citation File Format 1.2.0 (CFF) YAML citation metadata for the full dataset, with live entry count, version date, license URL and identifiers for GitHub, Zenodo, Zotero and research agents'],
