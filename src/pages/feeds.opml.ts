@@ -18,6 +18,7 @@ export async function GET() {
     group(`${NAME}: everything`, [
       feed(`${NAME}: new use cases (RSS)`, `Every new real, source-linked AI agent use case, newest first (${n(items.length)} in the directory).`, '/', '/rss.xml'),
       `      <outline type="rss" version="JSON" text="${esc(`${NAME} (JSON Feed 1.1)`)}" title="${esc(`${NAME} (JSON Feed 1.1)`)}" description="The same entries as a JSON Feed 1.1." xmlUrl="${abs('/feed.json')}" htmlUrl="${abs('/')}"/>`,
+      `      <outline type="rss" version="ATOM" text="${esc(`${NAME} (Atom 1.0)`)}" title="${esc(`${NAME} (Atom 1.0)`)}" description="The same newest entries as an Atom 1.0 feed (RFC 4287)." xmlUrl="${abs('/atom.xml')}" htmlUrl="${abs('/')}"/>`,
     ]),
     group('By agent', byAgent.map(([a, k]) => feed(`${a} use cases`, `New ${a} use cases (${n(k)} so far).`, `/agents/${slugify(a)}/`, `/agents/${slugify(a)}/rss.xml`))),
     group('By category', byCat.map(([c, k]) => feed(`${c} use cases`, `New ${c} AI agent use cases (${n(k)} so far).`, `/categories/${slugify(c)}/`, `/categories/${slugify(c)}/rss.xml`))),

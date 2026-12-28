@@ -24,6 +24,7 @@ export async function GET() {
     ['/schemamap.xml', 'application/xml', 'Schema Map (NLWeb Schema Feeds) listing the schema.org JSONL feed and the RSS feed, advertised by Schemamap: in robots.txt'],
     ['/feed.json', 'application/feed+json', 'JSON Feed 1.1 of every use case, newest first'],
     ['/rss.xml', 'application/rss+xml', 'RSS feed of new use cases'],
+    ['/atom.xml', 'application/atom+xml', 'Atom 1.0 feed (RFC 4287) of the newest use cases, with each entry\'s summary, category, agents, original source link and preview card'],
     ['/llms.txt', 'text/plain', 'llms.txt summary index for AI assistants'],
     ['/llms-full.txt', 'text/plain', 'Every entry in plain text with category, agents and source'],
     ['/use-cases.md', 'text/markdown', 'Every use case A to Z in Markdown'],

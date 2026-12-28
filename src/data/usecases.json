@@ -5510,16 +5510,17 @@
   },
   {
     "title": "A dad's home-server Hermes Agent reads both kids' school boards, decodes his wife's shift roster from a photo and plans dinners around her shifts",
-    "description": "dom (@dom51143825), a solo developer in Germany with a day job, runs Hermes Agent on a server at home to track the family's \"50 tiny dates nobody tracks\". Every Friday at 2pm it logs into both kids' school boards, reads the notices and attachments and puts every date into the family Google Calendar, checking for duplicates and reading each entry back. His wife sends a photo of her shift roster and it turns the shift codes into real hours on her calendar. On Thursdays it plans Monday to Friday dinners around her shifts and fills the grocery cart, which he still orders himself. His rule for every job: tell me only what needs me.",
+    "description": "dom (@dom_ships), a solo developer in Germany with a day job, runs Hermes Agent on a server at home to track the family's \"50 tiny dates nobody tracks\". Every Friday at 2pm it logs into both kids' school boards, reads the notices and attachments and puts every date into the family Google Calendar, checking for duplicates and reading each entry back. His wife sends a photo of her shift roster and it turns the shift codes into real hours on her calendar. On Thursdays it plans Monday to Friday dinners around her shifts and fills the grocery cart, which he still orders himself. His rule for every job: tell me only what needs me.",
     "category": "Personal Life",
     "tools": [
       "Hermes Agent"
     ],
-    "source": "https://x.com/dom51143825/status/2132477620323299583",
-    "sourceName": "dom (@dom51143825) on X",
+    "source": "https://x.com/dom_ships/status/2132477620323299583",
+    "sourceName": "dom (@dom_ships) on X",
     "slug": "a-dad-s-home-server-hermes-agent-reads-both-kids-school-boards-decodes-his-wife-s-shift-roster-from-a-photo",
     "niche": true,
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "updated": "2026-12-28"
   },
   {
     "title": "A retired Navy veteran builds Thrift Tripper with Grok Bot, an app that maps thrift, consignment and antique stores along a road trip",
@@ -6390,5 +6391,84 @@
     "niche": true,
     "added": "2026-12-27",
     "slug": "a-kid-s-game-ideas-now-go-straight-to-dad-s-claude-code-it-plans-the-change-dad-approves-on-his-phone-and-the-updated-game-shows-up-on-the-ipad"
+  },
+  {
+    "title": "Driving his family from Hollywood, Florida to Homestead, a vessel repair business owner taps Grok Bot on his Tesla screen, and it sends a new customer sight-unseen repair estimates that get approved before they arrive",
+    "description": "While he was driving from Hollywood, Florida, to Homestead with his family in his Tesla Model Y, he saw a blue dot on his Mephistopheles Bot at the top of the Tesla screen and clicked it. It said a new potential customer needed repairs on their vessel ASAP. Grok Bot read the email and survey, made up estimates based on previous jobs with sight-unseen disclaimers that the estimates would be revised as needed, sent them out, and the customer approved the work by the time they arrived at their destination to pick out cacti for their house. He says that having Grok Bot built into his Tesla lets him run the company on the road as efficiently as if he were at the office.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/SpaceGarbage202/status/2137534647227535484",
+    "sourceName": "@SpaceGarbage202 (X)",
+    "niche": true,
+    "added": "2026-12-28",
+    "slug": "driving-his-family-from-hollywood-florida-to-homestead-a-vessel-repair-business-owner-taps-grok-bot-on-his-tesla-screen-and-it-sends-a-new-customer-sight-unseen-repair-estimates-that-get-approved-before-they-arrive"
+  },
+  {
+    "title": "From a painting on his great-grandmother's wall, he uses Grok Bot to reconstruct the 1901 to 1921 career of Cape Horn captain Malo Lemeilleur across Pacific press archives and turns it into an illustrated booklet",
+    "description": "Growing up, a painting of a three-masted barque hung on his great-grandmother's wall, and he was fascinated by her stories of her uncle, Captain Malo Lemeilleur, rounding Cape Horn in the middle of icebergs. Using Grok Bot, he reconstructed Malo's career at sea from 1901 to 1921 and turned it into an illustrated booklet. For 15 years he had collected fragments on his own, family letters, oral memories and exchanges with an Australian historian; with Grok Bot he cross-referenced every family clue against digitized press archives across the Pacific, including Australian Trove, California's and Oregon's historic newspapers, Lloyd's Register and French crew rolls. His favorite match: Malo's handwritten letter from San Francisco dated Sept. 20, 1920, which never names his ship, was matched to a San Pedro Daily News headline of Sept. 21, 1920, \"Windjammer Sails Into Port at S.F. Without Tow Boat.\" The starting clue was the family painting of the barque Eugène Schneider, signed \"TEMPLE WEST\", which Australian archives tied to the Newcastle marine painter Frederick Temple West.",
+    "category": "Research & Learning",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Yamari_CBA/status/2137504574311170183",
+    "sourceName": "@Yamari_CBA (X)",
+    "niche": true,
+    "added": "2026-12-28",
+    "slug": "from-a-painting-on-his-great-grandmother-s-wall-he-uses-grok-bot-to-reconstruct-the-1901-to-1921-career-of-cape-horn-captain-malo-lemeilleur-across-pacific-press-archives-and-turns-it-into-an-illustrated-booklet"
+  },
+  {
+    "title": "Managing an apartment in Tel Aviv from Texas, his Grok Bot translates Hebrew bills, catches a same-day electricity shutoff warning before guests arrive and fills the Hebrew direct-debit forms for his banker",
+    "description": "Managing an apartment in Tel Aviv from Texas used to mean hours of translating PDFs from Hebrew to English, chasing account numbers across WhatsApp and email, and trying to figure out which box on a scanned bank form wants what. In the last few weeks alone, his Grok Bot translated utility bills, municipal notices and property paperwork on the fly; caught a same-day electricity shutoff warning right before guests arrived, and paid it on the utility website; chased down every missing account number across his emails and WhatsApp, and caught that his electric company had switched him to a brand-new contract number before they sent the wrong form to the bank; pulled the official direct-debit PDFs for internet, electricity, water and arnona, filled every field in Hebrew, dropped in his signature, and bundled them into one email to his banker; and set up a daily watch over his inbox and WhatsApp so he never misses a bill, plus weekly status updates to his wife.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/ziggyfro/status/2137430955413422225",
+    "sourceName": "@ziggyfro (X)",
+    "niche": true,
+    "added": "2026-12-28",
+    "slug": "managing-an-apartment-in-tel-aviv-from-texas-his-grok-bot-translates-hebrew-bills-catches-a-same-day-electricity-shutoff-warning-before-guests-arrive-and-fills-the-hebrew-direct-debit-forms-for-his-banker"
+  },
+  {
+    "title": "A church's Grok Bot composes 90% of the church newsletter from Slack and the Planning Center calendar and calls two utility providers to negotiate the church's bills down, a projected $2,000 saving for 2027",
+    "description": "A church staffer lists what Grok Bot does for them: it composes 90% of the church newsletter by scanning the church Slack and Planning Center calendar, categorizes every bank transaction, cleans and organizes email nightly, helps prevent calendar conflicts between three jobs by proposing meeting times, and drafts suggested replies in their real voice but never sends until they edit and approve. It negotiated 2 church utility bills down by calling the providers, saving $2,000 projected for 2027, and updated the 2027 church Bible plan. They may have it build an app soon, and say it can do basically any task you could give a staff member with computer access.",
+    "category": "Small Business",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/ShepherdWellAPP/status/2137524307110584494",
+    "sourceName": "@ShepherdWellAPP (X)",
+    "niche": true,
+    "added": "2026-12-28",
+    "slug": "a-church-s-grok-bot-composes-90-of-the-church-newsletter-from-slack-and-the-planning-center-calendar-and-calls-two-utility-providers-to-negotiate-the-church-s-bills-down-a-projected-2-000-saving-for-2027"
+  },
+  {
+    "title": "A 10-year-old who started Claude Code 9 months ago connects it to Blender, Build123d and his 3D printer, makes his own toys and Nerf gun holders, and drives a robot built from servos and cameras with AI",
+    "description": "A dad recounts his son's run: a year ago he bought him a 3D printer, 9 months ago he got him using Claude Code, 6 months ago he downloaded Blender and Build123d, and 3 months ago he figured out how to connect them all and build skills to control it. For Christmas he got the AMS, the multi color and material feeder for the 3D printer. He is now making his own toys, weapons and holders for his Nerf gun, loading custom objects into Minecraft with Claude Code and Blockbench and designing worlds through AI, and combining servo motors, Seeed Studio parts and cameras to drive a robot with AI.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/joshuamschultz/status/2137240266151227581",
+    "sourceName": "@joshuamschultz (X)",
+    "niche": true,
+    "added": "2026-12-28",
+    "slug": "a-10-year-old-who-started-claude-code-9-months-ago-connects-it-to-blender-build123d-and-his-3d-printer-makes-his-own-toys-and-nerf-gun-holders-and-drives-a-robot-built-from-servos-and-cameras-with-ai"
+  },
+  {
+    "title": "ESPgotchi turns a maker's real chihuahua, Lēbu, into a Tamagotchi on an ESP-Mosaico: Codex wrote most of the engine and Claude Code modelled the dog in Blender, in three days",
+    "description": "Raunaq Bose made ESPgotchi, an open-source project that turns an ESP-Mosaico into a Tamagotchi of your own pet, in three days in December 2026 by directing AI models. This one is his dog, Lēbu: you can feed her, stroke her, tuck her in, wipe the screen when she licks it, and give it a shake to get her out of her 2D world. According to the repo's making-of notes, GPT-6.3 Astra through Codex wrote most of the real-time engine across thirty-five jobs, and Claude Opus 5.6 through Claude Code made the Blender model of Lēbu, her coat and her movement. The models wrote the code and modelled the dog; Bose chose between their versions, tried each one by hand, and sent most of them back.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "OpenAI Codex",
+      "Claude Code"
+    ],
+    "source": "https://github.com/yungbose/ESPgotchi",
+    "sourceName": "yungbose/ESPgotchi on GitHub",
+    "niche": true,
+    "added": "2026-12-28",
+    "slug": "espgotchi-turns-a-maker-s-real-chihuahua-l-bu-into-a-tamagotchi-on-an-esp-mosaico-codex-wrote-most-of-the-engine-and-claude-code-modelled-the-dog-in-blender-in-three-days"
   }
 ]
