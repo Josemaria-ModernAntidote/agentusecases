@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import { slugify, crumbs, abs, NAME, lastUpdated, clip, share, faqLd, itemList } from '../../lib/site';
+import { years, yearData } from '../../lib/year';
+// Year in review: totals, month, agent and category breakdowns, and the newest picks per category.
+export function getStaticPaths() { return years().map(y => ({ params: { year: y } })); }
+const r = yearData(Astro.params.year as string);
+const title = `AI agent use cases of ${r.y}: year in review, ${r.list.length} real examples | ${NAME}`;
+const desc = clip(`The year in real AI agent use cases: ${r.list.length} source-linked examples from ${r.y}, by month, agent and category, with the standout niche projects in each.`);
+const picks = r.byCat.map(c => ({ c: c.c, n: c.list.length, list: c.list.filter(d => d.niche).slice(-3).reverse() }));
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `AI agent use cases of ${r.y}`, description: desc, url: abs(r.path), dateModified: lastUpdated, temporalCoverage: r.y, isPartOf: { '@type': 'WebSite', name: NAME, url: abs('/') }, mainEntity: itemList(`Standout AI agent use cases of ${r.y}`, picks.flatMap(p => p.list)) },
+  faqLd(r.faq),
+  crumbs([['Home', '/'], ['Archive', '/archive/'], [r.y, r.path]])
+];
+---
+<Base title={title} desc={desc} path={r.path} ld={ld} md={`/year/${r.y}.md`}>
+<p class="bc"><a href="/">Home</a> › <a href="/archive/">Archive</a> › {r.y}</p>
+<h1>AI agent use cases of {r.y}: the year in review</h1>
+<p class="lead">{r.list.length} real AI agent use cases added in {r.y}, each linked to its original source. Updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href={`/year/${r.y}.md`} type="text/markdown">Markdown version</a>.</p>
+<h2 id="answers">Quick answers</h2>
+{r.faq.map(([q, a], i) => <section id={`q${i + 1}`}><h3>{q}</h3><p>{a}</p></section>)}
+<h2 id="by-month">By month</h2>
+<ul class="l">{r.byMonth.map(m => <li><a href={`/archive/${m.ym}/`}>{m.name}</a>: {m.n} entries</li>)}</ul>
+<h2 id="by-agent">By agent</h2>
+<ul class="l">{r.byAgent.map(a => <li><a href={`/agents/${slugify(a.a)}/`}>{a.a}</a>: {a.n} ({share(a.n, r.list.length)})</li>)}</ul>
+<h2 id="picks">Standout niche use cases by category</h2>
+{picks.map(p => <section id={slugify(p.c)}><h3><a href={`/categories/${slugify(p.c)}/`}>{p.c}</a> ({p.n})</h3><ul class="l">{p.list.map(d => <li><a href={`/use-cases/${d.slug}/`}>{d.title}</a> <span class="mut">({d.tools.join(', ')})</span></li>)}</ul></section>)}
+<p class="mut">See also the <a href="/stats/">statistics</a>, the <a href="/archive/">monthly archive</a> and <a href="/new/">the newest entries</a>.</p>
+</Base>

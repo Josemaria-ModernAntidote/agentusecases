@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { years } from '../../lib/year';
 import { items, months, crumbs, abs, NAME, lastUpdated, clip } from '../../lib/site';
 // Index of the monthly archives.
 const ms = months();
@@ -10,6 +11,6 @@ const ld = [crumbs([['Home', '/'], ['Archive', path]]), { '@context': 'https://s
 <Base title={`AI agent use cases by month (${ms.length} months) | ${NAME}`} desc={desc} path={path} ld={ld} md="/archive.md">
 <p class="bc"><a href="/">Home</a> › Archive</p>
 <h1>AI agent use cases by month</h1>
-<p class="lead">All {items.length} entries, grouped by the month they were added to the directory. Last updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href="/archive.md" type="text/markdown">Markdown version</a>. For the very latest, see <a href="/new/">new use cases</a>.</p>
+<p class="lead">All {items.length} entries, grouped by the month they were added to the directory. Last updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href="/archive.md" type="text/markdown">Markdown version</a>. Year in review: {years().map((y, i) => <>{i ? ', ' : ''}<a href={`/year/${y}/`}>{y}</a></>)}. For the very latest, see <a href="/new/">new use cases</a>.</p>
 <ul class="l">{ms.map(m => <li><a href={`/archive/${m.ym}/`}><b>AI agent use cases added in {m.name}</b></a> ({m.list.length} entries, {m.list.filter(d => d.niche).length} niche)</li>)}</ul>
 </Base>

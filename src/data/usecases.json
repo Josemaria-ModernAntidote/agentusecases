@@ -6470,5 +6470,83 @@
     "niche": true,
     "added": "2026-12-28",
     "slug": "espgotchi-turns-a-maker-s-real-chihuahua-l-bu-into-a-tamagotchi-on-an-esp-mosaico-codex-wrote-most-of-the-engine-and-claude-code-modelled-the-dog-in-blender-in-three-days"
+  },
+  {
+    "title": "A Dallas dad's Grok Bot wipes Alexa off his old Echo Show 5 overnight, turns it into a custom home dashboard and builds a local voice agent called NOVA that starts the robot vacuum",
+    "description": "A Dallas father of twins asked his Grok Bot to build a local AI agent for his home dashboard, and it did the job overnight. It wiped Alexa off his old Echo Show 5, turned the screen into a futuristic custom dashboard, then built an agent called NOVA that runs locally in the house with no cloud AI. He says it still needs polish, but it already wakes to \"hey Nova,\" reads the dashboard, gives the weather and starts his robot vacuum. In a follow-up post he lists what else he has connected to the Grok Bot so far: the TV, two 3D printers, a NAS, two regular printers, the Wi-Fi router and a Roborock vacuum, all on a dashboard it built.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/Texas_Twins_Dad/status/2137691339701747765",
+    "sourceName": "@Texas_Twins_Dad (X)",
+    "niche": true,
+    "added": "2026-12-29",
+    "slug": "a-dallas-dad-s-grok-bot-wipes-alexa-off-his-old-echo-show-5-overnight-turns-it-into-a-custom-home-dashboard-and-builds-a-local-voice-agent-called-nova-that-starts-the-robot-vacuum"
+  },
+  {
+    "title": "A Utah driver's Grok Bot finds the best price on the tires he wants, picks the closest shop that carries them, calls to confirm stock and books the install for the next morning",
+    "description": "A user in Utah had his Grok Bot handle a tire purchase end to end: it found the best deal on the tires he wanted, found the closest shop that carried them, phoned the shop to confirm they were in stock and scheduled the appointment. He says the research and setup would have taken him hours, and all he had to do was show up for the appointment the next morning.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/carterwirig/status/2137769623353511994",
+    "sourceName": "@carterwirig (X)",
+    "niche": true,
+    "added": "2026-12-29",
+    "slug": "a-utah-driver-s-grok-bot-finds-the-best-price-on-the-tires-he-wants-picks-the-closest-shop-that-carries-them-calls-to-confirm-stock-and-books-the-install-for-the-next-morning"
+  },
+  {
+    "title": "A Chicago user's Grok Bot phones Comcast for him and gets an incorrect $630 charge reversed",
+    "description": "A Chicago user posted that his Grok Bot called Comcast on his behalf and got an incorrect $630 charge reversed, with a screenshot of the result. The bot did the phone call itself, the kind of billing dispute that usually means a long hold and a transfer or two.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/AmitMDproactive/status/2137582064132391091",
+    "sourceName": "@AmitMDproactive (X)",
+    "niche": true,
+    "added": "2026-12-29",
+    "slug": "a-chicago-user-s-grok-bot-phones-comcast-for-him-and-gets-an-incorrect-630-charge-reversed"
+  },
+  {
+    "title": "Tired of the subscription, a dad builds his own Skylight-style family calendar on a Raspberry Pi with Claude Code, plus a screen where his kids talk to LLMs themselves",
+    "description": "He had been eyeing Skylight and Hearth family calendar displays (his brother has had a Hearth for a while) but could not get past the ongoing subscription. So he bought the parts on Amazon and built his own smart family calendar on a Raspberry Pi with Claude Code. Once it was running he added the features he wanted, including a surface where his kids can talk directly to different LLMs themselves. He says he is thinking about open-sourcing it on GitHub.",
+    "category": "Creative & Building",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/AhGungSeto/status/2136989545510142325",
+    "sourceName": "@AhGungSeto (X)",
+    "niche": true,
+    "added": "2026-12-29",
+    "slug": "tired-of-the-subscription-a-dad-builds-his-own-skylight-style-family-calendar-on-a-raspberry-pi-with-claude-code-plus-a-screen-where-his-kids-talk-to-llms-themselves"
+  },
+  {
+    "title": "A lifelong LEGO Star Wars collector photographs the sets on his shelf and has Codex turn them into a playable three.js game where he flies the ships from his living room",
+    "description": "Justin Ankrom has collected LEGO since he was a kid, mostly LEGO Star Wars, and always wanted to interact with the characters and fly the ships sitting in his living room. He uploaded pictures of his real collection to Codex and turned it into a playable browser game built with three.js and WebGL, with custom physics, flight mechanics, collision detection and procedurally built LEGO models. He used GPT-6.3 Astra and stresses it was not a one-shot. His post shows real-life versus in-game comparisons.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/jankrom123/status/2137359792687530258",
+    "sourceName": "@jankrom123 (X)",
+    "niche": true,
+    "added": "2026-12-29",
+    "slug": "a-lifelong-lego-star-wars-collector-photographs-the-sets-on-his-shelf-and-has-codex-turn-them-into-a-playable-three-js-game-where-he-flies-the-ships-from-his-living-room"
+  },
+  {
+    "title": "A Florida 3D printing hobbyist's Grok Bot makes a printable sample board of all 22 Bambu Studio infill patterns for his Bambu Lab P2S, plus one for the 9 top surface finishes",
+    "description": "Howie McMahan asked his Grok Bot for a chart showing every infill type on his Bambu Lab P2S. Instead of a chart it built a printable sample board with all 22 Bambu Studio infill patterns, plus a second board for the 9 top surface finishes, so he can see and feel each option on real prints.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/HowieMcMahan/status/2137324586395955443",
+    "sourceName": "@HowieMcMahan (X)",
+    "niche": true,
+    "added": "2026-12-29",
+    "slug": "a-florida-3d-printing-hobbyist-s-grok-bot-makes-a-printable-sample-board-of-all-22-bambu-studio-infill-patterns-for-his-bambu-lab-p2s-plus-one-for-the-9-top-surface-finishes"
   }
 ]
