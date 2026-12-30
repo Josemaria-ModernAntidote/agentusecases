@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import { crumbs, abs, NAME, clip, lastUpdated } from '../../lib/site';
+import { weeks, weekData } from '../../lib/week';
+const list = weeks().map(weekData);
+const path = '/weekly/';
+const desc = clip('Weekly digests of real AI agent use cases: each Monday to Sunday, every newly added source-linked example, with Markdown versions.');
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Weekly AI agent use cases', description: desc, url: abs(path), dateModified: lastUpdated, isPartOf: { '@type': 'WebSite', name: NAME, url: abs('/') }, mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: 'AI agent use cases: week of ' + r.range, url: abs(r.path) })) } },
+  crumbs([['Home', '/'], ['Weekly digests', path]])
+];
+---
+<Base title={'Weekly AI agent use cases | ' + NAME} desc={desc} path={path} ld={ld} md="/weekly.md">
+<p class="bc"><a href="/">Home</a> › Weekly digests</p>
+<h1>Weekly AI agent use cases</h1>
+<p class="lead">Every entry in the directory, grouped by the week it was added (Monday to Sunday). <a href="/weekly.md" type="text/markdown">Markdown version</a>.</p>
+<ul class="l">{list.map(r => <li><a href={r.path}><b>{r.range}</b></a> ({r.list.length} entries, {r.niche.length} niche) · <a href={'/weekly/' + r.w + '.md'} type="text/markdown">Markdown</a></li>)}</ul>
+<p class="mut">See also the <a href="/archive/">monthly archive</a>.</p>
+</Base>

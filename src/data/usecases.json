@@ -3643,19 +3643,6 @@
     "added": "2026-11-18"
   },
   {
-    "title": "A one-person milk peda shop in Deoghar, India, runs its orders on a Grok Bot and ships its first kilo of sweets to West Bengal",
-    "description": "Roushan, a founder in Jharkhand, launched PedaGhar, selling Classic Milk Peda freshly made in Deoghar, Jharkhand. With no ads, Grok helped build the website and schedule its social posts, every order lands in a tracker sheet with an email alert, a Grok Bot routine checks for new orders 10 times a day, and it generates receipts. He handles WhatsApp chats, cooking, packing and shipping himself; the first order, 1 kg of peda, went to West Bengal.",
-    "category": "Small Business",
-    "tools": [
-      "Grok Bot"
-    ],
-    "source": "https://x.com/RoushanStartup/status/2122632038897602860",
-    "sourceName": "X (@RoushanStartup)",
-    "slug": "a-one-person-milk-peda-shop-in-deoghar-india-runs-its-orders-on-a-grok-bot-and-ships-its-first-kilo-of-sweets-to-west-bengal",
-    "niche": true,
-    "added": "2026-11-18"
-  },
-  {
     "title": "A software engineer in San Francisco has his Grok Bot phone contractors for bids, negotiate with each, and book the winner on a day he is home",
     "description": "Nick, a San Francisco software engineer, had his Grok Bot call contractors for bids. It negotiated with each one, came back with a pick and a price, then booked his choice on a day it knew he would be home. He did not make a single phone call.",
     "category": "Personal Life",
@@ -6078,19 +6065,6 @@
     "slug": "iterating-on-a-3d-face-model-in-blender-via-codex-cli-he-has-the-agent-build-a-local-slider-page-that-overlays-the-reference-photo-and-live-renders-across-8-angles"
   },
   {
-    "title": "Full-time trades worker has Grok Bot walk him through college admissions, FAFSA, prior-learning credit and class registration for $0 out of pocket",
-    "description": "After years away from a classroom while working full-time in the trades with kids, he had Grok Bot guide him step by step through admissions, FAFSA, financial aid, credit for prior learning, degree audits and building a class schedule around work. He is now registered for 16 credits starting in January, knocking out nearly a third of his degree in semester one at $0 out of pocket via grants and free tuition programs.",
-    "category": "Personal Life",
-    "tools": [
-      "Grok Bot"
-    ],
-    "source": "https://x.com/WatchmansHorn/status/2136069589351985294",
-    "sourceName": "@WatchmansHorn (X)",
-    "niche": true,
-    "added": "2026-12-24",
-    "slug": "full-time-trades-worker-has-grok-bot-walk-him-through-college-admissions-fafsa-prior-learning-credit-and-class-registration-for-0-out-of-pocket"
-  },
-  {
     "title": "24-year-old truck driver builds BroFri, a low-bridge route planner for trucks, with Claude Code and makes $2,294 in gross sales",
     "description": "Simon Saxtorph, a 24-year-old truck driver, used Claude Code to build BroFri, a route planner that steers commercial trucks around low bridges so drivers do not wreck their rigs or cargo. He reports $2,294 in gross sales from turning day-to-day trucking knowledge into a niche tool.",
     "category": "Small Business",
@@ -6548,5 +6522,71 @@
     "niche": true,
     "added": "2026-12-29",
     "slug": "a-florida-3d-printing-hobbyist-s-grok-bot-makes-a-printable-sample-board-of-all-22-bambu-studio-infill-patterns-for-his-bambu-lab-p2s-plus-one-for-the-9-top-surface-finishes"
+  },
+  {
+    "title": "A Minnesota homebuilder and cattle farmer has Grok Bot build a calendar-connected Tesla app that heats his Model Y before his last meeting ends",
+    "description": "Dale Wills, a Minnesota homebuilder and cattle farmer who says he is not a coder, hated walking out to a freezing car after meetings, so he had Grok Bot build him a custom Tesla app. While watching a movie with his family, he built a bridge app using Tesla's $10 monthly free personal API credit and connected it to his work and church calendars. The app skips home video calls and home events, groups back-to-back meetings in the same building, and heats his Model Y to 70 degrees right before his last meeting ends. He says he started at 5:43 PM and had the app running by 7:17 PM.",
+    "category": "Physical World",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/dalerwills/status/2137573048366584122",
+    "sourceName": "@dalerwills (X)",
+    "niche": true,
+    "added": "2026-12-30",
+    "slug": "a-minnesota-homebuilder-and-cattle-farmer-has-grok-bot-build-a-calendar-connected-tesla-app-that-heats-his-model-y-before-his-last-meeting-ends"
+  },
+  {
+    "title": "A Pune hobbyist uses Claude Code, Codex and Google Antigravity to boot macOS 27.2.1 on a 2016 Raspberry Pi 3 with 1 GB of RAM",
+    "description": "Sajid Khan says he got macOS 27.2.1 running on a Raspberry Pi 3 roughly 24 hours after cloning Project Malum, using Claude Code, OpenAI Codex and Google Antigravity. He describes the board as a $35 computer from 2016 with 1 GB of RAM, a 16 GB microSD card, four CPU cores and no GPU acceleration. According to his post, macOS boots on the actual hardware, with no Linux underneath and no remote desktop.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Claude Code",
+      "OpenAI Codex"
+    ],
+    "source": "https://x.com/msfbeast007/status/2137542412872663388",
+    "sourceName": "@msfbeast007 (X)",
+    "niche": true,
+    "added": "2026-12-30",
+    "slug": "a-pune-hobbyist-uses-claude-code-codex-and-google-antigravity-to-boot-macos-27-2-1-on-a-2016-raspberry-pi-3-with-1-gb-of-ram"
+  },
+  {
+    "title": "Grok Bot works out how a family can request their son's surgery records from a Tokyo hospital and drafts the Japanese message and bilingual fax",
+    "description": "Before their son's appointment with a U.S. doctor, David Evert's wife used Grok Bot to figure out how to request records from two surgeries he had in Tokyo the previous year. It found the hospital's name in old emails and read the hospital's Japanese-only records policies, where it found a doctor-to-doctor route because the standard records counter required an in-person application. It also looked up fees, imaging CD rules, and the phone and fax numbers of the Regional Medical Liaison Office. It then drafted a polite Japanese message for the son to send his surgeon and a bilingual English and Japanese fax request for the U.S. doctor's office.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/davidcevert/status/2137629877176340932",
+    "sourceName": "@davidcevert (X)",
+    "niche": true,
+    "added": "2026-12-30",
+    "slug": "grok-bot-works-out-how-a-family-can-request-their-son-s-surgery-records-from-a-tokyo-hospital-and-drafts-the-japanese-message-and-bilingual-fax"
+  },
+  {
+    "title": "A father and son use Claude Code to build a browser simulator of Pune's Aqua Line metro, with 16 stations, signals and monsoon rain",
+    "description": "Unmesh and his son went from an intent given to Claude Code to driving Pune's Aqua Line in a web browser in less than a day. Claude Code built the trains, 16 stations, signals and monsoon rain. He shared a link where others can play the metro simulator.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/upgundecha/status/2138208946124927284",
+    "sourceName": "@upgundecha (X)",
+    "niche": true,
+    "added": "2026-12-30",
+    "slug": "a-father-and-son-use-claude-code-to-build-a-browser-simulator-of-pune-s-aqua-line-metro-with-16-stations-signals-and-monsoon-rain"
+  },
+  {
+    "title": "Grok Bot spends 19 minutes on a Verizon call about a 94-year-old's closed account, then identifies from family photos which network box must stay on the wall",
+    "description": "Amir Safayan, a retired IP telephony engineer and authorized contact for his 94-year-old mother-in-law, had Grok Bot call Verizon about her closed account. The 19-minute call went through the automated menu, two holds and a department transfer. It confirmed a $0 balance and a closure confirmation number, tracked down a $93.46 prorated refund already mailed as a prepaid Visa, and verified that no Verizon equipment needed to be returned. From photos sent by his brother-in-law, it also identified a wall-mounted Fios ONT that stays with the condo and a separate Xfinity cable box to be returned, then sent the update to the family group text, introducing itself as his Grok Bot.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/AmirSafayan/status/2137594260673204615",
+    "sourceName": "@AmirSafayan (X)",
+    "niche": true,
+    "added": "2026-12-30",
+    "slug": "grok-bot-spends-19-minutes-on-a-verizon-call-about-a-94-year-old-s-closed-account-then-identifies-from-family-photos-which-network-box-must-stay-on-the-wall"
   }
 ]

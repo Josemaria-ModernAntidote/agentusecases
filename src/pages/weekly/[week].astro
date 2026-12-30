@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { slugify, crumbs, abs, NAME, clip, faqLd, itemList } from '../../lib/site';
+import { weeks, weekData } from '../../lib/week';
+export function getStaticPaths() { return weeks().map(w => ({ params: { week: w } })); }
+const r = weekData(Astro.params.week as string);
+const heading = `AI agent use cases: week of ${r.range}`;
+const desc = clip(`${r.list.length} real, source-linked AI agent use cases added to ${NAME} from ${r.range}, grouped by category with quick answers and original sources.`);
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: heading, description: desc, url: abs(r.path), dateModified: r.modified, temporalCoverage: `${r.w}/${r.end}`, isPartOf: { '@type': 'WebSite', name: NAME, url: abs('/') }, mainEntity: itemList(heading, r.list) },
+  faqLd(r.faq),
+  crumbs([['Home', '/'], ['Weekly digests', '/weekly/'], [r.range, r.path]])
+];
+---
+<Base title={`${heading} | ${NAME}`} desc={desc} path={r.path} ld={ld} md={`/weekly/${r.w}.md`}>
+<p class="bc"><a href="/">Home</a> › <a href="/weekly/">Weekly digests</a> › {r.range}</p>
+<h1>{heading}</h1>
+<p class="lead">{r.list.length} real AI agent use cases added to the directory between {r.w} and {r.end}, each linked to its original source. <a href={`/weekly/${r.w}.md`} type="text/markdown">Markdown version</a>.</p>
+<h2 id="answers">Quick answers</h2>
+{r.faq.map(([q, a], i) => <section id={`q${i + 1}`}><h3>{q}</h3><p>{a}</p></section>)}
+{r.byCat.map(c => <section id={c.slug}><h2><a href={`/categories/${c.slug}/`}>{c.c}</a> ({c.list.length})</h2><ul class="l">{c.list.map(d => <li><a href={`/use-cases/${d.slug}/`}>{d.title}</a>: {d.description} <span class="mut">({d.tools.map((t, i) => <>{i ? ', ' : ''}<a href={`/agents/${slugify(t)}/`}>{t}</a></>)} · added <time datetime={d.added}>{d.added}</time> · <a href={d.source} rel="noopener">original source</a>)</span></li>)}</ul></section>)}
+<nav class="mut" aria-label="Other weeks"><p>{r.older && <a href={`/weekly/${r.older}/`}>← Previous week</a>}{r.older && r.newer && ' · '}{r.newer && <a href={`/weekly/${r.newer}/`}>Next week →</a>}</p></nav>
+<p class="mut">See all <a href="/weekly/">weekly digests</a> or the <a href="/archive/">monthly archive</a>.</p>
+</Base>
