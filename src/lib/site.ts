@@ -56,7 +56,7 @@ export const agentWhat = (a: string) => { const i = AGENT_INFO[a]; return i ? `$
 export const agentLd = (a: string) => { const i = AGENT_INFO[a]; return i ? { '@context': 'https://schema.org', ...agentRef(a), description: `${a} is ${i.what}.` } : null; };
 // Hub page Q&A: short, factual answers built from the data so answer engines can quote a hub
 // (an agent or a category) directly. Rendered on the page and emitted as FAQPage JSON-LD.
-const newest = (list: typeof data) => [...list].filter(d => d.added).sort((a, b) => b.added.localeCompare(a.added));
+const newest = (list: typeof data) => [...list].reverse().filter(d => d.added).sort((a, b) => b.added.localeCompare(a.added));
 const names = (list: typeof data, n = 3) => list.slice(0, n).map(d => `"${d.title}"`).join('; ');
 export const hubFaq = (kind: 'agent' | 'category', label: string, list: typeof data): [string, string][] => {
   const other = kind === 'agent' ? [...new Set(list.map(d => d.category))] : [...new Set(list.flatMap(d => d.tools))];
@@ -100,7 +100,7 @@ export const WEBSUB_HUB = 'https://pubsubhubbub.appspot.com/';
 // Every feed item carries its 1200x630 preview card as Media RSS (media:content plus media:thumbnail)
 // and the channel carries the site image, so feed readers, aggregators and answer engines show a picture.
 export const rss = (title: string, desc: string, page: string, self: string, list: typeof data, n = 50) => {
-  const sorted = [...list].map((d, i) => ({ d, i })).sort((a, b) => (b.d.added || '').localeCompare(a.d.added || '') || a.i - b.i).slice(0, n).map(r => r.d);
+  const sorted = [...list].map((d, i) => ({ d, i })).sort((a, b) => (b.d.added || '').localeCompare(a.d.added || '') || b.i - a.i).slice(0, n).map(r => r.d);
   const built = sorted[0]?.added || lastUpdated;
   const body = sorted.map(d => `<item><title>${xesc(d.title)}</title><link>${abs(`/use-cases/${d.slug}/`)}</link><guid isPermaLink="true">${abs(`/use-cases/${d.slug}/`)}</guid><pubDate>${rfc(d.added || lastUpdated)}</pubDate><category>${xesc(d.category)}</category>${d.tools.map(t => `<category>${xesc(t)}</category>`).join('')}<description>${xesc(`${d.description} Agents: ${d.tools.join(', ')}. Source: ${d.source}`)}</description><media:content url="${abs(`/og/${d.slug}.png`)}" medium="image" type="image/png" width="1200" height="630"><media:title type="plain">${xesc(d.title)}</media:title></media:content><media:thumbnail url="${abs(`/og/${d.slug}.png`)}" width="1200" height="630"/></item>`).join('\n');
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>${xesc(title)}</title><link>${abs(page)}</link><image><url>${abs('/og.png')}</url><title>${xesc(title)}</title><link>${abs(page)}</link></image><atom:link href="${abs(self)}" rel="self" type="application/rss+xml"/><atom:link href="${WEBSUB_HUB}" rel="hub"/><description>${xesc(desc)}</description><language>en</language><lastBuildDate>${rfc(built)}</lastBuildDate>\n${body}\n</channel></rss>\n`;

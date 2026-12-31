@@ -6,6 +6,6 @@ const ld = [crumbs([['Home', '/'], ['Agents', '/agents/']]), { '@context': 'http
 ---
 <Base title={`AI agents with documented use cases (${agents.length}) | ${NAME}`} desc={`Browse ${items.length} real use cases by AI agent: ${agents.join(', ')}.`.slice(0,155)} path="/agents/" ld={ld}>
 <h1>Browse use cases by AI agent</h1>
-<p class="lead">{items.length} use cases across {agents.length} AI agents. Most documented: {rows[0][0]} ({rows[0][1]}). <a href="/compare/">Compare agents by category</a>.</p>
+<p class="lead">{items.length} use cases across {agents.length} AI agents. Most documented: {rows[0][0]} ({rows[0][1]}). <a href="/compare/">Compare agents by category</a> or browse <a href="/annual/">annual reviews by agent</a>.</p>
 <ul class="l">{rows.map(([a, n]) => <li><a href={`/agents/${slugify(a)}/`}>{a}</a>: {n} use case{n === 1 ? '' : 's'}{AGENT_INFO[a] && <span class="mut">. {AGENT_INFO[a].what[0].toUpperCase() + AGENT_INFO[a].what.slice(1)} ({AGENT_INFO[a].maker}).</span>}</li>)}</ul>
 </Base>

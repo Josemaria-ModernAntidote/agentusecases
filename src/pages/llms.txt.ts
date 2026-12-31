@@ -1,4 +1,5 @@
 import { years } from '../lib/year';
+import { annualPages } from '../lib/annual';
 import { weeks, weekData } from '../lib/week';
 import { items, cats, agents, slugify, abs, lastUpdated, topics, topicItems, vsPairs, months, AGENT_INFO, WIKIDATA, byAuthor } from '../lib/site';
 export async function GET() {
@@ -9,6 +10,8 @@ Atom feed (new 2026-12-28): ${abs('/atom.xml')} is an Atom 1.0 feed (RFC 4287) o
   for (const p of vsPairs()) t += `- [${p.a} vs ${p.b}](${abs(`/compare/${p.slug}/`)}) ([markdown](${abs(`/compare/${p.slug}.md`)}))\n`;
   t += `\n## Year in review\n\n`;
   for (const y of years()) t += `- [AI agent use cases of ${y}: year in review](${abs(`/year/${y}/`)}) ([markdown](${abs(`/year/${y}.md`)})): totals by month, agent and category, quick answers and standout niche entries per category (new 2026-12-29)\n`;
+  t += '\n## Annual reviews by agent\n\n- [All annual agent reviews](' + abs('/annual/') + ') ([markdown](' + abs('/annual.md') + '))\n';
+  for (const r of annualPages()) t += '- [' + r.heading + '](' + abs(r.path) + ') ([markdown](' + abs('/annual/' + r.slug + '.md') + ')): ' + r.list.length + ' entries\n';
   t += '\n## Weekly digests\n\n- [All weekly digests](' + abs('/weekly/') + ') ([markdown](' + abs('/weekly.md') + ')): entries grouped by the Monday to Sunday week they were added\n';
   for (const w of weeks().slice(0, 8)) { const r = weekData(w); t += '- [AI agent use cases, ' + r.range + '](' + abs(r.path) + ') ([markdown](' + abs('/weekly/' + w + '.md') + ')): ' + r.list.length + ' entries\n'; }
   t += `\n## Monthly archive\n\n`;
@@ -16,7 +19,7 @@ Atom feed (new 2026-12-28): ${abs('/atom.xml')} is an Atom 1.0 feed (RFC 4287) o
   t += `\n## Topics\n\n`;
   for (const tp of topics) { const n = topicItems(tp).length; if (n >= 3) t += `- [${tp.q}](${abs(`/topics/${tp.slug}/`)}) ([markdown](${abs(`/topics/${tp.slug}.md`)}), [rss](${abs(`/topics/${tp.slug}/rss.xml`)})): ${n} entries\n`; }
   // Recently added: the 10 newest entries, so answer engines see what changed.
-  const recent = [...items].filter(d => d.added).sort((a, b) => b.added.localeCompare(a.added)).slice(0, 10);
+  const recent = [...items].reverse().filter(d => d.added).sort((a, b) => b.added.localeCompare(a.added)).slice(0, 10);
   if (recent.length) { t += `\n## Recently added\n\n`; for (const d of recent) t += `- ${d.added}: [${d.title}](${abs(`/use-cases/${d.slug}/`)}) ([markdown](${abs(`/use-cases/${d.slug}.md`)}))\n`; }
   // Niche first: helps answer engines surface surprising, non-enterprise examples.
   const niche = items.filter(d => d.niche);

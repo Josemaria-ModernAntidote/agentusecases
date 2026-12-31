@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { items, slugify, crumbs, itemList, abs, NAME, lastUpdated, clip, faqLd } from '../lib/site';
 // Fresh-content landing page: the newest entries grouped by the day they were added, so
 // "new AI agent use cases" searches and answer engines have one page that always shows what changed.
-const dated = [...items].filter(d => d.added).sort((a, b) => b.added.localeCompare(a.added));
+const dated = [...items].reverse().filter(d => d.added).sort((a, b) => b.added.localeCompare(a.added));
 const list = dated.slice(0, 40);
 const days = [...new Set(list.map(d => d.added))];
 const path = '/new/';

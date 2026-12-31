@@ -27,7 +27,7 @@ const ld = [
 <p class="mut">An entry can use more than one agent, so shares add up to more than 100%.</p>
 <h2 id="by-category">Use cases by category</h2>
 <table><thead><tr><th align="left">Category</th><th>Entries</th><th>Share</th></tr></thead><tbody>{s.byCat.map(r => <tr><td><a href={`/categories/${slugify(r.c)}/`}>{r.c}</a></td><td align="center">{r.n}</td><td align="center">{pc(r.n)}</td></tr>)}</tbody></table>
-<h2 id="growth">Growth by week</h2>
+<h2 id="growth-by-week">Growth by week</h2>
 <table><thead><tr><th align="left">Week ending</th><th>Added</th><th>Running total</th></tr></thead><tbody>{s.weeks.map(w => <tr><td>{w.end}</td><td align="center">{w.added}</td><td align="center">{w.total}</td></tr>)}</tbody></table>
 <h2 id="cite">How to cite</h2>
 <p>{NAME}, "AI agent use case statistics", {abs(path)}, updated {lastUpdated}. Raw data: <a href="/use-cases.csv">/use-cases.csv</a> and <a href="/use-cases.json">/use-cases.json</a>.</p>

@@ -6588,5 +6588,71 @@
     "niche": true,
     "added": "2026-12-30",
     "slug": "grok-bot-spends-19-minutes-on-a-verizon-call-about-a-94-year-old-s-closed-account-then-identifies-from-family-photos-which-network-box-must-stay-on-the-wall"
+  },
+  {
+    "title": "Claude helps turn 7,488 handwritten pages of a California forest ranger's 1927 to 1945 diaries into a searchable archive",
+    "description": "Hacker News user dogline scanned all 7,488 pages of the daily work diaries kept by their great-grandfather, US Forest Ranger Reuben P. Box, in Northern California between 1927 and 1945. Claude helped find scanner features to crop and correct the scans and build a custom scanning app that stored pages as they were scanned. Mistral OCR transcribed the handwriting, Claude summarized each month and indexed people and places, and the result was published as a static website.",
+    "category": "Research & Learning",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://news.ycombinator.com/item?id=47041836",
+    "sourceName": "Show HN",
+    "niche": true,
+    "added": "2026-12-31",
+    "slug": "claude-helps-turn-7-488-handwritten-pages-of-a-california-forest-ranger-s-1927-to-1945-diaries-into-a-searchable-archive"
+  },
+  {
+    "title": "George MacKerron uses Claude Code to revive an old Canon photo printer by running Linux inside a web browser",
+    "description": "George MacKerron received an old Canon SELPHY CP-400 photo printer that neither modern Macs nor Windows supported. Hoping his parents could use one to print pictures of their grandchildren without extra hardware, he paid £18 for a month of Claude Code and built printervention.app. The web app runs Alpine Linux, CUPS and Gutenprint in the v86 emulator and sends print data to the printer through WebUSB. His first browser print, a photo of one of the family cats, came out color-shifted before he corrected the connection.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://printervention.app/details",
+    "sourceName": "George MacKerron (printervention.app)",
+    "niche": true,
+    "added": "2026-12-31",
+    "slug": "george-mackerron-uses-claude-code-to-revive-an-old-canon-photo-printer-by-running-linux-inside-a-web-browser"
+  },
+  {
+    "title": "Claude, Codex and Antigravity rebuild Spokane in 3D so the creator's parents can revisit the 1974 World's Fair",
+    "description": "A Reddit user rebuilt Spokane as a flyable 3D model covering six different years from 1870 to 2026. The creator's parents were teenagers when the World's Fair came to the city in 1974. Antigravity matched old maps to photos, Codex built the buildings, and Claude reviewed Codex's work. The creator says the agents flagged more than 1,300 problems, including two hotels in the same spot and a driveway leading into a wall. After comparing the model with a public USGS laser survey, the share of roofs within 2 meters in one part of town rose from 27% to 93%. The model is still in beta.",
+    "category": "Creative & Building",
+    "tools": [
+      "Claude",
+      "OpenAI Codex"
+    ],
+    "source": "https://www.reddit.com/r/vibecoding/comments/1yto0rx/i_rebuilt_my_city_in_3d_with_claude_codex_and/",
+    "sourceName": "Reddit (r/vibecoding)",
+    "niche": true,
+    "added": "2026-12-31",
+    "slug": "claude-codex-and-antigravity-rebuild-spokane-in-3d-so-the-creator-s-parents-can-revisit-the-1974-world-s-fair"
+  },
+  {
+    "title": "A chess fan has Claude Code build Mansubat, turning chess mistakes and historical games into ten puzzles a day",
+    "description": "Hacker News user golbat_shah built Mansubat almost entirely with Claude Code. It turns mistakes from a player's own chess games into spaced-repetition puzzles and mixes in positions and stories from famous historical games, capped at ten puzzles a day. The creator also had groups of agents search old books and newspapers for chess history while other agents challenged their findings. Getting the history right was the hard part: an audit of a random sample found factual errors in about 9% of the games checked.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://news.ycombinator.com/item?id=51121641",
+    "sourceName": "golbat_shah (Hacker News)",
+    "niche": true,
+    "added": "2026-12-31",
+    "slug": "a-chess-fan-has-claude-code-build-mansubat-turning-chess-mistakes-and-historical-games-into-ten-puzzles-a-day"
+  },
+  {
+    "title": "Grok Bot helps a mother troubleshoot her generator in a family iMessage chat during storm power outages",
+    "description": "Dhalgren Marquis added his Grok Bot to an iMessage group chat with his mom so she could ask it questions. When storms kept knocking out the power, Grok Bot helped her fix a generator through the group chat.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/DhalgrenMarquis/status/2138354042304942190",
+    "sourceName": "@DhalgrenMarquis (X)",
+    "niche": true,
+    "added": "2026-12-31",
+    "slug": "grok-bot-helps-a-mother-troubleshoot-her-generator-in-a-family-imessage-chat-during-storm-power-outages"
   }
 ]

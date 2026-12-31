@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { abs, crumbs, NAME, lastUpdated } from '../../lib/site';
+import { annualPages } from '../../lib/annual';
+const list = annualPages();
+const path = '/annual/';
+const desc = 'Annual reviews of individual AI agents: real, source-linked use cases for Claude Code, Codex, Grok Bot and other agents, month by month.';
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Annual AI agent reviews', description: desc, url: abs(path), dateModified: lastUpdated, mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.heading, url: abs(r.path) })) } },
+  crumbs([['Home', '/'], ['Annual agent reviews', path]])
+];
+---
+<Base title={'Annual AI agent reviews | ' + NAME} desc={desc} path={path} ld={ld} md="/annual.md">
+<p class="bc"><a href="/">Home</a> › Annual agent reviews</p>
+<h1>Annual AI agent reviews</h1>
+<p class="lead">What people did with each AI agent, by the year the use case was added to the directory. Agents with at least five entries in a year have their own review. <a href="/annual.md" type="text/markdown">Markdown version</a>.</p>
+{[...new Set(list.map(r => r.y))].map(y => <section><h2><a href={'/year/' + y + '/'}>{y}</a></h2><ul class="l">{list.filter(r => r.y === y).map(r => <li><a href={r.path}><b>{r.a} in {y}</b></a>: {r.list.length} use cases, {r.niche} niche · <a href={'/annual/' + r.slug + '.md'} type="text/markdown">Markdown</a></li>)}</ul></section>)}
+</Base>

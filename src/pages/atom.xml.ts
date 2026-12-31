@@ -6,7 +6,7 @@ import { items, NAME, abs, lastUpdated, WEBSUB_HUB } from '../lib/site';
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const iso = (d: string) => `${d}T12:00:00Z`;
 export async function GET() {
-  const sorted = [...items].map((d, i) => ({ d, i })).sort((a, b) => (b.d.added || '').localeCompare(a.d.added || '') || a.i - b.i).slice(0, 50).map(r => r.d);
+  const sorted = [...items].map((d, i) => ({ d, i })).sort((a, b) => (b.d.added || '').localeCompare(a.d.added || '') || b.i - a.i).slice(0, 50).map(r => r.d);
   const mod = (d: (typeof items)[number]) => (d as { updated?: string }).updated ?? d.added ?? lastUpdated;
   const updated = sorted.map(mod).sort().at(-1) ?? lastUpdated;
   const entries = sorted.map(d => [

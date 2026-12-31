@@ -14,11 +14,14 @@ const day = process.argv[2] || items.map(i => i.added).sort().at(-1);
 const fresh = items.filter(i => i.added === day || i.updated === day);
 // Same rule as slugify() in src/lib/site.ts (& becomes "and"), so category URLs such as /categories/hobbies-and-games/ match the site.
 const slug = s => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const paths = new Set(['/', '/weekly/', '/weekly.md', '/about/', '/new/', '/niche/', '/use-cases/', '/use-cases.bib', '/use-cases.ris', '/use-cases.csl.json', '/stats/', '/sources/', '/authors/', '/editorial-policy/', '/editorial-policy.md', '/llms.txt', '/llms-full.txt', '/croissant.json', '/openapi.json', '/.well-known/agent-skills/index.json', '/.well-known/agent-skills/find-ai-agent-use-cases/SKILL.md', '/schema-feed.jsonl', '/schemamap.xml', '/news-sitemap.xml', '/image-sitemap.xml', '/feeds.opml', '/atom.xml', '/.well-known/tdmrep.json', '/CITATION.cff', '/.well-known/agent-card.json', `/archive/${day.slice(0, 7)}/`, `/year/${day.slice(0, 4)}/`, `/year/${day.slice(0, 4)}.md`]);
+const paths = new Set(['/', '/annual/', '/annual.md', '/weekly/', '/weekly.md', '/about/', '/new/', '/niche/', '/use-cases/', '/use-cases.bib', '/use-cases.ris', '/use-cases.csl.json', '/stats/', '/sources/', '/authors/', '/editorial-policy/', '/editorial-policy.md', '/llms.txt', '/llms-full.txt', '/croissant.json', '/openapi.json', '/.well-known/agent-skills/index.json', '/.well-known/agent-skills/find-ai-agent-use-cases/SKILL.md', '/schema-feed.jsonl', '/schemamap.xml', '/news-sitemap.xml', '/image-sitemap.xml', '/feeds.opml', '/atom.xml', '/.well-known/tdmrep.json', '/CITATION.cff', '/.well-known/agent-card.json', `/archive/${day.slice(0, 7)}/`, `/year/${day.slice(0, 4)}/`, `/year/${day.slice(0, 4)}.md`]);
 for (const i of fresh) {
   paths.add(`/use-cases/${i.slug}/`);
   if (i.added) { const wd = new Date(i.added + 'T00:00:00Z'); wd.setUTCDate(wd.getUTCDate() - ((wd.getUTCDay() + 6) % 7)); paths.add('/weekly/' + wd.toISOString().slice(0, 10) + '/'); }
   paths.add(`/categories/${slug(i.category)}/`);
+  for (const t of i.tools) {
+    if (i.added && items.filter(x => x.added?.startsWith(i.added.slice(0, 4)) && x.tools.includes(t)).length >= 5) paths.add('/annual/' + i.added.slice(0, 4) + '-' + slug(t) + '/');
+  }
   for (const t of i.tools) paths.add(`/agents/${slug(t)}/`);
 }
 // Topic membership is computed by the site (regexes in src/lib/site.ts), so read it from each new

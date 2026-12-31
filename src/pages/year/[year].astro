@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { slugify, crumbs, abs, NAME, lastUpdated, clip, share, faqLd, itemList } from '../../lib/site';
 import { years, yearData } from '../../lib/year';
+import { annualPages } from '../../lib/annual';
 // Year in review: totals, month, agent and category breakdowns, and the newest picks per category.
 export function getStaticPaths() { return years().map(y => ({ params: { year: y } })); }
 const r = yearData(Astro.params.year as string);
@@ -23,7 +24,7 @@ const ld = [
 <h2 id="by-month">By month</h2>
 <ul class="l">{r.byMonth.map(m => <li><a href={`/archive/${m.ym}/`}>{m.name}</a>: {m.n} entries</li>)}</ul>
 <h2 id="by-agent">By agent</h2>
-<ul class="l">{r.byAgent.map(a => <li><a href={`/agents/${slugify(a.a)}/`}>{a.a}</a>: {a.n} ({share(a.n, r.list.length)})</li>)}</ul>
+<ul class="l">{r.byAgent.map(a => <li><a href={`/agents/${slugify(a.a)}/`}>{a.a}</a>: {a.n} ({share(a.n, r.list.length)}){annualPages().filter(x => x.y === r.y && x.a === a.a).map(x => <> · <a href={x.path}>{r.y} review</a></>)}</li>)}</ul>
 <h2 id="picks">Standout niche use cases by category</h2>
 {picks.map(p => <section id={slugify(p.c)}><h3><a href={`/categories/${slugify(p.c)}/`}>{p.c}</a> ({p.n})</h3><ul class="l">{p.list.map(d => <li><a href={`/use-cases/${d.slug}/`}>{d.title}</a> <span class="mut">({d.tools.join(', ')})</span></li>)}</ul></section>)}
 <p class="mut">See also the <a href="/stats/">statistics</a>, the <a href="/archive/">monthly archive</a> and <a href="/new/">the newest entries</a>.</p>

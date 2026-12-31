@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { abs, slugify, crumbs, NAME, clip, faqLd, itemList, agentRef } from '../../lib/site';
+import { annualPages } from '../../lib/annual';
+export function getStaticPaths() { return annualPages().map(r => ({ params: { slug: r.slug } })); }
+const all = annualPages();
+const r = all.find(x => x.slug === Astro.params.slug)!;
+const desc = clip(r.a + ' in ' + r.y + ': ' + r.list.length + ' real, source-linked use cases, month by month, with categories and frequently asked questions.');
+const others = all.filter(x => x.y === r.y && x.slug !== r.slug);
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: r.heading, description: desc, url: abs(r.path), dateModified: r.modified, temporalCoverage: r.y, about: agentRef(r.a), isPartOf: { '@type': 'WebSite', name: NAME, url: abs('/') }, mainEntity: itemList(r.heading, r.list) },
+  faqLd(r.faq),
+  crumbs([['Home', '/'], ['Annual agent reviews', '/annual/'], [r.a + ' ' + r.y, r.path]])
+];
+---
+<Base title={r.heading + ' | ' + NAME} desc={desc} path={r.path} ld={ld} md={'/annual/' + r.slug + '.md'}>
+<p class="bc"><a href="/">Home</a> › <a href="/annual/">Annual agent reviews</a> › {r.a} {r.y}</p>
+<h1>{r.heading}</h1>
+<p class="lead">Every source-linked {r.a} use case added to {NAME} in {r.y}, grouped by the month it was added. <a href={'/annual/' + r.slug + '.md'} type="text/markdown">Markdown version</a> · <a href={'/agents/' + slugify(r.a) + '/'}>All {r.a} use cases</a> · <a href={'/year/' + r.y + '/'}>All agents in {r.y}</a></p>
+<h2>Quick answers</h2>
+{r.faq.map(([q, a]) => <section><h3>{q}</h3><p>{a}</p></section>)}
+{r.byMonth.map(m => <section id={m.ym}><h2><a href={'/archive/' + m.ym + '/'}>{m.name}</a> ({m.list.length})</h2><ul class="l">{m.list.map(d => <li><a href={'/use-cases/' + d.slug + '/'}><b>{d.title}</b></a>: {d.description} <span class="mut">({d.category}) <a href={d.source} rel="noopener">Original source: {d.sourceName}</a></span></li>)}</ul></section>)}
+{others.length > 0 && <p class="mut">Other agents in {r.y}: {others.map((o, i) => <>{i > 0 && ', '}<a href={o.path}>{o.a}</a></>)}</p>}
+</Base>
