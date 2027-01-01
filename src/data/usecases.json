@@ -6654,5 +6654,85 @@
     "niche": true,
     "added": "2026-12-31",
     "slug": "grok-bot-helps-a-mother-troubleshoot-her-generator-in-a-family-imessage-chat-during-storm-power-outages"
+  },
+  {
+    "title": "An origami fan uses Antigravity to build PhotoBomb3D, turning photos into printable water bomb folds",
+    "description": "For a Christmas white elephant gift exchange, Hacker News user photofold3d used AI to turn a friend's head into a cube map and then into an origami water bomb. The creator then built PhotoBomb3D by iterating with Antigravity and Gemini, partly to see how well AI understands three-dimensional objects like origami. The tool previews how an image or texture will look on the folded model and includes folding animations, support for planets and HDRIs, and Minecraft blocks and heads.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Google Antigravity",
+      "Gemini"
+    ],
+    "source": "https://news.ycombinator.com/item?id=51143447",
+    "sourceName": "photofold3d (Hacker News)",
+    "niche": true,
+    "added": "2027-01-01",
+    "slug": "an-origami-fan-uses-antigravity-to-build-photobomb3d-turning-photos-into-printable-water-bomb-folds"
+  },
+  {
+    "title": "Joaquim Rocha uses Claude to turn his daughter's drawing into Robotchichi, a beach-cleaning robot game",
+    "description": "In 2020, when Joaquim Rocha's daughter Olivia was six, she drew a little orange robot. The family had recently moved to Lagos and sometimes picked up trash while walking on its beaches, so they imagined a beach-cleaning robot game. Years later, Rocha finally made it, using Claude for the coding and Google's Nano Banana for art based on her drawing. The robot collects trash, jumps over waves that can knock it down, and manages its battery. Olivia helped test and adjust the game after seeing it as a surprise.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://joaquimrocha.com/introducing-robotchichi/",
+    "sourceName": "Joaquim Rocha (blog)",
+    "niche": true,
+    "added": "2027-01-01",
+    "slug": "joaquim-rocha-uses-claude-to-turn-his-daughter-s-drawing-into-robotchichi-a-beach-cleaning-robot-game"
+  },
+  {
+    "title": "A retro hardware fan uses Claude to turn a 2007 Nokia N810 into a Spotify remote",
+    "description": "Tocata is a Spotify remote for the Nokia N810, a Linux tablet from 2007. The tablet has a 400 MHz ARM processor and 128 MB of RAM, and its original software is too old to connect securely to the Spotify Web API, so the project relies on a set of newer networking tools. Tocata uses React with QuickJS to draw native GTK widgets and controls music playing on a phone, computer or speaker. It supports search, queues, album art and playback controls. Its creator says the project was built mostly with help from AI models, mainly Claude Opus.",
+    "category": "Physical World",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://github.com/mitoyarzun/tocata",
+    "sourceName": "mitoyarzun (GitHub)",
+    "niche": true,
+    "added": "2027-01-01",
+    "slug": "a-retro-hardware-fan-uses-claude-to-turn-a-2007-nokia-n810-into-a-spotify-remote"
+  },
+  {
+    "title": "Claude gets a VMS login and ports language model inference to a revived 1990s VAX",
+    "description": "Hacker News user dboreham wondered how far back in computer history someone could plausibly have invented the idea of a large language model. Over Thanksgiving, the creator brought a VAXstation 4000 back to life and gave Claude access to its VMS system. Claude ported inference code for simple models to DEC C and ran them on the machine. The resulting vaxllm project runs small TinyStories models, which write children's stories, on a real VAXstation 4000/60 as well as under emulation.",
+    "category": "Weird & Experimental",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://news.ycombinator.com/item?id=51126372",
+    "sourceName": "dboreham (Hacker News)",
+    "niche": true,
+    "added": "2027-01-01",
+    "slug": "claude-gets-a-vms-login-and-ports-language-model-inference-to-a-revived-1990s-vax"
+  },
+  {
+    "title": "ChatGPT analyzes a household water dispute over a leaking toilet and helps win $460.65 in relief",
+    "description": "Stephen Day spent weeks disputing water charges caused by a leaking toilet, and his water company eventually shut off his water. He gave ChatGPT access to his Gmail to research the company's policies, find its executives and draft an email. He then gave it months of bills, payment records, water consumption data and leak detection logs. ChatGPT identified approximately 47,000 gallons of excess consumption and when the leak stopped. Day says he ultimately received $460.65 in total credits, waived fees and deposit relief. ChatGPT's estimated leak credit was within $1.35 of the amount the company approved.",
+    "category": "Personal Life",
+    "tools": [
+      "ChatGPT"
+    ],
+    "source": "https://x.com/stephendayai/status/2138615281429717084",
+    "sourceName": "@stephendayai (X)",
+    "niche": true,
+    "added": "2027-01-01",
+    "slug": "chatgpt-analyzes-a-household-water-dispute-over-a-leaking-toilet-and-helps-win-460-65-in-relief"
+  },
+  {
+    "title": "A former dessert maker with no programming experience builds a flea-squishing cat game with Claude and Grok Bot",
+    "description": "Mimi used to make desserts in France and is not a programmer, but made a first game with Claude. Players brush the fur of a cat also named Mimi, find its fleas and squish them before they jump back. Grok Bot fixed the game's bugs and put it online.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude",
+      "Grok Bot"
+    ],
+    "source": "https://x.com/mimi3langues/status/2138274271801512337",
+    "sourceName": "@mimi3langues (X)",
+    "niche": true,
+    "added": "2027-01-01",
+    "slug": "a-former-dessert-maker-with-no-programming-experience-builds-a-flea-squishing-cat-game-with-claude-and-grok-bot"
   }
 ]

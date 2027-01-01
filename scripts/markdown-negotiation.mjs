@@ -9,9 +9,9 @@ if (existsSync(f)) {
   const c = JSON.parse(readFileSync(f, 'utf8'));
   const md = { type: 'header', key: 'accept', value: '.*text/markdown.*' };
   // Hubs whose every page /<dir>/<slug>/ has a twin at /<dir>/<slug>.md.
-  const dirs = ['use-cases', 'agents', 'categories', 'compare', 'archive', 'topics', 'year', 'weekly', 'annual'].filter(d => existsSync(`${root}/${d}`) && readdirSync(`${root}/${d}`).some(n => n.endsWith('.md')));
+  const dirs = ['use-cases', 'agents', 'categories', 'compare', 'archive', 'topics', 'year', 'weekly', 'annual', 'by-agent'].filter(d => existsSync(`${root}/${d}`) && readdirSync(`${root}/${d}`).some(n => n.endsWith('.md')));
   // Top-level pages /<page>/ with a twin at /<page>.md.
-  const pages = ['new', 'niche', 'stats', 'archive', 'compare', 'sources', 'topics', 'use-cases', 'authors', 'editorial-policy', 'weekly', 'annual'].filter(p => existsSync(`${root}/${p}.md`));
+  const pages = ['new', 'niche', 'stats', 'archive', 'compare', 'sources', 'topics', 'use-cases', 'authors', 'editorial-policy', 'weekly', 'annual', 'by-agent'].filter(p => existsSync(`${root}/${p}.md`));
   const hub = `^/(${dirs.join('|')})/([^/.]+)/?$`, top = `^/(${pages.join('|')})/?$`;
   const cors = '^/(.*\\.(json|md|txt|csv|xml|bib|ris|jsonl|opml|cff)|\\.well-known/llms\\.txt)$';
   // WebSub discovery at the protocol layer: every feed advertises its hub and canonical self URL

@@ -1,3 +1,4 @@
+import { combos, categoryPhrase } from '../../lib/combos';
 import { items, slugify, abs, lastUpdated, NAME, relatedTo, sourceType, sourceLabel, sourceAuthor, authorAnchor } from '../../lib/site';
 // Plain Markdown copy of every use case page at /use-cases/<slug>.md (the llms.txt convention):
 // answer engines and agents get the facts and the source link without HTML, nav or scripts.
@@ -10,6 +11,8 @@ export async function GET({ props }: { props: { d: (typeof items)[number] } }) {
   let t = `# ${d.title}\n\n> ${d.description}\n\n`;
   t += `- Agent(s): ${d.tools.map(a => `[${a}](${abs(`/agents/${slugify(a)}/`)})`).join(', ')}\n`;
   t += `- Category: [${d.category}](${abs(`/categories/${slugify(d.category)}/`)})\n`;
+  const cs = combos().filter(r => r.c === d.category && d.tools.includes(r.a));
+  if (cs.length) t += '- Agent and category: ' + cs.map(r => '[More ' + r.a + ' use cases for ' + categoryPhrase(d.category) + '](' + abs('/by-agent/' + r.slug + '.md') + ')').join(', ') + '\n';
   if (d.niche) t += `- Tag: Niche (individuals, hobbies, small operators or odd experiments)\n`;
   t += `- Original source: [${d.sourceName}](${d.source})\n`;
   const au = sourceAuthor(d); if (au) t += `- Original author: [${au.name}${au.name !== au.handle ? ` (${au.handle})` : ''}](${au.url}) (all their entries: ${abs(`/authors/#${authorAnchor(au)}`)})\n`;

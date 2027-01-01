@@ -1,5 +1,6 @@
 import { years } from '../lib/year';
 import { annualPages } from '../lib/annual';
+import { combos } from '../lib/combos';
 import { weeks, weekData } from '../lib/week';
 import { items, cats, agents, slugify, abs, lastUpdated, topics, topicItems, vsPairs, months, AGENT_INFO, WIKIDATA, byAuthor } from '../lib/site';
 export async function GET() {
@@ -10,6 +11,8 @@ Atom feed (new 2026-12-28): ${abs('/atom.xml')} is an Atom 1.0 feed (RFC 4287) o
   for (const p of vsPairs()) t += `- [${p.a} vs ${p.b}](${abs(`/compare/${p.slug}/`)}) ([markdown](${abs(`/compare/${p.slug}.md`)}))\n`;
   t += `\n## Year in review\n\n`;
   for (const y of years()) t += `- [AI agent use cases of ${y}: year in review](${abs(`/year/${y}/`)}) ([markdown](${abs(`/year/${y}.md`)})): totals by month, agent and category, quick answers and standout niche entries per category (new 2026-12-29)\n`;
+  t += '\n## AI agents by category\n\n- [All AI agent and category collections](' + abs('/by-agent/') + ') ([markdown](' + abs('/by-agent.md') + '))\n';
+  for (const r of combos()) t += '- [' + r.heading + '](' + abs(r.path) + ') ([markdown](' + abs('/by-agent/' + r.slug + '.md') + '))\n';
   t += '\n## Annual reviews by agent\n\n- [All annual agent reviews](' + abs('/annual/') + ') ([markdown](' + abs('/annual.md') + '))\n';
   for (const r of annualPages()) t += '- [' + r.heading + '](' + abs(r.path) + ') ([markdown](' + abs('/annual/' + r.slug + '.md') + ')): ' + r.list.length + ' entries\n';
   t += '\n## Weekly digests\n\n- [All weekly digests](' + abs('/weekly/') + ') ([markdown](' + abs('/weekly.md') + ')): entries grouped by the Monday to Sunday week they were added\n';

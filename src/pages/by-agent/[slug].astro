@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import { abs, slugify, crumbs, NAME, clip, faqLd, itemList, agentRef } from '../../lib/site';
+import { combos, categoryPhrase } from '../../lib/combos';
+export function getStaticPaths() { return combos().map(r => ({ params: { slug: r.slug } })); }
+const all = combos();
+const r = all.find(x => x.slug === Astro.params.slug)!;
+const desc = clip(r.a + ': ' + r.list.length + ' real ' + r.c.toLowerCase() + ' use cases, each linked to its original source. Latest: ' + r.list[0].title + '.');
+const sameCat = all.filter(x => x.c === r.c && x.slug !== r.slug);
+const sameAgent = all.filter(x => x.a === r.a && x.slug !== r.slug);
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: r.heading, description: desc, url: abs(r.path), dateModified: r.modified, about: [agentRef(r.a), { '@type': 'Thing', name: r.c }], isPartOf: { '@type': 'WebSite', name: NAME, url: abs('/') }, mainEntity: itemList(r.heading, r.list) },
+  faqLd(r.faq),
+  crumbs([['Home', '/'], ['AI agents by category', '/by-agent/'], [r.a + ': ' + r.c, r.path]])
+];
+---
+<Base title={r.heading + ' | ' + NAME} desc={desc} path={r.path} ld={ld} md={'/by-agent/' + r.slug + '.md'}>
+<p class="bc"><a href="/">Home</a> › <a href="/by-agent/">AI agents by category</a> › {r.a}: {r.c}</p>
+<h1>{r.heading}</h1>
+<p class="lead">{r.intro} <a href={'/by-agent/' + r.slug + '.md'} type="text/markdown">Markdown version</a> · <a href={'/agents/' + slugify(r.a) + '/'}>All {r.a} use cases</a> · <a href={'/categories/' + slugify(r.c) + '/'}>All agents in {r.c}</a></p>
+{r.agentInfo && <p>{r.agentInfo}</p>}
+<h2>Quick answers</h2>
+{r.faq.map(([q, a]) => <section><h3>{q}</h3><p>{a}</p></section>)}
+<h2>All {r.list.length} use cases</h2>
+<ul class="l">{r.list.map(d => <li><a href={'/use-cases/' + d.slug + '/'}><b>{d.title}</b></a>: {d.description} <span class="mut"><a href={d.source} rel="noopener">Original source: {d.sourceName}</a></span></li>)}</ul>
+{sameCat.length > 0 && <p class="mut">Other agents in {r.c}: {sameCat.map((o, i) => <>{i > 0 && ', '}<a href={o.path}>{o.a}</a></>)}</p>}
+{sameAgent.length > 0 && <p class="mut">Other categories for {r.a}: {sameAgent.map((o, i) => <>{i > 0 && ', '}<a href={o.path}>{o.c}</a></>)}</p>}
+</Base>

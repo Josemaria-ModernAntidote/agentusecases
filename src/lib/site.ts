@@ -76,7 +76,7 @@ export const faqLd = (qa: [string, string][]) => ({ '@context': 'https://schema.
 export const hubMd = (kind: 'agent' | 'category', label: string, list: typeof data, path: string) => {
   const groups = kind === 'agent' ? [...new Set(list.map(d => d.category))] : [...new Set(list.flatMap(d => d.tools))];
   const subject = kind === 'agent' ? `${label} use cases` : `${label} AI agent use cases`;
-  let t = `# ${subject}\n\n> ${list.length} real, source-linked ${subject} from ${NAME}. Last updated ${lastUpdated}.\n\n- Web page: ${abs(path)}\n- ${kind === 'agent' ? 'Categories' : 'Agents'}: ${groups.join(', ')}\n\n`;
+  let t = `# ${subject}\n\n> ${list.length} real, source-linked ${list.length === 1 ? subject.replace(/use cases$/, 'use case') : subject} from ${NAME}. Last updated ${lastUpdated}.\n\n- Web page: ${abs(path)}\n- ${kind === 'agent' ? 'Categories' : 'Agents'}: ${groups.join(', ')}\n\n`;
   if (kind === 'agent' && AGENT_INFO[label]) t += `## What is ${label}?\n\n${agentWhat(label)}\n\n`;
   const sections = kind === 'agent' ? groups.map(g => [g, list.filter(d => d.category === g)] as const) : [['All entries', list] as const];
   for (const [g, l] of sections) {

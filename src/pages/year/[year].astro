@@ -18,7 +18,7 @@ const ld = [
 <Base title={title} desc={desc} path={r.path} ld={ld} md={`/year/${r.y}.md`}>
 <p class="bc"><a href="/">Home</a> › <a href="/archive/">Archive</a> › {r.y}</p>
 <h1>AI agent use cases of {r.y}: the year in review</h1>
-<p class="lead">{r.list.length} real AI agent use cases added in {r.y}, each linked to its original source. Updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href={`/year/${r.y}.md`} type="text/markdown">Markdown version</a>.</p>
+<p class="lead">{r.list.length} real AI agent use cases added in {r.y}, each linked to its original source. Updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href={`/year/${r.y}.md`} type="text/markdown">Markdown version</a>.{years().filter(y => y !== r.y).map(y => <> · <a href={`/year/${y}/`}>AI agent use cases of {y}</a></>)}</p>
 <h2 id="answers">Quick answers</h2>
 {r.faq.map(([q, a], i) => <section id={`q${i + 1}`}><h3>{q}</h3><p>{a}</p></section>)}
 <h2 id="by-month">By month</h2>

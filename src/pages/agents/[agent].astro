@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { annualPages } from '../../lib/annual';
+import { combos } from '../../lib/combos';
 import { items, agents, cats, slugify, crumbs, itemList, NAME, lastUpdated, clip, hubFaq, faqLd, AGENT_INFO, agentLd } from '../../lib/site';
 export function getStaticPaths() { return agents.map(a => ({ params: { agent: slugify(a) }, props: { a } })); }
 const { a } = Astro.props;
@@ -20,6 +21,7 @@ const ld = [itemList(`${a} use cases`, list), crumbs([['Home', '/'], ['Agents', 
 <p class="lead">This directory lists <b>{list.length}</b> documented {a} use case{list.length === 1 ? '' : 's'} across {lc.length} categor{lc.length === 1 ? 'y' : 'ies'} ({lc.join(', ')}), each linked to its original public source. Last updated <time datetime={lastUpdated}>{lastUpdated}</time>. <a href={`/agents/${slugify(a)}.md`} type="text/markdown">Markdown version</a> · <a href={`/agents/${slugify(a)}/rss.xml`} type="application/rss+xml">RSS feed</a>.</p>
 {info && <p id="what-is"><b>What is {a}?</b> {a} is {info.what}. Made by {info.maker}. <a href={info.url} rel="noopener">Official page ↗</a></p>}
 {annual.length > 0 && <p id="annual">Annual reviews: {annual.map((r, i) => <>{i > 0 && ', '}<a href={r.path}>{a} in {r.y}</a></>)}</p>}
+{combos().some(r => r.a === a) && <p id="by-agent">{a} by category: {combos().filter(r => r.a === a).map((r, i) => <>{i > 0 && ', '}<a href={r.path}>{r.c} ({r.list.length})</a></>)}</p>}
 {lc.map(c => <section><h2><a href={`/categories/${slugify(c)}/`}>{c}</a></h2><ul class="l">{list.filter(d => d.category === c).map(d => <li><a href={`/use-cases/${d.slug}/`}><b>{d.title}</b></a>: {d.description}</li>)}</ul></section>)}
 <section><h2>Quick answers</h2>{qa.map(([q, ans]) => <><h3>{q}</h3><p>{ans}</p></>)}</section>
 </Base>

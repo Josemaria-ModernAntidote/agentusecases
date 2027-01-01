@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { abs, crumbs, NAME, lastUpdated, cats } from '../../lib/site';
+import { combos } from '../../lib/combos';
+const list = combos();
+const path = '/by-agent/';
+const desc = 'Browse real AI agent use cases by agent and category, such as Claude Code for physical world projects or Grok Bot for personal life.';
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'AI agents by category', description: desc, url: abs(path), dateModified: lastUpdated, mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.heading, url: abs(r.path) })) } },
+  crumbs([['Home', '/'], ['AI agents by category', path]])
+];
+---
+<Base title={'AI agents by category | ' + NAME} desc={desc} path={path} ld={ld} md="/by-agent.md">
+<p class="bc"><a href="/">Home</a> › AI agents by category</p>
+<h1>AI agents by category</h1>
+<p class="lead">See what people use each AI agent for in a specific area. Every combination of an agent and a category with at least five documented use cases has its own page. <a href="/by-agent.md" type="text/markdown">Markdown version</a>.</p>
+{cats.filter(c => list.some(r => r.c === c)).map(c => <section><h2>{c}</h2><ul class="l">{list.filter(r => r.c === c).map(r => <li><a href={r.path}><b>{r.a}</b></a>: {r.list.length} use cases, {r.niche} niche · <a href={'/by-agent/' + r.slug + '.md'} type="text/markdown">Markdown</a></li>)}</ul></section>)}
+</Base>
