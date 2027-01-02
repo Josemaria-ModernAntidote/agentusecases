@@ -64,7 +64,7 @@ export const hubFaq = (kind: 'agent' | 'category', label: string, list: typeof d
   const subject = kind === 'agent' ? `${label} use cases` : `${label} AI agent use cases`;
   const qa: [string, string][] = [];
   if (kind === 'agent' && AGENT_INFO[label]) qa.push([`What is ${label}?`, agentWhat(label)]);
-  qa.push([`What are real examples of ${subject}?`, `This directory lists ${list.length} documented ${subject}, ${kind === 'agent' ? 'in' : 'using'} ${other.length} ${kind === 'agent' ? (other.length === 1 ? 'category' : 'categories') : (other.length === 1 ? 'agent' : 'agents')} (${other.join(', ')}). Recent examples: ${names(recent)}.`]);
+  qa.push([`What are real examples of ${subject}?`, `This directory lists ${list.length} documented ${list.length === 1 ? subject.replace(/use cases$/, 'use case') : subject}, ${kind === 'agent' ? 'in' : 'using'} ${other.length} ${kind === 'agent' ? (other.length === 1 ? 'category' : 'categories') : (other.length === 1 ? 'agent' : 'agents')} (${other.join(', ')}). ${list.length === 1 ? 'Example' : 'Recent examples'}: ${names(recent)}.`]);
   if (niche.length) qa.push([`What are the most unusual ${subject}?`, `${niche.length} of the ${list.length} are tagged niche, meaning individuals, hobbies, small operators or odd experiments rather than enterprise demos. For example: ${names(niche)}.`]);
   if (recent[0]) qa.push([`When was the newest ${subject.replace(/s$/, '')} added?`, `The newest one, "${recent[0].title}", was added on ${recent[0].added}.`]);
   qa.push([`Where do these examples come from?`, `Every entry links to its original public source, such as a post on X, a blog, a GitHub repository or a published case study. Entries without a public source are not listed.`]);

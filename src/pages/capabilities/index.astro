@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { abs, crumbs, NAME, lastUpdated } from '../../lib/site';
+import { capabilities } from '../../lib/capabilities';
+const list = capabilities();
+const path = '/capabilities/';
+const desc = 'What can AI agents actually do? Browse real examples of agents making phone calls, fixing devices, translating documents, designing 3D objects and more.';
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'What AI agents can do', description: desc, url: abs(path), dateModified: lastUpdated, mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.heading, url: abs(r.path) })) } },
+  crumbs([['Home', '/'], ['What AI agents can do', path]])
+];
+---
+<Base title={'What can AI agents do? Real examples by capability | ' + NAME} desc={desc} path={path} ld={ld} md="/capabilities.md">
+<p class="bc"><a href="/">Home</a> › What AI agents can do</p>
+<h1>What AI agents can do</h1>
+<p class="lead">Browse real AI agent use cases by the kind of task, and see which agents people used for each one. Collections are selected by keywords in entry titles and descriptions, and every entry links to its original source. <a href="/capabilities.md" type="text/markdown">Markdown version</a>.</p>
+<ul class="l">{list.map(r => <li><a href={r.path}><b>{r.name}</b></a>: {r.list.length} use cases. Most used: {r.byAgent.slice(0, 3).map(x => x.a + ' (' + x.n + ')').join(', ')}. · <a href={'/capabilities/' + r.slug + '.md'} type="text/markdown">Markdown</a></li>)}</ul>
+</Base>

@@ -5578,16 +5578,17 @@
   },
   {
     "title": "A songwriter in McCall, Idaho has his Grok Bot find a niche, ship a live mix product and ask a 74,000 member live sound Facebook group's admin before posting",
-    "description": "AJ Depew (@sidemanlabs), a songwriter and founder of songpilot.ai, says that a few days after not even having a live mix product, his Grok Bot put live.songpilot.ai in front of 74,000 potential customers before 7am. The bot researched where his mixing engine had an underserved use case and spotted live sound engineers mixing multitrack console recordings, kicked off his engineering setup to build and ship the product, found a 74K member Facebook group of live sound engineers and messaged the admin for permission before posting anything. Overnight the admin said yes and asked for a feature; AJ approved it, the bot kicked off that feature with engineering and published the post with the admin's blessing.",
+    "description": "AJ Depew (@SongPilotCEO), a songwriter and founder of songpilot.ai, says that a few days after not even having a live mix product, his Grok Bot put live.songpilot.ai in front of 74,000 potential customers before 7am. The bot researched where his mixing engine had an underserved use case and spotted live sound engineers mixing multitrack console recordings, kicked off his engineering setup to build and ship the product, found a 74K member Facebook group of live sound engineers and messaged the admin for permission before posting anything. Overnight the admin said yes and asked for a feature; AJ approved it, the bot kicked off that feature with engineering and published the post with the admin's blessing.",
     "category": "Small Business",
     "tools": [
       "Grok Bot"
     ],
-    "source": "https://x.com/sidemanlabs/status/2132119594869412340",
-    "sourceName": "AJ Depew (@sidemanlabs) on X",
+    "source": "https://x.com/SongPilotCEO/status/2132119594869412340",
+    "sourceName": "AJ Depew (@SongPilotCEO) on X",
     "slug": "a-songwriter-in-mccall-idaho-has-his-grok-bot-find-a-niche-ship-a-live-mix-product-and-ask-a-74-000-member-live-sound-facebook-group-s-admin-before-posting",
     "niche": true,
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "updated": "2027-01-02"
   },
   {
     "title": "A brand new JBL soundbar randomly blasted piano radio for over a year, until Claude Code read the Home Assistant logs and found three stations he never added",
@@ -6577,19 +6578,6 @@
     "slug": "a-father-and-son-use-claude-code-to-build-a-browser-simulator-of-pune-s-aqua-line-metro-with-16-stations-signals-and-monsoon-rain"
   },
   {
-    "title": "Grok Bot spends 19 minutes on a Verizon call about a 94-year-old's closed account, then identifies from family photos which network box must stay on the wall",
-    "description": "Amir Safayan, a retired IP telephony engineer and authorized contact for his 94-year-old mother-in-law, had Grok Bot call Verizon about her closed account. The 19-minute call went through the automated menu, two holds and a department transfer. It confirmed a $0 balance and a closure confirmation number, tracked down a $93.46 prorated refund already mailed as a prepaid Visa, and verified that no Verizon equipment needed to be returned. From photos sent by his brother-in-law, it also identified a wall-mounted Fios ONT that stays with the condo and a separate Xfinity cable box to be returned, then sent the update to the family group text, introducing itself as his Grok Bot.",
-    "category": "Personal Life",
-    "tools": [
-      "Grok Bot"
-    ],
-    "source": "https://x.com/AmirSafayan/status/2137594260673204615",
-    "sourceName": "@AmirSafayan (X)",
-    "niche": true,
-    "added": "2026-12-30",
-    "slug": "grok-bot-spends-19-minutes-on-a-verizon-call-about-a-94-year-old-s-closed-account-then-identifies-from-family-photos-which-network-box-must-stay-on-the-wall"
-  },
-  {
     "title": "Claude helps turn 7,488 handwritten pages of a California forest ranger's 1927 to 1945 diaries into a searchable archive",
     "description": "Hacker News user dogline scanned all 7,488 pages of the daily work diaries kept by their great-grandfather, US Forest Ranger Reuben P. Box, in Northern California between 1927 and 1945. Claude helped find scanner features to crop and correct the scans and build a custom scanning app that stored pages as they were scanned. Mistral OCR transcribed the handwriting, Claude summarized each month and indexed people and places, and the result was published as a static website.",
     "category": "Research & Learning",
@@ -6734,5 +6722,87 @@
     "niche": true,
     "added": "2027-01-01",
     "slug": "a-former-dessert-maker-with-no-programming-experience-builds-a-flea-squishing-cat-game-with-claude-and-grok-bot"
+  },
+  {
+    "title": "David Barkman discovers a supernova with software built by Claude Code",
+    "description": "David Barkman used Claude Code to build software that compares images from NASA's new Roman telescope with older images. AI agents then try to disprove every potential find before he reports it. On New Year's Eve, a separate team confirmed one of his finds as the supernova SN 2026appe.",
+    "category": "Research & Learning",
+    "tools": [
+      "Claude Code"
+    ],
+    "source": "https://x.com/cybler/status/2139130699718561879",
+    "sourceName": "@cybler (X)",
+    "niche": true,
+    "added": "2027-01-02",
+    "slug": "david-barkman-discovers-a-supernova-with-software-built-by-claude-code"
+  },
+  {
+    "title": "Claude designs a wall mount and working horn for a toddler's used steering wheel Christmas gift",
+    "description": "Hacker News user jopsen bought a cheap used car steering wheel as a Christmas gift for a 3-year-old nephew. Claude suggested removing the airbag and designed a mount that sits flush with the steering wheel base so the wheel can hang on a wall. In place of the airbag, Claude designed a holder for a battery and buzzer and worked out which resistor to use, so pressing the horn makes it beep. Claude designed most of the parts, which were 3D printed, in the SolidCraft CAD program.",
+    "category": "Physical World",
+    "tools": [
+      "Claude"
+    ],
+    "source": "https://news.ycombinator.com/item?id=51140400",
+    "sourceName": "jopsen (Hacker News)",
+    "niche": true,
+    "added": "2027-01-02",
+    "slug": "claude-designs-a-wall-mount-and-working-horn-for-a-toddler-s-used-steering-wheel-christmas-gift"
+  },
+  {
+    "title": "An 86-year-old visually impaired man publishes a book 20 years in the making with help from Grok Bot",
+    "description": "Mike Taylor says his 86-year-old father, who is visually impaired, spent more than 20 years writing his book. With help from his Grok Bot, his father finally published it at the end of December 2026.",
+    "category": "Personal Life",
+    "tools": [
+      "Grok Bot"
+    ],
+    "source": "https://x.com/TurfLab/status/2138672978887835849",
+    "sourceName": "@TurfLab (X)",
+    "niche": true,
+    "added": "2027-01-02",
+    "slug": "an-86-year-old-visually-impaired-man-publishes-a-book-20-years-in-the-making-with-help-from-grok-bot"
+  },
+  {
+    "title": "Claude Code revives a 2019 LED display in 50 minutes and turns it into a screen another AI agent controls",
+    "description": "On New Year's Eve, Scott C. Lemon found an ESP8266 LED display board he had bought in 2019 and asked Claude Code to turn it into a Wi-Fi display that receives text and images over MQTT. With permission to use the serial port, Claude probed the board, backed up its firmware, tested the LEDs, and wrote, tested and deployed the full project within 50 minutes. Later that night, Lemon gave Claude's operating instructions to his Meta Muse Agent, which sent animations to the display, and the next morning Muse added local weather updates.",
+    "category": "Physical World",
+    "tools": [
+      "Claude Code",
+      "Meta Muse"
+    ],
+    "source": "https://x.com/humancell/status/2139167196026675261",
+    "sourceName": "@humancell (X)",
+    "niche": true,
+    "added": "2027-01-02",
+    "slug": "claude-code-revives-a-2019-led-display-in-50-minutes-and-turns-it-into-a-screen-another-ai-agent-controls"
+  },
+  {
+    "title": "A family puts its Polish lakeside meadow up for sale with a 3D browser tour built by AI coding agents from LiDAR",
+    "description": "Hacker News user threefold's family has owned a meadow on a lake in northern Poland since 2000 and decided to sell it. Using Google Antigravity, OpenAI Codex and Claude for most of the coding and debugging, the creator built a browser model from Polish open geodata, including airborne LiDAR, aerial photos and cadastral records. A five-minute flight shows the land through a whole year, and visitors can take control of the camera and change the season and weather.",
+    "category": "Small Business",
+    "tools": [
+      "Google Antigravity",
+      "OpenAI Codex",
+      "Claude"
+    ],
+    "source": "https://news.ycombinator.com/item?id=51105914",
+    "sourceName": "threefold (Hacker News)",
+    "niche": true,
+    "added": "2027-01-02",
+    "slug": "a-family-puts-its-polish-lakeside-meadow-up-for-sale-with-a-3d-browser-tour-built-by-ai-coding-agents-from-lidar"
+  },
+  {
+    "title": "Claude and Gemini build a browser simulation of water marbling, the art of printing with ink swirled on liquid",
+    "description": "Water marbling is a printmaking technique in which drops of ink float on a thickened liquid, are swirled into patterns and are transferred to paper. Hacker News user apocope relied mostly on Claude and Gemini to create an open-source web app that simulates the process. Users can change the ink and the viscosity of the bath, freeze elements and repeat patterns, and a scripting language lets them automate the bath and record videos.",
+    "category": "Hobbies & Games",
+    "tools": [
+      "Claude",
+      "Gemini"
+    ],
+    "source": "https://news.ycombinator.com/item?id=51088408",
+    "sourceName": "apocope (Hacker News)",
+    "niche": true,
+    "added": "2027-01-02",
+    "slug": "claude-and-gemini-build-a-browser-simulation-of-water-marbling-the-art-of-printing-with-ink-swirled-on-liquid"
   }
 ]

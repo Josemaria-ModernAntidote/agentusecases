@@ -14,7 +14,7 @@ const day = process.argv[2] || items.map(i => i.added).sort().at(-1);
 const fresh = items.filter(i => i.added === day || i.updated === day);
 // Same rule as slugify() in src/lib/site.ts (& becomes "and"), so category URLs such as /categories/hobbies-and-games/ match the site.
 const slug = s => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const paths = new Set(['/', '/by-agent/', '/by-agent.md', '/annual/', '/annual.md', '/weekly/', '/weekly.md', '/about/', '/new/', '/niche/', '/use-cases/', '/use-cases.bib', '/use-cases.ris', '/use-cases.csl.json', '/stats/', '/sources/', '/authors/', '/editorial-policy/', '/editorial-policy.md', '/llms.txt', '/llms-full.txt', '/croissant.json', '/openapi.json', '/.well-known/agent-skills/index.json', '/.well-known/agent-skills/find-ai-agent-use-cases/SKILL.md', '/schema-feed.jsonl', '/schemamap.xml', '/news-sitemap.xml', '/image-sitemap.xml', '/feeds.opml', '/atom.xml', '/.well-known/tdmrep.json', '/CITATION.cff', '/.well-known/agent-card.json', `/archive/${day.slice(0, 7)}/`, `/year/${day.slice(0, 4)}/`, `/year/${day.slice(0, 4)}.md`]);
+const paths = new Set(['/', '/capabilities/', '/capabilities.md', '/by-agent/', '/by-agent.md', '/annual/', '/annual.md', '/weekly/', '/weekly.md', '/about/', '/new/', '/niche/', '/use-cases/', '/use-cases.bib', '/use-cases.ris', '/use-cases.csl.json', '/stats/', '/sources/', '/authors/', '/editorial-policy/', '/editorial-policy.md', '/llms.txt', '/llms-full.txt', '/croissant.json', '/openapi.json', '/.well-known/agent-skills/index.json', '/.well-known/agent-skills/find-ai-agent-use-cases/SKILL.md', '/schema-feed.jsonl', '/schemamap.xml', '/news-sitemap.xml', '/image-sitemap.xml', '/feeds.opml', '/atom.xml', '/.well-known/tdmrep.json', '/CITATION.cff', '/.well-known/agent-card.json', `/archive/${day.slice(0, 7)}/`, `/year/${day.slice(0, 4)}/`, `/year/${day.slice(0, 4)}.md`]);
 for (const i of fresh) {
   paths.add(`/use-cases/${i.slug}/`);
   if (i.added) { const wd = new Date(i.added + 'T00:00:00Z'); wd.setUTCDate(wd.getUTCDate() - ((wd.getUTCDay() + 6) % 7)); paths.add('/weekly/' + wd.toISOString().slice(0, 10) + '/'); }
@@ -34,6 +34,8 @@ for (const i of fresh) {
   try { const j = await (await fetch(`https://${HOST}/use-cases/${i.slug}.json`)).json(); for (const t of j.topics || []) topicPaths.add(new URL(t.url).pathname); } catch {}
 }
 for (const p of topicPaths) paths.add(p);
+const capabilitySlugs = ['phone-calls','repairs','transcription-and-translation','bookings-and-schedules','customer-service-and-refunds','3d-design','cameras-and-sensors','voice-and-speech','email-and-messages','forms-and-paperwork','restoring-old-devices','scientific-discovery'];
+for (const c of capabilitySlugs) paths.add('/capabilities/' + c + '/');
 const urlList = [...paths].map(p => `https://${HOST}${p}`);
 const body = { host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList };
 const HUB = 'https://pubsubhubbub.appspot.com/';

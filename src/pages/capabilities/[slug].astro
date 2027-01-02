@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import { abs, slugify, crumbs, NAME, clip, faqLd, itemList, agentRef } from '../../lib/site';
+import { capabilities } from '../../lib/capabilities';
+export function getStaticPaths() { return capabilities().map(r => ({ params: { slug: r.slug } })); }
+const all = capabilities();
+const r = all.find(x => x.slug === Astro.params.slug)!;
+const desc = clip(r.list.length + ' real examples of AI agents for ' + r.name.toLowerCase().replace(/^3d/, '3D') + '. ' + r.faq[1][1]);
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: r.heading, description: desc, url: abs(r.path), dateModified: r.modified, about: [{ '@type': 'Thing', name: r.name }, ...r.byAgent.slice(0, 5).map(x => agentRef(x.a))], isPartOf: { '@type': 'WebSite', name: NAME, url: abs('/') }, mainEntity: itemList(r.heading, r.list) },
+  faqLd(r.faq),
+  crumbs([['Home', '/'], ['What AI agents can do', '/capabilities/'], [r.name, r.path]])
+];
+---
+<Base title={r.heading + ' | ' + NAME} desc={desc} path={r.path} ld={ld} md={'/capabilities/' + r.slug + '.md'}>
+<p class="bc"><a href="/">Home</a> › <a href="/capabilities/">What AI agents can do</a> › {r.name}</p>
+<h1>{r.heading}</h1>
+<p class="lead">{r.intro} <a href={'/capabilities/' + r.slug + '.md'} type="text/markdown">Markdown version</a>.</p>
+<h2>Quick answers</h2>
+{r.faq.map(([q, a]) => <section><h3>{q}</h3><p>{a}</p></section>)}
+<p class="mut">Agents and tools: {r.byAgent.map((x, i) => <>{i > 0 && ', '}<a href={'/agents/' + slugify(x.a) + '/'}>{x.a}</a> ({x.n})</>)}</p>
+<h2>All {r.list.length} use cases</h2>
+<ul class="l">{r.list.map(d => <li><a href={'/use-cases/' + d.slug + '/'}><b>{d.title}</b></a>: {d.description} <span class="mut"><a href={d.source} rel="noopener">Original source: {d.sourceName}</a></span></li>)}</ul>
+<p class="mut">Other capabilities: {all.filter(o => o.slug !== r.slug).map((o, i) => <>{i > 0 && ', '}<a href={o.path}>{o.name}</a></>)}</p>
+</Base>
